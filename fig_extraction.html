@@ -123,7 +123,7 @@ figcaption b{color:var(--ink);font-weight:600}
 /* from 860 px: one row of four screens of equal width, the routed arrows drawn by script; the ring and the tiles are
    drawn to fit their screen at 1 unit = 1 px (fitDrawings), so their text keeps the figure's one size */
 .fx-arrows { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; overflow: visible; z-index: 3; display: none; }
-@media (min-width: 860px) {
+@media (min-width: 601px) {
   .fx { grid-template-columns: repeat(4, minmax(0, 1fr)); grid-template-areas: "a b c d";
     grid-template-rows: 390px; column-gap: 24px; }
   .txt { margin-right: 2px; padding-right: 4px; }   /* the narrow text columns keep every pixel for the text */
