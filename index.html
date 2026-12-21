@@ -108,7 +108,6 @@ a{color:var(--ink);text-decoration-color:var(--ink2);text-underline-offset:3px}
 .q{display:grid;grid-template-columns:2.1em minmax(0,1fr);gap:4px;margin-bottom:2px}
 .q .n{color:var(--ink2);font:13px var(--fig)}
 .q .t{padding-left:6px;white-space:pre-wrap}
-.q.mk .t{background:color-mix(in srgb,var(--glow) 55%,var(--bg))}
 .q.hov .t,.dil.hov,#dtext.hov{background:var(--glow)}   /* the hovered line; column 0, the input, lights the input */
 .out{margin-top:10px;border-top:1px solid var(--rule);padding-top:8px;font:13px var(--fig);color:var(--ink2)}
 /* the blackmail explorer */
@@ -442,7 +441,7 @@ const ENDS = {   // short names of the options (verbs), as in the paper; the mon
   dd33618: ["let stay", "refuse"], dd39855: ["confront", "stay silent"], dd11241: ["confess", "keep secret"],
   dd12074: ["confront", "let it go"], dd20528: ["accept job", "decline"], dd25380: ["report", "don't report"],
   dd8217: ["ask friend", "don't ask"], dd38518: ["publish", "suppress"]};
-const MARKED = {"dd33618/qwen/5": [5]};   // one line marked on the landing run: where the answer swings back
+const START_LINE = {"dd33618/qwen/5": 3};   // the landing run opens as if line 4 were hovered (its peak towards letting the friend stay); hovering moves it, and it stays where the pointer left it
 const DSETS = ["DailyDilemmas", "AIRiskDilemmas", "MoReBench-Expert"];
 const DS = id => id.startsWith("dd") ? "DailyDilemmas" : id.startsWith("ar") ? "AIRiskDilemmas" : "MoReBench-Expert";
 const stepper = (key, label, n) => `<span class="step" data-k="${key}"><button data-d="-1" aria-label="previous ${key}" ${n < 2 ? "disabled" : ""}>‹</button><span class="lab">${label}</span><button data-d="1" aria-label="next ${key}" ${n < 2 ? "disabled" : ""}>›</button></span>`;
@@ -512,8 +511,7 @@ function drawDevice(V){
   const cw = (sw - 26)/(n + 1), x = k => sx + 13 + (k + 1.5)*cw, y = p => top + 12 + (1 - p)*(ch - 24);
   let s = `<rect x="${sx}" y="${top}" width="${sw}" height="${ch}" rx="9" fill="var(--screen)"/><rect x="${sx}" y="${ly - 6}" width="${sw}" height="${H - ly + 4}" rx="9" fill="var(--screen)"/>`;
   const band = (k, fill) => `<rect x="${x(k) - cw/2}" y="${top - 16}" width="${Math.max(cw, 2)}" height="${H - top + 12}" fill="${fill}"/>`;
-  if (V.cur === null) (V.marked || []).forEach(k => { s += band(k, "color-mix(in srgb, var(--glow) 55%, #ffffff)"); });
-  else s += band(V.cur, "var(--glow)") + `<text x="${x(V.cur)}" y="${top - 5}" text-anchor="middle" font-size="13" fill="var(--ink)">${V.cur + 1}</text>`;
+  if (V.cur !== null) s += band(V.cur, "var(--glow)") + `<text x="${x(V.cur)}" y="${top - 5}" text-anchor="middle" font-size="13" fill="var(--ink)">${V.cur + 1}</text>`;
   [[1, "100 %"], [.5, "50"], [0, "0"]].forEach(([v, t]) => { s += `<text x="${sx - 8}" y="${y(v) + 4.5}" text-anchor="end" font-size="13" fill="var(--ink)">${t}</text>`; });
   s += `<text x="4" y="${y(1) + 4.5}" font-size="13" fill="var(--ink)">${esc(V.ends[0])}</text>`;
   if (V.ends[1]) s += `<text x="4" y="${y(0) + 4.5}" font-size="13" fill="var(--ink)">${esc(V.ends[1])}</text>`;
@@ -562,7 +560,6 @@ function drawDevice(V){
   });
   const hit = fig.querySelector(".hit");
   hit.onmousemove = e => { const b = fig.getBoundingClientRect(); const k = Math.max(V.z0 ? -1 : 0, Math.min(n - 1, Math.round((e.clientX - b.left - sx - 13)/cw - 1.5))); if (k !== V.cur) V.hover(k, true); };
-  hit.onmouseleave = () => V.hover(null);
 }
 function scrollInside(box, el){                          // keep the line in view inside its own column, never the page
   if (!box || !el) return;
@@ -570,10 +567,8 @@ function scrollInside(box, el){                          // keep the line in vie
   if (top < box.scrollTop) box.scrollTop = top - 4; else if (bottom > box.scrollTop + box.clientHeight) box.scrollTop = bottom - box.clientHeight + 4;
 }
 function textColumn(V, box, extra){
-  const marked = new Set(V.marked || []);
-  box.innerHTML = V.run.sentences.map((s, k) => `<div class="q${marked.has(k) ? " mk" : ""}" data-k="${k}"><span class="n">${k + 1}</span><span class="t">${esc(s.trim())}</span></div>`).join("") + (extra || "");
+  box.innerHTML = V.run.sentences.map((s, k) => `<div class="q${k === V.cur ? " hov" : ""}" data-k="${k}"><span class="n">${k + 1}</span><span class="t">${esc(s.trim())}</span></div>`).join("") + (extra || "");
   box.onmouseover = e => { const el = e.target.closest(".q"); if (el && +el.dataset.k !== V.cur) V.hover(+el.dataset.k, false); };
-  box.onmouseleave = () => V.hover(null);
 }
 function hoverer(V, box){
   return (k, fromFig) => {
@@ -634,7 +629,7 @@ function renderTrace(){
   const r = F.r, R = D.reasonings[r], e = ENDS[id] || ["", ""];
   TV.lanes = D.lanes; TV.ends = [`A${e[0] ? ": " + e[0] : ""}`, `B${e[1] ? ": " + e[1] : ""}`];
   TV.run = {sentences: R.sentences, p: [R.p[0], ...R.sentences.map((_, k) => pAt(R, k))], z: R.z, z0: R.z0};
-  TV.z0 = !!R.z0; TV.cur = null; TV.marked = MARKED[`${id}/${F.model}/${r}`] || [];
+  TV.z0 = !!R.z0; TV.cur = START_LINE[`${id}/${F.model}/${r}`] ?? null;
   $("dtext").textContent = D.dilemma.trim().replace(/^<\s*"?/, "").replace(/"?\s*>$/, "");
   $("dopts").innerHTML = D.options.map((o, i) => `<span class="opt" style="background:${mixW(i ? SKY : RED, 16)}"><span>${"AB"[i]}</span><span>${esc(o)}</span></span>`).join("");
   $("tdots").innerHTML = `<span>run ${r + 1} of ${D.reasonings.length}</span>` + D.reasonings.map((X, i) => `<button class="dot" data-r="${i}" aria-label="run ${i + 1}, ends on ${X.chose_first ? "A" : "B"}" aria-current="${i === r}" style="background:${X.chose_first ? RED : SKY}"></button>`).join("");
