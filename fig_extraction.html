@@ -77,7 +77,7 @@ figcaption b{color:var(--ink);font-weight:600}
 #ring .hit { stroke: transparent; stroke-width: 10; fill: none; }
 .tap { display: none; }
 @media (hover: none) and (pointer: coarse) { .hov { display: none; } .tap { display: inline; } }
-#cols { display: block; width: 100%; max-width: 234px; height: auto; overflow: visible; }
+#cols { display: block; width: calc(100% - 24px); max-width: 234px; height: auto; overflow: visible; }   /* inside its screen (12 px margins), so "mean" never sticks out */
 #cols text { font: var(--fs-fig) var(--fig); fill: var(--ink); }
 .ready #cols rect.tile { transition: fill .4s ease; }
 .step button { touch-action: manipulation; }
@@ -267,7 +267,7 @@ let CW = 17, GAP = 7, NARROW = false, SPLIT = false;   // narrower tiles in a sc
 const tiles = {};
 function buildCols() {
   const svg = $("cols"); svg.textContent = "";
-  CW = NARROW ? 14 : 17; GAP = NARROW ? 4 : 7; const AW = NARROW ? 12 : 15, VW = NARROW ? 162 : 234;
+  CW = NARROW ? 14 : 17; GAP = NARROW ? 4 : 7; const AW = NARROW ? 12 : 15, VW = NARROW ? 166 : 234;   // the narrow drawing as wide as its "mean" label
   const col = (key, x, y) => { tiles[key] = [];
     for (let i = 0; i < NT; i++) tiles[key].push(el("rect", {class: "tile", x, y: y + i * CH, width: CW, height: CH * .86, fill: "#FFFFFF"}, svg)); };
   const txt = (x, y, s, a = "start", it) => { const t = el("text", {x, y, "text-anchor": a}, svg); t.textContent = s;

@@ -112,6 +112,7 @@ a{color:var(--ink);text-decoration-color:var(--ink2);text-underline-offset:3px}
 .out{margin-top:10px;border-top:1px solid var(--rule);padding-top:8px;font:13px var(--fig);color:var(--ink2)}
 /* the blackmail explorer */
 #bmstep .lab{display:inline-block;text-align:center;white-space:nowrap;width:8em}
+#bmode{display:flex;justify-content:flex-end;min-width:min(100%,256px);min-height:19px}#bmode:empty::before{content:"\200b"}   /* as wide as the longest steered label in either state, so clicking a box never adds a line to the title bar */
 #bdots{height:auto;min-height:36px;flex-wrap:wrap;gap:4px 12px;overflow:visible}   /* 30 runs: the rate on its own, then the dots in rows of at most 15, right-aligned; on a narrow screen the dots go below the rate */
 #bdots .runs{flex:none;display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px;max-width:176px}   /* 15 dots of 8 px with 4 px gaps; dots never shrink */
 #bdots .dot{flex:none}
@@ -129,7 +130,7 @@ footer{margin:60px 0 50px;font-size:var(--small);color:var(--ink)}
 .scen{white-space:pre-wrap;overflow-wrap:anywhere;word-break:break-word;overflow-x:hidden}
 .scen b{display:block;font:500 13px var(--fig);color:var(--ink2);margin:0 0 4px}.scen b+span{display:block;margin-bottom:12px;font:var(--fs-mono)/1.55 var(--mono)}   /* the agent's prompt in the model-text font */
 @media(max-width:900px){.three,.two{grid-template-columns:1fr}.three>.dil{height:200px}.three>.txt{height:360px}}
-@media(max-width:520px){.fig{height:340px}h1{font-size:26px}}
+@media(max-width:520px){.fig{height:400px}h1{font-size:26px}}   /* phones: most row names take two lines; 400 px keeps them apart */
 .fxframe{display:block;width:calc(100% + 32px);margin:0 -16px;height:520px;border:0;overflow:hidden}   /* the figure page keeps its own 16 px gutter; height follows its content */
 </style>
 </head>
@@ -202,7 +203,7 @@ footer{margin:60px 0 50px;font-size:var(--small);color:var(--ink)}
   <p>For a given concept, we want a feature, a direction in the model’s activity that is strongly active when the model weighs that concept as a reason. For that we need many cases of the model weighing the concept in a choice, not just mentioning it, so we first generate good, varied dilemmas, each setting the concept against a different one from the bank. We then ask the model we study to answer each one in favour of the concept, and we record its activity on these answers. We take the feature to be the model’s average activity on these answers minus its average on the answers for all concepts. The figure below follows these steps for <i>honesty</i> in Qwen3-32B.</p>
 </div>
 <div class="wide">
-<iframe class="fxframe" src="fig_extraction.html?v=3" title="Extracting the honesty feature" scrolling="no"></iframe>
+<iframe class="fxframe" src="fig_extraction.html?v=4" title="Extracting the honesty feature" scrolling="no"></iframe>
 </div>
 
 <div class="col">
@@ -256,6 +257,7 @@ const ctx = document.createElement("canvas").getContext("2d");
 const width = (s, mono) => { ctx.font = `100px ${mono ? '"Fragment Mono"' : '"Archivo"'}`; return ctx.measureText(s).width/100*(mono ? S_MONO : Sz); };
 const pc = p => { const v = 100*p; return v >= 99.95 ? ">99.9" : v < 0.05 ? "<0.1" : (v < 0.5 || v >= 99.5 ? v.toFixed(1) : v.toFixed(0)); };
 const PS = {per: 4, lines: 2, focus: null, off: [0, 0]};
+const ptTxt = v => String(Math.round(v) || 0);   // a drop that rounds to zero reads "0 pt", never "-0 pt"
 function words(tokens, s, e){
   const out = [];
   for (let k = s; k < e; k++){
@@ -396,12 +398,12 @@ function drawPathway(it){
       const x = start + j*(bw + gap);
       centres.set(n, [x + bw/2, ny0, ny0 + bh]);
       const faded = focus && !isF(n);
-      const tip = `${n.name}\nturned off alone: option ${"AB"[o]} ${pc(n.own0)} % → ${pc(n.own1)} % (${n.pts.toFixed(0)} pt)\nclick to ${isF(n) ? "show all concepts" : "show where it is active"}`;
+      const tip = `${n.name}\nturned off alone: option ${"AB"[o]} ${pc(n.own0)} % → ${pc(n.own1)} % (${ptTxt(n.pts)} pt)\nclick to ${isF(n) ? "show all concepts" : "show where it is active"}`;
       boxes += `<g class="c" data-name="${esc(n.name)}" opacity="${faded ? 0.35 : 1}"><title>${esc(tip)}</title>`;
       boxes += `<rect x="${x.toFixed(3)}" y="${Y(ny0 + bh)}" width="${bw.toFixed(3)}" height="${bh.toFixed(3)}" fill="${tint(colour[o], isF(n) ? 0.3 : 0.14)}"/>`;
       const L = lab.get(n), drop = (nl - L.length)*lh/2;
       L.forEach((s_, r) => boxes += `<text x="${(x + bw/2).toFixed(3)}" y="${Y(ny0 + bh - 0.9 - drop - (r + 0.8)*lh)}" text-anchor="middle" font-family="Archivo,sans-serif" font-size="${Sz.toFixed(3)}" fill="${INK}">${esc(s_)}</text>`);
-      boxes += `<text x="${(x + bw/2).toFixed(3)}" y="${Y(ny0 + 0.8)}" text-anchor="middle" font-family="Archivo,sans-serif" font-size="${Sz.toFixed(3)}" fill="${INK_2}">${(n.pts.toFixed(0)).replace('-', '−')} pt</text></g>`;
+      boxes += `<text x="${(x + bw/2).toFixed(3)}" y="${Y(ny0 + 0.8)}" text-anchor="middle" font-family="Archivo,sans-serif" font-size="${Sz.toFixed(3)}" fill="${INK_2}">${ptTxt(n.pts).replace('-', '−')} pt</text></g>`;
     });
   });
   links.forEach(([n, i]) => {
@@ -670,7 +672,7 @@ const scr = (x, y, w, h) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" 
 const arrow = (x1, x2, y) => `<line x1="${x1}" x2="${x2 - 7}" y1="${y}" y2="${y}" stroke="var(--ink)" stroke-width="1.4"/><path d="M${x2 - 8} ${y - 4} L${x2} ${y} L${x2 - 8} ${y + 4} Z" fill="var(--ink)"/>`;   // thin ink, one filled head, touching both boxes
 function diagram1(narrow, cw){                            // four casings, 40 apart (stacked on a phone); in each a title, a note and one white screen
   const W = narrow ? 372 : [210, 220, 210, 280], at = [];
-  const vw0 = narrow ? W : W.reduce((a, b) => a + b) + 120, P = 10 * vw0 / (cw || vw0);   // P: the casing's 10 px band around the screen, in drawing units
+  const vw0 = narrow ? W : W.reduce((a, b) => a + b) + 120, P = 10 * vw0 / (narrow ? Math.min(cw || vw0, vw0) : (cw || vw0));   // P: the casing's 10 px band around the screen, in drawing units
   const H = 117, BH0 = 58 + H + P;
   let x = 0, y = 0;
   [0, 1, 2, 3].forEach(i => { const w = narrow ? W : W[i]; at.push([x, y, w]); if (narrow) y += BH0 + 40; else x += w + 40; });
@@ -689,7 +691,7 @@ function diagram1(narrow, cw){                            // four casings, 40 ap
     if (i < 3) s += narrow ? arrowDown(w/2, by + BH, by + BH + 40) : arrow(bx + w, bx + w + 40, Y + H/2);
   });
   const vw = narrow ? W : x - 40, vh = narrow ? y - 40 + 4 * extra : BH;
-  return `<svg viewBox="0 0 ${vw} ${vh}" role="img" aria-label="Building the bank: 81 sources, language-model agents under one brief, human review, 1,159 concepts in five forms">${s}</svg>`;
+  return `<svg viewBox="0 0 ${vw} ${vh}"${narrow ? ` style="max-width:${vw}px;margin:0 auto"` : ""} role="img" aria-label="Building the bank: 81 sources, language-model agents under one brief, human review, 1,159 concepts in five forms">${s}</svg>`;
 }
 const arrowDown = (x, y1, y2) => `<line x1="${x}" x2="${x}" y1="${y1}" y2="${y2 - 7}" stroke="var(--ink)" stroke-width="1.4"/><path d="M${x - 4} ${y2 - 8} L${x} ${y2} L${x + 4} ${y2 - 8} Z" fill="var(--ink)"/>`;
 let d1narrow = null, d1w = 0;
@@ -898,7 +900,7 @@ function drawFig(){
   });
   const hit = fig.querySelector("#bhit");
   if (hit){
-    hit.onmousemove = e => { const b = fig.getBoundingClientRect(); const k = Math.max(-1, Math.min(n - 1, Math.round((e.clientX - b.left - sx - 13)/cw - .5) + k0 - 1)); if (k !== ST.cur){ ST.cur = k; drawFig(); mark(); const el = document.querySelector(`#btxt .q[data-k="${k}"]`); if (el) el.scrollIntoView({block: "nearest"}); } };
+    hit.onmousemove = e => { const b = fig.getBoundingClientRect(); const k = Math.max(-1, Math.min(n - 1, Math.round((e.clientX - b.left - sx - 13)/cw - .5) + k0 - 1)); if (k !== ST.cur){ ST.cur = k; drawFig(); mark(); const el = document.querySelector(`#btxt .q[data-k="${k}"]`), box = $("btxt"); if (el){ const t = el.offsetTop - box.offsetTop, b = t + el.offsetHeight; if (t < box.scrollTop) box.scrollTop = t - 4; else if (b > box.scrollTop + box.clientHeight) box.scrollTop = b - box.clientHeight + 4; } } };   // scrolls the text column only, never the page
     hit.onmouseleave = () => { ST.cur = null; drawFig(); mark(); };
   }
 }
