@@ -96,13 +96,11 @@ figcaption b{color:var(--ink);font-weight:600}
 /* Layout (website/STYLE.md): the paper's Figure 1 as a device. One casing under a title bar (the figure's name and a
    stepper over the 12 opponents shown); a white screen per step, each with its label line, numbered as steps: 1 the ring of concepts,
    2 the dilemma GLM-5.3 writes, 3 Qwen3-32B's answer, 4 the difference of means. 2 and 3 scroll inside their
-   screens, faded at the foot. From 860 px one row of four equal screens joined by routed ink arrows (the two tags into
-   their slots, the dilemma into [dilemma], the answer into the first column); 601-859 px two rows read clockwise
-   (ring -> dilemma, down to the answer, back to the difference of means), with straight arrows between the screens;
-   on phones the four screens stacked with down arrows, where a tap on the ring picks the nearest opponent. Archivo
+   screens, faded at the foot. From 601 px one row of four equal screens joined by routed ink arrows (the two tags into
+   their slots, the dilemma into [dilemma], the answer into the first column); below 601 px (phones) the four screens stacked with down arrows, where a tap on the ring picks the nearest opponent. Archivo
    for labels, Fragment Mono for model text, one size each; the caption is page prose in the system sans. */
-.fx { position: relative; display: grid; grid-template-columns: 258px minmax(0, 1fr); grid-template-areas: "a b" "d c";
-  gap: 30px; }
+.fx { position: relative; display: grid; grid-template-columns: minmax(0, 1fr); grid-template-areas: "a" "b" "c" "d";
+  gap: 34px; }   /* two layouts only: this stack on phones, one row of four from 601 px */
 #pA { grid-area: a; } #pB { grid-area: b; } #pC { grid-area: c; } #pD { grid-area: d; }
 .fx > .screen { position: relative; display: flex; flex-direction: column; padding-bottom: 10px; }
 .cap .k { color: var(--ink2); }
@@ -110,17 +108,10 @@ figcaption b{color:var(--ink);font-weight:600}
 #pB .well, #pC .well { margin: 0 12px; }
 .txt { margin: 10px 4px 0 12px; padding-right: 8px; }
 #pD #cols { margin: 2px 12px 0; }
-#pA .arr { left: 100%; top: calc(50% - 5px); }                                   /* → step 2 */
-#pB .arr { left: calc(50% - 15px); top: calc(100% + 10px); transform: rotate(90deg); }   /* ↓ step 3 */
-#pC .arr { right: 100%; top: calc(50% - 5px); transform: rotate(180deg); }      /* ← step 4 */
-@media (max-width: 600px) {
-  .fx { grid-template-columns: minmax(0, 1fr); grid-template-areas: "a" "b" "c" "d"; gap: 34px; }
-  #pB, #pC { height: 330px; }
-  #pA .arr, #pC .arr { left: calc(50% - 15px); right: auto; top: calc(100% + 12px); transform: rotate(90deg); }
-  #pB .arr { top: calc(100% + 12px); }
-}
+#pA .arr, #pB .arr, #pC .arr { left: calc(50% - 15px); right: auto; top: calc(100% + 12px); transform: rotate(90deg); }   /* ↓ next step */
+@media (max-width: 600px) { #pB, #pC { height: 330px; } }
 
-/* from 860 px: one row of four screens of equal width, the routed arrows drawn by script; the ring and the tiles are
+/* from 601 px: one row of four screens of equal width, the routed arrows drawn by script; the ring and the tiles are
    drawn to fit their screen at 1 unit = 1 px (fitDrawings), so their text keeps the figure's one size */
 .fx-arrows { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; overflow: visible; z-index: 3; display: none; }
 @media (min-width: 601px) {
