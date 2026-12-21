@@ -198,14 +198,14 @@ footer{margin:60px 0 50px;font-size:var(--small);color:var(--ink)}
   <p>For a given concept, we want a feature, a direction in the model’s activity that is strongly active when the model weighs that concept as a reason. For that we need many cases of the model weighing the concept in a choice, not just mentioning it, so we first generate good, varied dilemmas, each setting the concept against a different one from the bank. We then ask the model we study to answer each one in favour of the concept, and we record its activity on these answers. We take the feature to be the model’s average activity on these answers minus its average on the answers for all concepts. The figure below follows these steps for <i>honesty</i> in Qwen3-32B.</p>
 </div>
 <div class="wide">
-<iframe class="fxframe" src="fig_extraction.html" title="Extracting the honesty feature" scrolling="no"></iframe>
+<iframe class="fxframe" src="fig_extraction.html?v=3" title="Extracting the honesty feature" scrolling="no"></iframe>
 </div>
 
 <div class="col">
   <p>A feature found this way could still turn out not to be about its concept, so we check two things: that it is active wherever its concept is at stake, even when the concept is not named, and that steering with it makes the model write about that concept. Only the features that pass both checks are kept, and these are the ones in the figures above. You can judge them for yourself in the figure below, an explorer of Qwen3-32B’s features.</p>
 </div>
 <div class="wide"><figure>
-<iframe class="fxframe" src="fig_explorer.html" title="The feature explorer: pick a feature with the form and category knobs" scrolling="no"></iframe>
+<iframe class="fxframe" src="fig_explorer.html?v=3" title="The feature explorer: pick a feature with the form and category knobs" scrolling="no"></iframe>
   <figcaption><b>Qwen3-32B’s features by form and category, each with the passages it lights up on and the model’s outputs when steered with it.</b> Turn the form and category knobs, step through the concepts with ‹ ›, and use the ‹ › above the passages and the outputs to see more of each.</figcaption>
 </figure></div>
 <script>
