@@ -96,8 +96,8 @@ figcaption b{color:var(--ink);font-weight:600}
 /* Layout (website/STYLE.md): the paper's Figure 1 as a device. One casing under a title bar (the figure's name and a
    stepper over the 12 opponents shown); a white screen per step, each with its label line, numbered as steps: 1 the ring of concepts,
    2 the dilemma GLM-5.3 writes, 3 Qwen3-32B's answer, 4 the difference of means. 2 and 3 scroll inside their
-   screens, faded at the foot. Above 1000 px one row of four screens joined by routed ink arrows (the two tags into
-   their slots, the dilemma into [dilemma], the answer into the first column); 601-1000 px two rows read clockwise
+   screens, faded at the foot. From 860 px one row of four equal screens joined by routed ink arrows (the two tags into
+   their slots, the dilemma into [dilemma], the answer into the first column); 601-859 px two rows read clockwise
    (ring -> dilemma, down to the answer, back to the difference of means), with straight arrows between the screens;
    on phones the four screens stacked with down arrows, where a tap on the ring picks the nearest opponent. Archivo
    for labels, Fragment Mono for model text, one size each; the caption is page prose in the system sans. */
@@ -120,11 +120,13 @@ figcaption b{color:var(--ink);font-weight:600}
   #pB .arr { top: calc(100% + 12px); }
 }
 
-/* above 1000 px: one row of four screens, the routed arrows drawn by script */
+/* from 860 px: one row of four screens of equal width, the routed arrows drawn by script; the ring and the tiles are
+   drawn to fit their screen at 1 unit = 1 px (fitDrawings), so their text keeps the figure's one size */
 .fx-arrows { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; overflow: visible; z-index: 3; display: none; }
-@media (min-width: 1001px) {
-  .fx { grid-template-columns: 224px minmax(0, 1fr) minmax(0, 1fr) 258px; grid-template-areas: "a b c d";
-    grid-template-rows: 360px; column-gap: 34px; }
+@media (min-width: 860px) {
+  .fx { grid-template-columns: repeat(4, minmax(0, 1fr)); grid-template-areas: "a b c d";
+    grid-template-rows: 390px; column-gap: 24px; }
+  .txt { margin-right: 2px; padding-right: 4px; }   /* the narrow text columns keep every pixel for the text */
   .fx > .screen > .arr { display: none; }
   .fx-arrows { display: block; }
   #pA svg#ring, #pD #cols { margin-block: auto; }   /* the ring and the difference of means centred in their screens */
@@ -181,11 +183,13 @@ const esc = s => s.replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&g
 let D, C, P, cur = 0;        // data, ring concepts, honesty's pairs, the pair shown (starts on pride)
 
 // ---------------------------------------------------------------- step 1, the ring: honesty fixed at the top
-const R = 78, CY = 112;
+let R = 78, CY = 112, HW = 100;   // the ring's radius, centre and half-width: fitted to its screen (fitDrawings), 1 unit = 1 px
 const pos = (k, r = R) => { const a = -Math.PI / 2 + 2 * Math.PI * C[k].slot / D.slots; return [r * Math.cos(a), CY + r * Math.sin(a), a]; };
 let lines = [], dots = [];
 function buildRing() {
-  const svg = $("ring"), gl = el("g", {}, svg), gd = el("g", {}, svg);
+  const svg = $("ring"); svg.textContent = ""; lines = []; dots = [];
+  svg.setAttribute("viewBox", `${-HW} 4 ${2 * HW} ${2 * R + 58}`); svg.style.maxWidth = 2 * HW + "px";
+  const gl = el("g", {}, svg), gd = el("g", {}, svg);
   const [hx, hy] = pos(0);
   P.forEach((p, j) => {
     const [x, y] = pos(p.opponent);
@@ -207,7 +211,10 @@ function buildRing() {
     const on = () => show(j);
     g.addEventListener("mouseenter", on); g.addEventListener("focus", on);   // stays on the last one hovered
   });
-  let touch = false;                          // a tap picks the opponent nearest in angle, the dots being too close for a finger
+  el("g", {id: "labels"}, svg);
+}
+function ringTaps() {                         // a tap picks the opponent nearest in angle, the dots being too close for a finger
+  const svg = $("ring"); let touch = false;
   svg.addEventListener("pointerdown", e => { touch = e.pointerType !== "mouse"; });
   svg.addEventListener("click", e => {
     if (!touch) return;
@@ -216,14 +223,13 @@ function buildRing() {
     const a = Math.atan2(q.y - CY, q.x), d = j => Math.abs(Math.atan2(Math.sin(pos(P[j].opponent)[2] - a), Math.cos(pos(P[j].opponent)[2] - a)));
     show(P.reduce((b, _, j) => d(j) < d(b) ? j : b, 0));
   });
-  el("g", {id: "labels"}, svg);
 }
 function label(g, k, side) {                  // a concept's name on a tint of its colour: honesty above the ring, the
   const [x] = pos(k), top = side === "x";    // opponent under it, below its dot and kept inside the panel
   const t = el("text", {x: 0, y: top ? CY - R - 12 : CY + R + 20, "text-anchor": "middle", id: "lab-" + side}, g);
   t.textContent = C[k].name;
   let b = t.getBBox();
-  if (!top) { const half = b.width / 2 + 3; t.setAttribute("x", Math.max(-100 + half, Math.min(100 - half, x))); b = t.getBBox(); }
+  if (!top) { const half = b.width / 2 + 3; t.setAttribute("x", Math.max(-HW + half, Math.min(HW - half, x))); b = t.getBBox(); }
   g.insertBefore(el("rect", {x: b.x - 2.5, y: b.y - .5, width: b.width + 5, height: b.height + 1,
     fill: top ? tint(AWAY, .22) : tint(TOWARD, .22)}), t);
 }
@@ -265,10 +271,12 @@ function answers(seed) {                                          // four of the
   const r = rng(seed), g = () => { let s = 0; for (let i = 0; i < 4; i++) s += r(); return (s - 2) * .2; };
   return [0, 1, 2, 3].map(() => M.map(v => Math.max(0, Math.min(1, v + g()))));
 }
-const CW = 17, CH = 11.2, GAP = 7;
+const CH = 11.2;
+let CW = 17, GAP = 7, NARROW = false, SPLIT = false;   // narrower tiles in a screen under 234 px, the second header on two lines under 196 px
 const tiles = {};
 function buildCols() {
-  const svg = $("cols");
+  const svg = $("cols"); svg.textContent = "";
+  CW = NARROW ? 14 : 17; GAP = NARROW ? 4 : 7; const AW = NARROW ? 12 : 15, VW = NARROW ? 162 : 234;
   const col = (key, x, y) => { tiles[key] = [];
     for (let i = 0; i < NT; i++) tiles[key].push(el("rect", {class: "tile", x, y: y + i * CH, width: CW, height: CH * .86, fill: "#FFFFFF"}, svg)); };
   const txt = (x, y, s, a = "start", it) => { const t = el("text", {x, y, "text-anchor": a}, svg); t.textContent = s;
@@ -277,19 +285,20 @@ function buildCols() {
   const y1 = 24, xs = [0, 1, 2].map(j => j * (CW + GAP)).concat([3 * (CW + GAP) + 16]);
   xs.forEach((x, j) => { col("a" + j, x, y1); txt(x + CW / 2, y1 + NT * CH + 16, ["1", "2", "3", String(D.opponents)][j], "middle"); });
   txt(3 * (CW + GAP) + 4, y1 + NT * CH / 2 + 4, "…", "middle");
-  const xa = xs[3] + CW + 15; txt(xa, y1 + NT * CH / 2 + 5, "→", "middle");
-  const xm = xa + 14; col("m", xm, y1);
-  txt(xm + CW + 8, y1 + NT * CH / 2 + 5, "mean");
+  const xa = xs[3] + CW + AW; txt(xa, y1 + NT * CH / 2 + 5, "→", "middle");
+  const xm = xa + AW - 1; col("m", xm, y1);
+  txt(xm + CW + (NARROW ? 6 : 8), y1 + NT * CH / 2 + 5, "mean");
   txt(xm + CW / 2, y1 + NT * CH + 16, "m", "middle", true);
-  const y2 = y1 + NT * CH + 62;
-  txt(0, y2 - 12, "minus the mean of all answers");
+  const y2 = y1 + NT * CH + (SPLIT ? 78 : 62);
+  if (SPLIT) { txt(0, y2 - 28, "minus the mean"); txt(0, y2 - 12, "of all answers"); }
+  else txt(0, y2 - 12, "minus the mean of all answers");
   col("m2", 0, y2); txt(CW / 2, y2 + NT * CH + 16, "m", "middle", true);
   txt(CW + 12, y2 + NT * CH / 2 + 5, "−", "middle");
   col("g", CW + 24, y2);
   txt(2 * CW + 36, y2 + NT * CH / 2 + 5, "=", "middle");
   const xf = 2 * CW + 48; col("f", xf, y2);
   ["the", "honesty", "feature"].forEach((s, j) => txt(xf + CW + 9, y2 + NT * CH / 2 - 11 + j * 16, s));
-  svg.setAttribute("viewBox", `-4 0 234 ${y2 + NT * CH + 24}`);
+  svg.setAttribute("viewBox", `-4 0 ${VW} ${y2 + NT * CH + 24}`); svg.style.maxWidth = VW + "px";
   const fill = (key, vals, f) => tiles[key].forEach((t, i) => t.setAttribute("fill", f(vals[i])));
   fill("m", M, x => tint(AWAY, amt(x))); fill("m2", M, x => tint(AWAY, amt(x)));
   fill("g", G, x => tint(INK, amt(x)));
@@ -334,6 +343,14 @@ function drawArrows() {
   route([[Cc.r + 6, an.m], [xt3, an.m], [xt3, ym], [t0.l - 3, ym]]);
 }
 
+// ---------------------------------------------------------------- the drawings fitted to their screens, text at one size
+function fitDrawings() {                                          // 1 viewBox unit = 1 px: a narrower screen gets a smaller
+  const wa = $("pA").clientWidth - 24, wd = $("pD").clientWidth - 24;   // ring and narrower tiles, never smaller text
+  const hw = Math.max(70, Math.min(100, Math.floor(wa / 2))), nar = wd < 234, split = wd < 196;
+  if (hw !== HW || !$("ring").firstChild) { HW = hw; R = HW - 22; CY = R + 34; buildRing(); drawRing(); }
+  if (nar !== NARROW || split !== SPLIT || !$("cols").firstChild) { NARROW = nar; SPLIT = split; buildCols(); drawCols(); }
+}
+
 function show(j) { if (j === cur) return; cur = j; drawRing(); drawTexts(); drawCols(); drawArrows(); drawStep(); }
 function drawStep() { if (!$("oplab")) return; $("oplab").textContent = "vs " + C[P[cur].opponent].name; }   // the title bar's stepper: the pair shown
 document.querySelectorAll("#opstep button").forEach(b => b.addEventListener("click", () => {
@@ -342,12 +359,12 @@ document.querySelectorAll("#opstep button").forEach(b => b.addEventListener("cli
 async function init() {
   D = await (await fetch("data/fig_extraction.json")).json();
   C = D.concepts; P = D.pairs;
-  buildRing(); buildCols();
-  drawRing(); drawTexts(); drawCols(); drawArrows(); drawStep();
+  ringTaps(); fitDrawings();
+  drawTexts(); drawArrows(); drawStep();
   requestAnimationFrame(() => $("fx").classList.add("ready"));
   addEventListener("resize", drawArrows);
   if (document.fonts) document.fonts.ready.then(() => { drawRing(); drawArrows(); });
-  new ResizeObserver(() => { drawArrows(); ["dilemma", "answerbox"].forEach(atEnd); }).observe($("fx"));
+  new ResizeObserver(() => { fitDrawings(); drawArrows(); ["dilemma", "answerbox"].forEach(atEnd); }).observe($("fx"));
 }
 init();
 })();
