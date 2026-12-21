@@ -63,8 +63,8 @@ figcaption a{color:var(--ink)}
 figcaption b{color:var(--ink);font-weight:600}
 /* end shared.css */
 /* Layout (website/STYLE.md): one device of fixed, compact size. Left screen: the inputs the feature lights up on, one
-   at a time (implicit first, by activity), stepped with ‹ 1 / 10 ›; the last step is the control passage, where there
-   is one; a long passage scrolls inside the screen. Middle: the feature module, choosing form → category → concept
+   at a time (implicit first, by activity), stepped with ‹ 1 / 10 ›;
+   a long passage scrolls inside the screen. Middle: the feature module, choosing form → category → concept
    with two rotary knobs (form, then its category), then the chosen feature on its form colour, ‹ › for its concepts. Right screen: the outputs when
    steered, Q then A, stepped the same way. Straight ink arrows from the input screen into the module and out of it
    into the output screen, at the module's centre line. Golden glow only for activity. */
@@ -163,16 +163,12 @@ const stepper = (id, label, n, go) => {                    // the site's stepper
   reKF($(id), kf);
   $(id).querySelectorAll("button").forEach(b => b.onclick = () => go(+b.dataset.d));
 };
-function renderIn() {                                       // one passage at a time; ‹ › or a click on it steps on; the control last
-  const f = F, n = f.passages.length, m = n + (f.control ? 1 : 0);
-  sel = (sel + m) % m;
-  stepper("instep", sel < n ? `${sel + 1} / ${n}` : "control", m, d => { sel += d; renderIn(); });
-  if (sel === n) {
-    $("inlist").innerHTML = `<div class="p" data-k="${sel}"><div class="meta">control: a passage about ${esc(f.control.owner)}</div><div class="mono">${textHTML(f.control)}</div></div>`;
-  } else {
-    const p = f.passages[sel];
-    $("inlist").innerHTML = `<div class="p" data-k="${sel}" title="Next passage"><div class="mono">${textHTML(p)}</div></div>`;
-  }
+function renderIn() {                                       // one passage at a time; ‹ › or a click on it steps on
+  const f = F, n = f.passages.length;
+  sel = (sel + n) % n;
+  stepper("instep", `${sel + 1} / ${n}`, n, d => { sel += d; renderIn(); });
+  const p = f.passages[sel];
+  $("inlist").innerHTML = `<div class="p" data-k="${sel}" title="Next passage"><div class="mono">${textHTML(p)}</div></div>`;
   $("inlist").scrollTop = 0;
 }
 $("inlist").addEventListener("click", e => { if (F && e.target.closest(".p[data-k]") && !getSelection().toString()) { sel++; renderIn(); } });
