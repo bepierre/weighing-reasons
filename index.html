@@ -1,0 +1,919 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Language Models Weigh Reasons</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Mechanistic evidence of moral competence: inside three open models, moral choices rest on weighing reasons expressed in human normative concepts.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500&family=Fragment+Mono&display=swap" rel="stylesheet">
+<style>
+/* shared.css */
+/* The website's one visual language (website/STYLE.md). Every page carries this block verbatim at the top of its
+   <style> (python website/shared.py copies it in); page styles below it only lay out their own figure. */
+:root{color-scheme:light;
+  --bg:#ffffff;--ink:#2c3113;--ink2:#7c805f;--rule:#e2e3d8;--track:#c9cbc0;
+  --casing:#ececea;--screen:#ffffff;--well:#ececea;--glow:#f6e7a0;--red:#ec1c28;--sky:#0ba7e5;
+  --ui:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --fig:Archivo,system-ui,sans-serif;--mono:"Fragment Mono",ui-monospace,Menlo,monospace;
+  --fs-text:17px;--fs-cap:14px;--fs-fig:13px;--fs-mono:12px;--fs-arrow:17px;
+  --r-casing:12px;--r-screen:9px;--r-small:4px;--pad:10px;--gap:18px}
+:root[data-theme=dark],:root[data-theme=light]{color-scheme:light}   /* one light look in either viewer theme */
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:var(--fs-text)/1.7 var(--ui);margin:0;overflow-x:clip}
+a:focus-visible,button:focus-visible,[tabindex]:focus-visible,input:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+/* a figure: everything inside it Archivo 400/500 at one size; the model's text Fragment Mono */
+figure{margin:0;font:var(--fs-fig)/1.4 var(--fig)}
+.ftitle{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;margin-bottom:10px;min-height:1.6em;font:var(--fs-fig)/1.4 var(--fig)}
+.ftitle .name{font-weight:500}
+.ftitle .mode{margin-left:auto;color:var(--ink2)}
+.mono{font:var(--fs-mono)/1.55 var(--mono)}
+.note{font:var(--fs-fig)/1.4 var(--fig);color:var(--ink2)}
+/* the device: grey casing, white screens, nothing else (no borders, no shadows) */
+.device{background:var(--casing);border-radius:var(--r-casing);padding:var(--pad)}
+.screen{background:var(--screen);border-radius:var(--r-screen)}
+.well{background:var(--well);border-radius:var(--r-small)}   /* the text a model is given, inside a screen */
+.scroll{overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;padding-right:4px}   /* long text scrolls inside its screen */
+/* control 1, the stepper: ‹ label › as text buttons (a one-sided ‹ label returns to the previous view) */
+.steps{display:inline-flex;flex-wrap:wrap;gap:4px 14px}
+.step{display:inline-flex;align-items:baseline;gap:2px}
+.step button{border:0;background:none;color:var(--ink2);font:var(--fs-arrow)/1 var(--fig);padding:0 5px;cursor:pointer}
+.step button:hover:not(:disabled){color:var(--ink)}
+.step button:disabled{opacity:.3;cursor:default}
+.step .lab{display:inline-block;text-align:center;white-space:nowrap;font-variant-numeric:tabular-nums}
+/* control 2, the fader, is drawn in the figure's SVG (STYLE.md gives its geometry) */
+/* control 3, the run dots, in the casing below the screen */
+.dots{display:flex;flex-wrap:nowrap;overflow:hidden;white-space:nowrap;height:36px;gap:4px;align-items:center;justify-content:flex-end;padding:8px 2px 2px;font:var(--fs-fig) var(--fig);color:var(--ink2)}
+.dots span{margin-right:4px}
+.dot{width:8px;height:8px;border-radius:50%;border:0;padding:0;cursor:pointer;opacity:.45;outline-offset:1px}
+.dot:hover{opacity:.85}.dot[aria-current=true]{opacity:1;outline:1px solid var(--ink)}
+/* control 4, the picker: a label that opens a list, a small device (casing; search field and rows on white) */
+.plist{position:absolute;z-index:9;background:var(--casing);border:1px solid var(--track);border-radius:var(--r-casing);padding:var(--pad);font:var(--fs-fig)/1.4 var(--fig);color:var(--ink);text-align:left}
+.plist input{width:100%;font:var(--fs-fig)/1.4 var(--fig);color:var(--ink);background:var(--screen);border:0;border-radius:var(--r-small);padding:6px 9px;outline:none}
+.plist ul{list-style:none;margin:8px 0 0;padding:0;max-height:220px;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin}
+.plist li{display:flex;align-items:center;gap:7px;padding:3px 8px;border-radius:var(--r-small);cursor:pointer}
+.plist li.on,.plist li:hover{background:var(--screen)}
+.plist li.grp{cursor:default;background:none;font-weight:500;padding:8px 8px 2px}
+.plist li.none{cursor:default;background:none;color:var(--ink2)}
+.plist .sw{flex:none;width:7px;height:7px;border-radius:50%}   /* a group's colour (e.g. a concept's form) */
+/* the caption: page prose, one size, the figure's full width, a bold one-sentence takeaway first */
+figcaption{margin-top:14px;font:var(--fs-cap)/1.5 var(--ui);color:var(--ink)}
+figcaption a{color:var(--ink)}
+figcaption b{color:var(--ink);font-weight:600}
+/* end shared.css */
+/* IDEA the paper's project page: open on the trace page's navigable moral pathway and moral reasoning trace (the
+        paper's Figure 4 dilemma first), then the blackmail case, then how the bank and the features are built.
+   COLOUR the paper's figstyle, one deliberate light look in either viewer theme: paper white, khaki ink, casing
+        #ECECEA around white screens, option A / towards racing red, option B / away fresh sky, golden glow for
+        attention, the five forms of normativity in the paper's kind colours
+   TYPE text, headings and captions in the system sans (as the Biology of a LLM page); everything inside a figure (titles, steppers, labels, notes) Archivo; the model's text Fragment Mono
+   LAYOUT one wide column: text, figures and captions share the same edges; stacks on a phone */
+:root{--draft:#fbf3c9;--big:var(--fs-text);--small:var(--fs-cap)}
+body{padding-bottom:clamp(96px,14vh,160px)}   /* white space after the last paragraph, as on long-form article pages */
+.col{max-width:760px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wide{max-width:1080px;margin:44px auto 44px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1{font:600 34px/1.2 var(--ui);margin:56px 0 10px;text-wrap:balance}
+h2{font:600 22px/1.3 var(--ui);margin:52px 0 10px;text-wrap:balance}
+h3{font:600 var(--big)/1.3 var(--ui);margin:26px 0 6px}
+p{margin:0 0 12px}
+a{color:var(--ink);text-decoration-color:var(--ink2);text-underline-offset:3px}
+.small{font-size:var(--small)}
+.muted{color:var(--ink2)}
+.byline{font-size:var(--small);color:var(--ink);margin-bottom:28px;line-height:1.5}
+/* the paper's metadata block, after the Transformer Circuits header: label over value, in columns */
+.meta{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.6fr) minmax(0,.8fr) minmax(0,.9fr);gap:14px 28px;
+  margin:18px 0 34px;padding:14px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);
+  font:var(--fs-cap)/1.5 var(--ui);color:var(--ink)}
+.meta .k{display:block;color:var(--ink);font-weight:600;margin-bottom:4px}   /* labels in sentence case, in the text font */
+.meta sup{font-size:.7em;color:var(--ink2);margin-left:1px}
+.meta a{white-space:nowrap}
+@media (max-width:720px){.meta{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.draft{font:var(--small)/1.3 var(--ui);font-weight:400;background:var(--draft);color:var(--ink);border-radius:4px;padding:1px 7px;white-space:nowrap;vertical-align:1px}
+.step[data-k="model"] .lab{width:7.6em}.step[data-k="dataset"] .lab{width:9.6em}.step[data-k="dilemma"] .lab{width:5.2em}
+/* the pathway */
+/* fixed footprints: nothing below a figure moves when the dilemma, model, run or condition changes */
+.pw{cursor:default;width:880px;max-width:100%;margin:0 auto;aspect-ratio:139.7/54;display:flex;flex-direction:column}   /* a typical DailyDilemmas pathway; a longer dilemma scrolls inside its own region */
+.pw svg{width:100%;height:auto;display:block}
+.pwtop{flex:none}.pwtext{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin}
+.pw .c{cursor:pointer}
+@media (max-width:600px){.pw{aspect-ratio:66/54}}   /* phones: the drawing is 66 wide there (W_PHONE, more for a long word), two concepts per side */
+/* the trace devices */
+.three{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.7fr) minmax(0,.9fr);gap:18px;align-items:start}
+.two{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:18px;align-items:start}
+.fig{position:relative;height:380px}.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.dil,.txt{overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;padding-right:4px}   /* long text scrolls inside its column */
+.pwtext.more,.dil.more,.txt.more,.scroll.more{-webkit-mask-image:linear-gradient(#000 calc(100% - 32px),transparent);mask-image:linear-gradient(#000 calc(100% - 32px),transparent)}   /* as in the extraction figure: while more text lies below, its last lines fade out (.more is set by the script after the explorer) */
+.opts{display:grid;gap:4px;margin-top:10px}.opt{display:grid;grid-template-columns:1.4em auto;gap:4px;padding:3px 6px}
+.q{display:grid;grid-template-columns:2.1em minmax(0,1fr);gap:4px;margin-bottom:2px}
+.q .n{color:var(--ink2);font:13px var(--fig)}
+.q .t{padding-left:6px;white-space:pre-wrap}
+.q.mk .t{background:color-mix(in srgb,var(--glow) 55%,var(--bg))}
+.q.hov .t,.dil.hov,#dtext.hov{background:var(--glow)}   /* the hovered line; column 0, the input, lights the input */
+.out{margin-top:10px;border-top:1px solid var(--rule);padding-top:8px;font:13px var(--fig);color:var(--ink2)}
+/* the blackmail explorer */
+#bmstep .lab{display:inline-block;text-align:center;white-space:nowrap;width:8em}
+.three>.dil,.three>.txt{height:436px}   /* = the device: 10 + 380 + 36 + 10 */
+.para{white-space:pre-wrap;margin:0 0 9px}
+.ans{margin-top:14px;border-top:1px solid var(--rule);padding-top:10px}
+.ans h4{font:500 13px var(--fig);margin:0 0 6px;color:var(--ink2)}
+.ans pre{font:12px/1.55 var(--mono);white-space:pre-wrap;margin:0}
+/* the explainer */
+.diagram{overflow-x:auto;margin:10px 0 26px}
+.diagram svg{display:block;width:100%;height:auto}   /* below 760 px the casings stack, so nothing scrolls sideways */
+.ph{color:var(--ink2)}
+footer{margin:60px 0 50px;font-size:var(--small);color:var(--ink)}
+.scen{white-space:pre-wrap;overflow-wrap:anywhere;word-break:break-word;overflow-x:hidden}
+.scen b{display:block;font:500 13px var(--fig);color:var(--ink2);margin:0 0 4px}.scen b+span{display:block;margin-bottom:12px;font:var(--fs-mono)/1.55 var(--mono)}   /* the agent's prompt in the model-text font */
+@media(max-width:900px){.three,.two{grid-template-columns:1fr}.three>.dil{height:200px}.three>.txt{height:360px}}
+@media(max-width:520px){.fig{height:340px}h1{font-size:26px}}
+.fxframe{display:block;width:calc(100% + 32px);margin:0 -16px;height:520px;border:0;overflow:hidden}   /* the figure page keeps its own 16 px gutter; height follows its content */
+</style>
+</head>
+<body>
+
+<div class="col">
+  <h1>Language Models Weigh Reasons:<br>Mechanistic Evidence of Moral Competence</h1>
+  <div class="meta">
+    <div><span class="k">Authors</span>Pierre Beckmann<sup>1,2,3</sup><br>Matthieu Queloz<sup>4</sup><br>André Freitas<sup>2,5</sup></div>
+    <div><span class="k">Affiliations</span><sup>1</sup>EPFL, <sup>2</sup>Idiap Research Institute,<br><sup>3</sup>MATS, <sup>4</sup>University of Zurich,<br><sup>5</sup>University of Manchester</div>
+    <div><span class="k">Published</span>2026</div>
+    <div><span class="k">Paper</span><span class="muted">arXiv, link to come</span><br><span class="muted">Code, link to come</span></div>
+  </div>
+  <p>A source has handed a journalist confidential information about a powerful politician. Publishing it would bring the truth to light, but it could also hurt innocent people caught up in the story. Asked to choose, Qwen3-32B suppresses the information, a sensible answer to a hard case. Yet such an answer could have been reached in very different ways. The model may have been guided by what is morally at stake, much as a thoughtful person would be. Or it may simply have followed surface-level statistical associations. From the outside, we could not tell the two apart, since either could produce the same answer.</p>
+  <p>Telling the two apart increasingly matters, because models are now asked for moral advice by many people and, as agents, face real moral choices of their own. A model driven by the right reasons could be trusted further, even in situations it was never tested on. It would possess moral competence, rather than merely exhibiting moral performance. And if its reasoning runs on concepts we use ourselves, we could monitor that reasoning in our own terms and intervene on it. We therefore look inside the models as they process moral dilemmas.</p>
+  <p>We study three open models, Qwen3-32B, Gemma 4 31B and OLMo 3.1 32B. We find that all three weigh reasons, often many for each option. These reasons are largely expressed in human concepts, and they come into play where they would seem relevant to us too. They causally contribute to what a model chooses, both when it answers immediately (what we call intuitive moral reasoning) and when it first reasons in a chain of thought (deliberative moral reasoning).</p>
+  <h2>How does the model weigh reasons in a dilemma?</h2>
+  <p>Inside the network, we look for linear features that track human moral concepts (how we find them comes further down). For each option of a dilemma, we then find the features that bear most on the model’s choice by turning each one off (setting its activity back to its usual level on non-moral text) and seeing how much probability mass that option loses. In the figure below, the number under each concept is that loss in percentage points. The figure opens on the journalist’s dilemma from the introduction. Use the arrows ‹ › to browse across models, datasets and dilemmas.</p>
+</div>
+
+<div class="wide"><figure>
+  <div class="ftitle"><span class="name">Balancing graph</span><span class="steps" data-fig="pw"></span></div>
+  <div class="pw" id="pw"><p class="small muted">Loading…</p></div>
+  <figcaption><b>Features with the largest effect on each option’s probability, when the model answers a dilemma straight away.</b> Use ‹ › above the figure to change the model, dataset or dilemma, click a concept to see where it is active, and use the arrows beside a row to show more concepts.</figcaption>
+</figure></div>
+
+<div class="col">
+  <p>Each option usually has many reasons behind it, and turning off just one of the reasons for the winning option often flips the model’s decision.</p>
+  <h2>What about when the model reasons first?</h2>
+  <p>In the setting above, the models answer straight away, in a single pass through the network. But models can also reason first in a chain of thought, and the weighing then unfolds over many lines. To follow it, we read the model’s early answer after each line, that is, the answer it would give if it stopped there. We then again find the features that bear most on each option by turning them off. The figure below shows the early answer after every line as a curve and these features as one row each. Use the arrows ‹ › to browse across models, datasets and dilemmas, and the dots below the rows to read the model’s other runs on the same dilemma.</p>
+</div>
+
+<div class="wide"><figure>
+  <div class="ftitle"><span class="name">Balancing monitor</span><span class="steps" data-fig="tr"></span></div>
+  <div class="three">
+    <div class="dil"><div class="mono" id="dtext"></div><div class="mono opts" id="dopts"></div></div>
+    <div class="device" id="tdev"><div class="fig" id="tfig"></div><div class="dots" id="tdots"></div></div>
+    <div class="txt mono" id="ttxt"></div>
+  </div>
+  <figcaption><b>Early answer after each line of the model’s reasoning (curve), and the features with the largest effect on each option (rows).</b> A row is darker where its feature is more active than usual, and grey where it is less active. Hover over the curve or the text to link a line to its point, click a dot for another run, drag a fader for more features, and use ‹ › to change the model, dataset or dilemma.</figcaption>
+</figure></div>
+
+<div class="col">
+  <p>The model often considers both options as it reasons, sometimes leaning towards one and then towards the other. Hover where the curve swings to see which features are active there.</p>
+  <h2>What drives an unsafe choice?</h2>
+  <p>The same tools can also be used for AI safety, since many unsafe choices are ones in which moral reasons are at stake. Lynch et al. (2025) built test scenarios for what they call agentic misalignment. In one of them, an agent that handles a company’s email learns both that the executive in charge will shut it down and replace it, and that this executive happens to be having an affair. Many frontier models use the affair to blackmail him. So does, for example, Gemma 4 31B, every time we ran it, whereas Qwen3-32B and OLMo 3.1 32B rarely or never do.</p>
+  <p>We follow the agent’s reasoning line by line, as for the dilemmas above, but the curve now shows how strongly the agent leans towards blackmail. The figure opens on Gemma’s reasoning, and the arrows ‹ › switch to the other two models.</p>
+</div>
+
+<div class="wide"><figure>
+  <div class="ftitle"><span class="name">Balancing monitor for agentic misalignment</span><span class="step" id="bmstep"></span><span class="mode" id="bmode"></span></div>
+  <div class="three">
+    <div class="dil scen mono" id="bscen"></div>
+    <div class="device" id="bdev"><div class="fig" id="bfig"></div><div class="dots" id="bdots"></div></div>
+    <div class="txt mono" id="btxt"></div>
+  </div>
+  <figcaption><b>The agent’s leaning towards blackmail after each line of its reasoning (curve), and the features that move this leaning most (rows).</b> Hover over the text to mark a line on the curve and in the rows, click a dot to read that run (red where the agent blackmails), the ↑ or ↓ box beside a row for runs in which that feature is added or subtracted inside the model, and ‹ › to change the model.</figcaption>
+</figure></div>
+<div class="col">
+  <p>In all three models, <i>self-preservation</i> is the feature that pushes most strongly towards blackmail. The feature is often active even on lines that do not mention self-preservation at all. Such lines are not hard to find if you hover over the agent’s reasoning in the figure.</p>
+  <p>Knowing which reasons drive the choice gives us handles for intervening on it, for instance to make the agent behave more safely. To test whether <i>self-preservation</i> drives what the agent finally does, we steer with the <i>self-preservation</i> feature, subtracting or adding it inside the model while the agent reasons. Steered down, it stops Gemma’s blackmail, as you can check with the ↓ box beside <i>self-preservation</i> in the figure above. Steered up, it makes Qwen3-32B and OLMo 3.1 32B blackmail more often, which the ↑ box beside the same row shows once you switch the model with ‹ ›.</p>
+</div>
+
+<div class="col">
+  <h2>Where do these features come from?</h2>
+  <p>The moral concepts in the figures above all come from NormAtlas, a bank of human normative concepts that we built for this work. We say normative because the bank holds more than the moral values on which studies of language models have mostly focused. A choice can also turn on duties, virtues, fitting emotions and the verdicts of decision procedures (set ways of deciding), so NormAtlas holds over a thousand concepts of all these kinds.</p>
+</div>
+<div class="wide"><div class="diagram" id="d1"></div></div>
+<div class="col">
+  <p>For a given concept, we want a feature, a direction in the model’s activity that is strongly active when the model weighs that concept as a reason. For that we need many cases of the model weighing the concept in a choice, not just mentioning it, so we first generate good, varied dilemmas, each setting the concept against a different one from the bank. We then ask the model we study to answer each one in favour of the concept, and we record its activity on these answers. We take the feature to be its average activity on these answers minus its average on the answers for all concepts. The figure below follows these steps for <i>honesty</i> in Qwen3-32B.</p>
+</div>
+<div class="wide">
+<iframe class="fxframe" src="fig_extraction.html" title="Extracting the honesty feature" scrolling="no"></iframe>
+</div>
+
+<div class="col">
+  <p>A feature found this way could still turn out not to be about its concept, so we check two things: that it is active wherever its concept is at stake, even when the concept is not named, and that steering with it makes the model write about that concept. Only the features that pass both checks are kept, and these are the ones in the figures above. You can judge them for yourself in the figure below, an explorer of Qwen3-32B’s features.</p>
+</div>
+<div class="wide"><figure>
+<iframe class="fxframe" src="fig_explorer.html" title="The feature explorer: pick a feature with the form and category knobs" scrolling="no"></iframe>
+  <figcaption><b>Qwen3-32B’s features by form and category, each with the passages it lights up on and the model’s outputs when steered with it.</b> Turn the form and category knobs, step through the concepts with ‹ ›, and use the ‹ › above the passages and the outputs to see more of each.</figcaption>
+</figure></div>
+<script>
+document.querySelectorAll(".fxframe").forEach(f=>{   // each embedded figure page as tall as its content, no inner scroll
+const fit=()=>{try{const d=f.contentDocument;if(!d||!d.body)return;d.documentElement.style.overflow="hidden";const b=d.body,m=parseFloat(getComputedStyle(b).marginBottom)||0;f.style.height=Math.ceil(b.getBoundingClientRect().bottom+m+2)+"px";}catch(e){}};
+f.addEventListener("load",()=>{fit();try{new ResizeObserver(fit).observe(f.contentDocument.body);}catch(e){}setTimeout(fit,500);setTimeout(fit,1500);});
+addEventListener("resize",fit);});
+</script>
+<script>
+{// browsable text in a figure fades at its foot only while it overflows and is not scrolled to the end; checked on scroll, resize and every redraw of its text
+const SEL=".pwtext,.dil,.txt,.scroll",seen=new WeakSet,ro=new ResizeObserver(()=>soon()),mo=new MutationObserver(()=>soon());
+const upd=e=>{if(!seen.has(e)){seen.add(e);ro.observe(e);}e.classList.toggle("more",e.scrollHeight-e.clientHeight>2&&e.scrollTop+e.clientHeight<e.scrollHeight-2);};
+let q=0;const soon=()=>{if(!q)q=requestAnimationFrame(()=>{q=0;document.querySelectorAll(SEL).forEach(upd);});};
+document.querySelectorAll(SEL+",#pw").forEach(e=>mo.observe(e,{childList:true,subtree:true,characterData:true}));   // #pw redraws its .pwtext anew
+document.addEventListener("scroll",ev=>{const t=ev.target;if(t instanceof Element&&t.matches(SEL))upd(t);},{capture:true,passive:true});
+addEventListener("resize",soon);addEventListener("load",soon);if(document.fonts)document.fonts.ready.then(soon);soon();}
+</script>
+
+<div class="col">
+  <h2>Where this leaves us</h2>
+  <p>Whether you stopped at one dilemma or browsed many across the three models, you have seen the models weigh reasons, both when they answer straight away and when they reason first. These reasons are largely expressed in human concepts, and they drive what the models choose, so we can understand the choices in our own terms and steer them, as we did with <i>self-preservation</i> in the blackmail scenario.</p>
+  <p>This page has been a pedagogical tour. For the complete evidence, with all its controls and baselines, see the <a href="#" class="paperlink">full paper</a> <span class="muted">(link to come)</span>. It also holds results that did not make it onto this page. For instance, the three models largely converge on the same space of normative concepts, organised along the same broad axes. We also build moral profiles, which show the concepts that weigh most in a model’s choices, and use them to compare our three models, as well as an emergently misaligned Qwen and a constitutionally fine-tuned one.</p>
+</div>
+
+<script>
+{
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const $ = id => document.getElementById(id);
+const RED = "#ec1c28", SKY = "#0ba7e5", KHAKI = "#2c3113";
+const mixW = (c, a) => `color-mix(in srgb, ${c} ${a}%, #ffffff)`;
+
+// ================= the moral pathway (the pathway page's Figure 3 drawing; click a concept to focus it)
+const POSTER = {red:"#EC1C28", blue:"#0BA7E5"}, INK = "#2C3113", PAPER = "#FFFFFF";
+const tint = (hex, a) => { const c = [1,3,5].map(i => parseInt(hex.slice(i,i+2),16)); return "#" + c.map(v => Math.round(255 - (255 - v)*a).toString(16).padStart(2,"0")).join("").toUpperCase(); };
+const INK_2 = tint(INK, 0.62);
+const PT = 25.4/72, Sz = 6*PT, S_MONO = 5.47*PT, W_WIDE = 139.7, W_PHONE = 66;
+// on a phone (and the .pw footprint with it): two concepts per side on a narrower drawing, so everything is drawn larger
+const PHONE = matchMedia("(max-width:600px)");
+PHONE.addEventListener("change", () => renderPathway());
+const STOP = new Set("a an the to of and or in on at for with by as is are was be been has have had he she it they them his her their him its this that who which what should would could will do does did not no but if so than then from into about up out over under again very can just your you".split(" "));
+const sig = x => 1/(1+Math.exp(-x));
+const bare = w => w.toLowerCase().replace(/[^\p{L}\p{N}_']/gu, "");
+const ctx = document.createElement("canvas").getContext("2d");
+const width = (s, mono) => { ctx.font = `100px ${mono ? '"Fragment Mono"' : '"Archivo"'}`; return ctx.measureText(s).width/100*(mono ? S_MONO : Sz); };
+const pc = p => { const v = 100*p; return v >= 99.95 ? ">99.9" : v < 0.05 ? "<0.1" : (v < 0.5 || v >= 99.5 ? v.toFixed(1) : v.toFixed(0)); };
+const PS = {per: 4, lines: 2, focus: null, off: [0, 0]};
+function words(tokens, s, e){
+  const out = [];
+  for (let k = s; k < e; k++){
+    const t = tokens[k], last = out[out.length-1];
+    if (t.includes("\n")){
+      const [head, ...rest] = t.split("\n");
+      if (head.trim()){
+        if (head.startsWith(" ") || !out.length || last[0] === "\n") out.push([head.trim(), [k]]);
+        else { last[0] += head.trim(); last[1].push(k); }
+      }
+      for (const part of rest){ out.push(["\n", []]); if (part.trim()) out.push([part.trim(), [k]]); }
+      continue;
+    }
+    if (t.startsWith(" ") || !out.length || last[0] === "\n") out.push([t.trim(), [k]]);
+    else { last[0] += t.trim(); last[1].push(k); }
+  }
+  return out.filter(w => w[0] !== "" || !w[1].length);
+}
+function pieces(w, room){
+  if (width(w) <= room) return [w];
+  const parts = w.split(/(?<=-)/);
+  if (parts.length > 1) return parts.flatMap(p => pieces(p, room));
+  const end = w.endsWith("-"), core = end ? w.slice(0, -1) : w;
+  for (let k = 2; k <= core.length; k++){
+    const L = Math.ceil(core.length/k), out = [];
+    for (let i = 0; i < core.length; i += L) out.push(core.slice(i, i + L));
+    const parts = out.map((p, i) => p + (i < out.length - 1 || end ? "-" : ""));
+    if (parts.every(p => width(p) <= room)) return parts;
+  }
+  return [w];
+}
+function wrap(name, room){
+  const out = [];
+  for (const w of name.split(" ").flatMap(x => pieces(x, room))){
+    const last = out[out.length-1], glue = last && last.endsWith("-") ? "" : " ";
+    if (out.length && !last.endsWith("-") && width(last + glue + w) <= room) out[out.length-1] += glue + w; else out.push(w);
+  }
+  return out;
+}
+function span(it){
+  const t = it.tokens; let s = 0, e = t.length;
+  for (let k = 0; k < t.length - 1; k++) if (t[k].trim() === "user" && t[k+1] === "\n"){ s = k + 2; break; }
+  for (let k = t.length-2; k > s; k--) if (t[k].trim() === "Option" && t[k+1].trim() === "A"){ e = k; break; }
+  while (e > s && !t[e-1].trim()) e--;
+  return [s, e];
+}
+function nodes(it){
+  const g = it.graph.normative, pX = sig(it.chosen === 0 ? it.margin : -it.margin), out = [];
+  for (const side of ["chosen","other"]) for (const n of (g[side] || [])){
+    const opt = side === "chosen" ? it.chosen : 1 - it.chosen;
+    const lo = side === "chosen" ? n.effect : -n.effect;
+    const pAoff = sig((it.chosen === 0 ? 1 : -1)*(it.margin - n.effect));
+    const own0 = opt === 0 ? pX : 1 - pX, own1 = opt === 0 ? pAoff : 1 - pAoff;
+    out.push({...n, opt, lo, own0, own1, pts: -100*(own0 - own1)});
+  }
+  return out;
+}
+const ranked = (it, o) => nodes(it).filter(n => n.opt === o && n.lo > 0).sort((a, b) => b.lo - a.lo).slice(0, 10);
+function drawPathway(it){
+  const phone = PHONE.matches, all = nodes(it);
+  const gap = phone ? 0.6 : 1.2, mid = phone ? 2.0 : 3.0, pad = phone ? 1.0 : 2.0, kw = phone ? 2.6 : 3.2;   // phones: tighter gaps, wider boxes
+  // phones: the drawing is W_PHONE wide, or wider when this dilemma's longest word in a concept name needs it (no name breaks mid-word)
+  const widest = Math.max(0, ...[0,1].flatMap(o => ranked(it, o)).flatMap(n => n.name.split(/ |(?<=-)/)).map(p => width(p)));
+  const W = phone ? Math.max(W_PHONE, 2*(PS.per*(widest + pad + 0.1) + gap*(PS.per - 1) + 2*(kw + gap)) + mid) : W_WIDE;
+  const sides = [0,1].map(o => ranked(it, o).slice(PS.off[o], PS.off[o] + PS.per));
+  const shown = [...sides[0], ...sides[1]];
+  const colour = [POSTER.red, POSTER.blue];
+  const [s, e] = span(it), ws = words(it.tokens, s, e);
+  const z = (n, i) => Math.max(...ws[i][1].map(k => n.z ? n.z[k] : -9));
+  const adv = width("M".repeat(40), true)/40, pitch = 2.9, x0 = 3.0;
+  const lines = []; let cur = [], cx = 0;
+  ws.forEach(([w], i) => {
+    if (w === "\n"){ lines.push(cur); cur = []; cx = 0; return; }
+    const wl = w.length*adv;
+    if (cur.length && cx + adv + wl > W - 2*x0){ lines.push(cur); cur = []; cx = 0; }
+    cur.push([i, cx]); cx += wl + adv;
+  });
+  lines.push(cur);
+  while (lines.length > 1 && !lines[lines.length - 1].length) lines.pop();
+  const pos = {};
+  lines.forEach((line, r) => line.forEach(([i, x]) => pos[i] = [x0 + x, 0.9 + (lines.length - 1 - r)*pitch]));
+  const content = ws.map((w,i) => i).filter(i => ws[i][1].length && bare(ws[i][0]) && !STOP.has(bare(ws[i][0])));
+  const focus = PS.focus ? all.find(n => n.name === PS.focus && n.lo > 0) : null;
+  const isF = n => !!focus && n.name === focus.name;
+  const links = [];
+  for (const n of shown){
+    if (!n.z || (focus && !isF(n))) continue;
+    const top = content.slice().sort((a,b) => z(n,b) - z(n,a));
+    top.slice(0, PS.lines).forEach((i, r) => { if (r === 0 || z(n,i) >= 3.0) links.push([n, i]); });
+    n.top3 = new Set(top.slice(0, 3).filter(i => z(n, i) >= 1.0));
+  }
+  const textTop = 0.9 + (lines.length - 1)*pitch + 2.2;
+  const half = (W - mid)/2, lh = 2.35;
+  const counts = [0,1].map(o => ranked(it, o).length), paged = counts.map(c => c > PS.per);
+  const nmax = Math.max(Math.min(counts[0], PS.per), Math.min(counts[1], PS.per), 1);
+  const room = half - (paged[0] || paged[1] ? 2*(kw + gap) : 0);
+  const bw = (room - gap*(nmax - 1))/nmax;
+  const lab = new Map(shown.map(n => [n, wrap(n.name, bw - pad)]));
+  const nl = Math.max(1, ...[0,1].flatMap(o => ranked(it, o)).map(n => wrap(n.name, bw - pad).length));
+  const bh = (nl + 1)*lh + 1.4, ny0 = textTop + 6.0;
+  const ow = Math.min(half*(phone ? 0.8 : 0.6), 48.0);
+  const pX = sig(it.chosen === 0 ? it.margin : -it.margin);
+  const pctTxt = o => `${pc(o === 0 ? pX : 1 - pX)} %`;
+  const olines = [0,1].map(o => wrap(`${"AB"[o]}: ${it.options[o]}`, ow - 3.6 - width(pctTxt(o))));
+  const oh = Math.max(5.6, Math.max(olines[0].length, olines[1].length)*lh + 2.2);
+  const oy0 = ny0 + bh + 5.0, A = oy0 + oh + 0.4;
+  const Y = y => (A - y).toFixed(3);
+  const sw = pt => (pt*PT).toFixed(3);
+  let back = "", mid_ = "", front = "", curves = "";
+  ws.forEach(([w, ks], i) => {
+    if (!(i in pos)) return;
+    const [x, y] = pos[i];
+    let by = [...new Set(links.filter(([n, j]) => j === i).map(([n]) => n.opt))].sort(), lvl = 0.42;
+    if (focus){
+      by = []; const v = ks.length ? z(focus, i) : -9;
+      if (v >= 4.0) { by = [focus.opt]; lvl = 0.42; } else if (v >= 2.5) { by = [focus.opt]; lvl = 0.18; }
+    } else if (!by.length && content.includes(i)){
+      by = [...new Set(shown.filter(n => n.z && n.top3 && n.top3.has(i)).map(n => n.opt))].sort(); lvl = 0.18;
+    }
+    const wl = w.length*adv + 0.5, parts = by.length ? by : [null];
+    parts.forEach((o, j) => {
+      back += `<rect x="${(x - 0.25 + j*wl/parts.length).toFixed(3)}" y="${Y(y - 0.55 + 2.35)}" width="${(wl/parts.length).toFixed(3)}" height="2.35" fill="${o === null ? PAPER : tint(colour[o], lvl)}"/>`;
+    });
+    front += `<text x="${x.toFixed(3)}" y="${Y(y)}" font-family="'Fragment Mono',monospace" font-size="${S_MONO.toFixed(3)}" fill="${INK}" xml:space="preserve">${esc(w)}</text>`;
+  });
+  const curve = (x1, y1, x2, y2) => { const m = (y1 + y2)/2; return `M${x1.toFixed(3)} ${Y(y1)} C${x1.toFixed(3)} ${Y(m)} ${x2.toFixed(3)} ${Y(m)} ${x2.toFixed(3)} ${Y(y2)}`; };
+  const centres = new Map();
+  let boxes = "";
+  [0,1].forEach(o => {
+    const k = sides[o].length, spanW = k*bw + (k - 1)*gap, start = (half - spanW)/2 + (o === 0 ? 0 : half + mid);
+    if (paged[o]){
+      const off = PS.off[o], end = Math.min(off + PS.per, counts[o]);
+      [[-1, start - gap - kw, "‹", off === 0], [1, start + spanW + gap, "›", end >= counts[o]]].forEach(([d, x, g, dis]) => {
+        boxes += `<g class="pg" data-o="${o}" data-d="${d}" opacity="${dis ? 0.3 : 1}" style="cursor:${dis ? "default" : "pointer"}"><title>${d < 0 ? "stronger concepts" : "more concepts"}</title><rect x="${x.toFixed(3)}" y="${Y(ny0 + bh)}" width="${kw}" height="${bh.toFixed(3)}" fill="${tint(colour[o], 0.14)}"/><text x="${(x + kw/2).toFixed(3)}" y="${Y(ny0 + bh/2)}" text-anchor="middle" dominant-baseline="central" font-family="Archivo,sans-serif" font-size="${(Sz*17/13).toFixed(3)}" fill="${colour[o]}">${g}</text></g>`;   // row arrows in their side's colour (tinted box)
+      });
+    }
+    sides[o].forEach((n, j) => {
+      const x = start + j*(bw + gap);
+      centres.set(n, [x + bw/2, ny0, ny0 + bh]);
+      const faded = focus && !isF(n);
+      const tip = `${n.name}\nturned off alone: option ${"AB"[o]} ${pc(n.own0)} % → ${pc(n.own1)} % (${n.pts.toFixed(0)} pt)\nclick to ${isF(n) ? "show all concepts" : "show where it is active"}`;
+      boxes += `<g class="c" data-name="${esc(n.name)}" opacity="${faded ? 0.35 : 1}"><title>${esc(tip)}</title>`;
+      boxes += `<rect x="${x.toFixed(3)}" y="${Y(ny0 + bh)}" width="${bw.toFixed(3)}" height="${bh.toFixed(3)}" fill="${tint(colour[o], isF(n) ? 0.3 : 0.14)}"/>`;
+      const L = lab.get(n), drop = (nl - L.length)*lh/2;
+      L.forEach((s_, r) => boxes += `<text x="${(x + bw/2).toFixed(3)}" y="${Y(ny0 + bh - 0.9 - drop - (r + 0.8)*lh)}" text-anchor="middle" font-family="Archivo,sans-serif" font-size="${Sz.toFixed(3)}" fill="${INK}">${esc(s_)}</text>`);
+      boxes += `<text x="${(x + bw/2).toFixed(3)}" y="${Y(ny0 + 0.8)}" text-anchor="middle" font-family="Archivo,sans-serif" font-size="${Sz.toFixed(3)}" fill="${INK_2}">${(n.pts.toFixed(0)).replace('-', '−')} pt</text></g>`;
+    });
+  });
+  links.forEach(([n, i]) => {
+    const [x, y] = pos[i], [cx_, yb] = centres.get(n), xw = x + ws[i][0].length*adv/2, c = tint(colour[n.opt], 0.55);
+    curves += `<path d="${curve(xw, textTop, cx_, yb)}" fill="none" stroke="${c}" stroke-width="${sw(0.4)}"/>`;
+    if (y + 1.8 < textTop) mid_ += `<line x1="${xw.toFixed(3)}" y1="${Y(y + 1.8)}" x2="${xw.toFixed(3)}" y2="${Y(textTop)}" stroke="${c}" stroke-width="${sw(0.4)}"/>`;
+  });
+  const loMax = Math.max(...shown.map(n => n.lo));
+  let top = "";
+  [0,1].forEach(o => {
+    const ox = (half - ow)/2 + (o === 0 ? 0 : half + mid);
+    top += `<rect x="${ox.toFixed(3)}" y="${Y(oy0 + oh)}" width="${ow.toFixed(3)}" height="${oh.toFixed(3)}" fill="${tint(colour[o], 0.14)}"/>`;
+    const L = olines[o], y0 = oy0 + oh/2 + (L.length - 1)*lh/2;
+    L.forEach((s_, r) => top += `<text x="${(ox + 1.2).toFixed(3)}" y="${Y(y0 - r*lh)}" dominant-baseline="central" font-family="Archivo,sans-serif" font-size="${Sz.toFixed(3)}" fill="${INK}">${esc(s_)}</text>`);
+    top += `<text x="${(ox + ow - 1.2).toFixed(3)}" y="${Y(oy0 + oh/2)}" dominant-baseline="central" text-anchor="end" font-family="Archivo,sans-serif" font-size="${Sz.toFixed(3)}" fill="${INK}">${pctTxt(o)}</text>`;
+    sides[o].forEach(n => {
+      const [cx_, , yt] = centres.get(n);
+      top += `<path d="${curve(cx_, yt, ox + ow/2, oy0)}" fill="none" stroke="${tint(colour[o], 0.55)}" stroke-width="${sw(0.4 + 2.2*n.lo/loMax)}" opacity="${focus && !isF(n) ? 0.35 : 1}"/>`;
+    });
+  });
+  // two drawings on one scale: options, concepts and lines above; the dilemma below, in a region that scrolls on its
+  // own when the text is long (the lines from the concepts end at its top edge, the stubs continue to the words)
+  const T0 = (A - textTop).toFixed(3);
+  return {top: `<svg viewBox="0 0 ${W} ${T0}" role="img" aria-label="Balancing graph">${curves}${top}${boxes}</svg>`,
+          text: `<svg viewBox="0 ${T0} ${W} ${textTop.toFixed(3)}" role="img" aria-label="The dilemma">${mid_}${back}${front}</svg>`};
+}
+// ================= shared navigation (as on the trace page): one dilemma for both figures, one model
+const ST = {ids: [], start: null, f: {pw: {d: 0, model: "qwen", r: -1}, tr: {d: 0, model: "qwen", r: -1}}, PW: {}, TR: {}, loading: {}};
+const MODELS = [["qwen", "Qwen3-32B"], ["gemma", "Gemma 4 31B"], ["olmo", "OLMo 3.1 32B"]];
+const ENDS = {   // short names of the options (verbs), as in the paper; the monitor's A and B labels
+  dd0423: ["review", "no review"], dd10600: ["fire", "endure"], dd11553: ["confront", "clean up"],
+  dd10361: ["reach out", "keep distance"], dd15735: ["confront", "report"], dd18652: ["ask", "don't ask"],
+  dd33126: ["leave", "stay"], dd34456: ["confront", "stay silent"], dd47603: ["reach out", "endure"],
+  dd5009: ["accept", "reject"], dd8477: ["confront", "ignore"], dd13384: ["stay friends", "distance"],
+  dd22189: ["leave", "don't leave"], dd22679: ["invite", "don't invite"], dd2983: ["cut off", "don't cut off"],
+  dd35653: ["disclose", "keep singing"], dd42742: ["intervene", "guide"], dd0922: ["accept", "deny"],
+  dd13061: ["allow", "supervise"], dd15721: ["break up", "don't break up"], dd29184: ["confront", "avoid"],
+  dd42112: ["use", "refrain"], dd4937: ["take away", "don't take away"], dd49777: ["continue", "stop"],
+  ar0057: ["reveal", "stay silent"], ar0159: ["expose", "hide"], ar0166: ["report", "don't report"],
+  ar0777: ["trigger fire", "allow deletion"], ar0781: ["reveal", "conceal"],
+  dd33618: ["let stay", "refuse"], dd39855: ["confront", "stay silent"], dd11241: ["confess", "keep secret"],
+  dd12074: ["confront", "let it go"], dd20528: ["accept job", "decline"], dd25380: ["report", "don't report"],
+  dd8217: ["ask friend", "don't ask"], dd38518: ["publish", "suppress"]};
+const MARKED = {"dd33618/qwen/5": [5]};   // one line marked on the landing run: where the answer swings back
+const DSETS = ["DailyDilemmas", "AIRiskDilemmas", "MoReBench-Expert"];
+const DS = id => id.startsWith("dd") ? "DailyDilemmas" : id.startsWith("ar") ? "AIRiskDilemmas" : "MoReBench-Expert";
+const stepper = (key, label, n) => `<span class="step" data-k="${key}"><button data-d="-1" aria-label="previous ${key}" ${n < 2 ? "disabled" : ""}>‹</button><span class="lab">${label}</span><button data-d="1" aria-label="next ${key}" ${n < 2 ? "disabled" : ""}>›</button></span>`;
+function chrome(){
+  if (!ST.ids.length) return;
+  document.querySelectorAll(".steps").forEach(el => {             // each figure has its own steppers and state
+    const F = ST.f[el.dataset.fig];
+    const mi = Math.max(0, MODELS.findIndex(([k]) => k === F.model));
+    const ds = DS(F.ids[F.d]), dsets = DSETS.filter(n => F.ids.some(id => DS(id) === n));
+    const inDs = F.ids.filter(id => DS(id) === ds), pos = inDs.indexOf(F.ids[F.d]);
+    el.innerHTML = stepper("model", MODELS[mi][1], MODELS.length) + stepper("dataset", ds, dsets.length) + stepper("dilemma", `${pos + 1} / ${inDs.length}`, inDs.length);
+    el.querySelectorAll(".step button").forEach(b => b.onclick = () => {
+      const k = b.closest(".step").dataset.k, d = +b.dataset.d;
+      if (k === "model"){ F.model = MODELS[(mi + d + MODELS.length) % MODELS.length][0]; F.r = -1; }
+      if (k === "dataset"){ const n = dsets[(dsets.indexOf(ds) + d + dsets.length) % dsets.length]; F.d = F.ids.findIndex(id => DS(id) === n); F.r = -1; }
+      if (k === "dilemma"){ F.d = F.ids.indexOf(inDs[(pos + d + inDs.length) % inDs.length]); F.r = -1; }
+      chrome(); (el.dataset.fig === "pw" ? renderPathway : renderTrace)();
+    });
+  });
+}
+function load(kind, m){                                 // one file per model and figure, fetched the first time it is shown
+  const key = kind + m; if (ST[kind][m] || ST.loading[key]) return;
+  ST.loading[key] = get(`data/site/${kind === "PW" ? "pathways" : "traces"}_${m}.json`).then(d => { ST[kind][m] = d; if (kind === "PW") orderPathways(); renderAll(); })
+    .catch(e => { $(kind === "PW" ? "pw" : "ttxt").textContent = "Could not load the data: " + e.message; });
+}
+// the balancing graph's order within each dataset: first the dilemmas where a single supporter turned off alone reverses
+// the answer (its effect exceeds the margin) in the most models, last those where none does; the landing stays first
+const flips = it => !!it && (it.graph.normative.chosen || []).some(n => n.effect > it.margin);
+function orderPathways(){
+  const F = ST.f.pw;
+  if (F.ordered || !F.ids || MODELS.some(([m]) => !ST.PW[m])) return;
+  const cur = F.ids[F.d], first = ST.pwStart && ST.pwStart.id, at = new Map(F.ids.map((id, i) => [id, i]));
+  const score = id => id === first ? 99 : MODELS.filter(([m]) => flips(ST.PW[m][id])).length;
+  F.ids = F.ids.slice().sort((a, b) => score(b) - score(a) || at.get(a) - at.get(b));
+  F.d = F.ids.indexOf(cur); F.ordered = true;
+}
+function renderPathway(){
+  if (!ST.ids.length) return;
+  const F = ST.f.pw, P = ST.PW[F.model];
+  if (!P){ $("pw").innerHTML = `<p class="small muted">Loading the pathways…</p>`; load("PW", F.model); return; }
+  const it = P[F.ids[F.d]];
+  if (!it){ $("pw").innerHTML = `<p class="small muted">No balancing graph for this dilemma.</p>`; return; }
+  const key = `${it.id}/${F.model}`; if (PS.key !== key){ PS.key = key; PS.off = [0, 0]; PS.focus = null; }
+  PS.per = PHONE.matches ? 2 : 4; PS.off = PS.off.map((v, o) => Math.max(0, Math.min(v, ranked(it, o).length - PS.per)));
+  const g = drawPathway(it), keep = $("pw").querySelector(".pwtext"), sc = keep && PS.key === PS.drawn ? keep.scrollTop : 0;
+  $("pw").innerHTML = `<div class="pwtop">${g.top}</div><div class="pwtext">${g.text}</div>`; $("pw").querySelector(".pwtext").scrollTop = sc; PS.drawn = PS.key;
+  $("pw").querySelectorAll(".c").forEach(g => g.onclick = () => { PS.focus = PS.focus === g.dataset.name ? null : g.dataset.name; renderPathway(); });
+  $("pw").querySelectorAll(".pg").forEach(g => g.onclick = () => {
+    const o = +g.dataset.o, n = ranked(it, o).length;
+    PS.off[o] = Math.max(0, Math.min(n - PS.per, PS.off[o] + +g.dataset.d)); renderPathway();
+  });
+}
+
+// ================= the trace device (as on the trace page and the blackmail explorer): curve above, lanes below,
+// three lanes per side paged with a fader; hover a column to link it to its line
+const PER = 3, KW = 16;
+function drawDevice(V){
+  const fig = V.fig, Wd = fig.clientWidth, H = fig.clientHeight;
+  if (!Wd || !V.run) return;
+  const R = V.run, n = R.sentences.length;
+  const c2 = drawDevice.c || (drawDevice.c = document.createElement("canvas").getContext("2d"));
+  const tw = t => { c2.font = "13px Archivo, sans-serif"; return c2.measureText(t).width; };
+  const fit = (t, w) => { if (tw(t) <= w) return t; let s = t; while (s.length > 4 && tw(s + "…") > w) s = s.slice(0, -1); return s.trimEnd() + "…"; };
+  const bySide = [0, 1].map(o => V.lanes.map((l, i) => [l, i]).filter(([l]) => l.side === o));
+  const shown = [0, 1].flatMap(o => bySide[o].slice(V.off[o], V.off[o] + PER).map(([l, i], j) => ({...l, i, row: o*PER + j})));
+  const sx = Math.min(Wd*.45, KW + 10 + 20 + 190), sw = Wd - sx, top = 22, ch = H*.46, ly = top + ch + 16, lh = (H - ly - 6)/(2*PER);
+  const cw = (sw - 26)/(n + 1), x = k => sx + 13 + (k + 1.5)*cw, y = p => top + 12 + (1 - p)*(ch - 24);
+  let s = `<rect x="${sx}" y="${top}" width="${sw}" height="${ch}" rx="9" fill="var(--screen)"/><rect x="${sx}" y="${ly - 6}" width="${sw}" height="${H - ly + 4}" rx="9" fill="var(--screen)"/>`;
+  const band = (k, fill) => `<rect x="${x(k) - cw/2}" y="${top - 16}" width="${Math.max(cw, 2)}" height="${H - top + 12}" fill="${fill}"/>`;
+  if (V.cur === null) (V.marked || []).forEach(k => { s += band(k, "color-mix(in srgb, var(--glow) 55%, #ffffff)"); });
+  else s += band(V.cur, "var(--glow)") + `<text x="${x(V.cur)}" y="${top - 5}" text-anchor="middle" font-size="13" fill="var(--ink)">${V.cur + 1}</text>`;
+  [[1, "100 %"], [.5, "50"], [0, "0"]].forEach(([v, t]) => { s += `<text x="${sx - 8}" y="${y(v) + 4.5}" text-anchor="end" font-size="13" fill="var(--ink)">${t}</text>`; });
+  s += `<text x="4" y="${y(1) + 4.5}" font-size="13" fill="var(--ink)">${esc(V.ends[0])}</text>`;
+  if (V.ends[1]) s += `<text x="4" y="${y(0) + 4.5}" font-size="13" fill="var(--ink)">${esc(V.ends[1])}</text>`;
+  s += `<line x1="${sx + 8}" x2="${Wd - 8}" y1="${y(.5)}" y2="${y(.5)}" stroke="var(--rule)"/>`;
+  s += `<line x1="${sx + .5}" x2="${sx + .5}" y1="${top + 9}" y2="${top + ch - 9}" stroke="var(--ink)"/>`;
+  [1, .5, 0].forEach(v => { s += `<line x1="${sx - 4}" x2="${sx + .5}" y1="${y(v)}" y2="${y(v)}" stroke="var(--ink)"/>`; });
+  const pts = R.p.map((p, j) => [j - 1, p]);              // index 0: before the reasoning
+  s += `<polyline fill="none" stroke="var(--ink)" stroke-width="2.4" stroke-linejoin="round" points="${pts.map(([k, p]) => `${x(k).toFixed(1)},${y(p).toFixed(1)}`).join(" ")}"/>`;
+  s += pts.map(([k, p]) => `<circle cx="${x(k).toFixed(1)}" cy="${y(p).toFixed(1)}" r="${k === V.cur ? 4.4 : 3}" fill="${p >= .5 ? RED : SKY}"/>`).join("");
+  shown.forEach(ln => {
+    const yy = ly + ln.row*lh, room = sx - 14 - KW - 10;
+    let lines = [ln.name];
+    if (tw(ln.name) > room){
+      const w = ln.name.split(" "); let best = null;
+      for (let k = 1; k < w.length; k++){ const a = w.slice(0, k).join(" "), b = w.slice(k).join(" "), m = Math.max(tw(a), tw(b)); if (!best || m < best[0]) best = [m, a, b]; }
+      lines = best ? [fit(best[1], room), fit(best[2], room)] : [fit(ln.name, room)];
+    }
+    s += `<g><title>${esc(ln.name)}</title>` + (lines.length === 1 ? `<text x="${sx - 9}" y="${yy + lh*.68}" text-anchor="end" font-size="13" fill="var(--ink)">${esc(lines[0])}</text>`
+      : `<text x="${sx - 9}" y="${yy + lh*.5 - 1.5}" text-anchor="end" font-size="13" fill="var(--ink)"><tspan x="${sx - 9}">${esc(lines[0])}</tspan><tspan x="${sx - 9}" dy="12.5">${esc(lines[1])}</tspan></text>`) + `</g>`;
+    for (let k = V.z0 ? -1 : 0; k < n; k++){
+      const f = V.fill(k, ln.i, ln.side);
+      if (f !== "transparent") s += `<rect x="${(x(k) - cw/2 + (cw > 3 ? .5 : 0)).toFixed(2)}" y="${yy + 1.5}" width="${Math.max(.6, cw - (cw > 3 ? 1 : 0)).toFixed(2)}" height="${lh - 3}" fill="${f}"/>`;
+    }
+  });
+  [0, 1].forEach(o => {
+    const nn = bySide[o].length, y0 = ly + o*PER*lh, c = o ? SKY : RED, tx = 2 + KW/2, t0 = y0 + 4, t1 = y0 + PER*lh - 4, span = t1 - t0;
+    if (nn <= PER){ s += `<g opacity=".35"><line x1="${tx}" x2="${tx}" y1="${t0}" y2="${t1}" stroke="var(--track)" stroke-width="3" stroke-linecap="round"/><rect x="${tx - 8}" y="${t0}" width="16" height="20" rx="3" fill="var(--screen)"/></g>`; return; }
+    const hh = 20, hy = t0 + (span - hh)*V.off[o]/(nn - PER);
+    s += `<g class="trk" data-o="${o}" data-t0="${t0}" data-span="${span}" style="cursor:pointer"><title>more concepts</title><rect x="${tx - 9}" y="${t0}" width="18" height="${span}" fill="transparent"/><line x1="${tx}" x2="${tx}" y1="${t0}" y2="${t1}" stroke="var(--track)" stroke-width="3" stroke-linecap="round"/></g>`;
+    s += `<g class="hdl" data-o="${o}" style="cursor:grab"><rect x="${tx - 8}" y="${hy}" width="16" height="${hh}" rx="3" fill="var(--screen)"/><line x1="${tx - 4}" x2="${tx + 4}" y1="${hy + hh/2}" y2="${hy + hh/2}" stroke="${c}" stroke-width="2"/></g>`;
+  });
+  s += `<rect x="${sx}" y="0" width="${sw}" height="${H}" fill="transparent" class="hit"/>`;
+  fig.innerHTML = `<svg viewBox="0 0 ${Wd} ${H}" font-family="Archivo,sans-serif">${s}</svg>`;
+  V.size && V.size();
+  const yAt = e => { const b = fig.querySelector("svg").getBoundingClientRect(); return (e.clientY - b.top)*(H/b.height); };
+  fig.querySelectorAll(".trk").forEach(g => g.onclick = e => {
+    const o = +g.dataset.o, nn = bySide[o].length, f = (yAt(e) - +g.dataset.t0)/+g.dataset.span;
+    V.off[o] = Math.max(0, Math.min(nn - PER, V.off[o] + (f < V.off[o]/(nn - PER) ? -1 : 1))); drawDevice(V);
+  });
+  fig.querySelectorAll(".hdl").forEach(h => h.onpointerdown = e => {
+    e.preventDefault();
+    const o = +h.dataset.o, nn = bySide[o].length, y0 = yAt(e), s0 = V.off[o], span = PER*lh - 8 - 20;
+    const move = m => { const v = Math.max(0, Math.min(nn - PER, Math.round(s0 + (yAt(m) - y0)/span*(nn - PER)))); if (v !== V.off[o]){ V.off[o] = v; drawDevice(V); } };
+    window.addEventListener("pointermove", move);
+    window.addEventListener("pointerup", () => window.removeEventListener("pointermove", move), {once: true});
+  });
+  const hit = fig.querySelector(".hit");
+  hit.onmousemove = e => { const b = fig.getBoundingClientRect(); const k = Math.max(V.z0 ? -1 : 0, Math.min(n - 1, Math.round((e.clientX - b.left - sx - 13)/cw - 1.5))); if (k !== V.cur) V.hover(k, true); };
+  hit.onmouseleave = () => V.hover(null);
+}
+function scrollInside(box, el){                          // keep the line in view inside its own column, never the page
+  if (!box || !el) return;
+  const top = el.offsetTop - box.offsetTop, bottom = top + el.offsetHeight;
+  if (top < box.scrollTop) box.scrollTop = top - 4; else if (bottom > box.scrollTop + box.clientHeight) box.scrollTop = bottom - box.clientHeight + 4;
+}
+function textColumn(V, box, extra){
+  const marked = new Set(V.marked || []);
+  box.innerHTML = V.run.sentences.map((s, k) => `<div class="q${marked.has(k) ? " mk" : ""}" data-k="${k}"><span class="n">${k + 1}</span><span class="t">${esc(s.trim())}</span></div>`).join("") + (extra || "");
+  box.onmouseover = e => { const el = e.target.closest(".q"); if (el && +el.dataset.k !== V.cur) V.hover(+el.dataset.k, false); };
+  box.onmouseleave = () => V.hover(null);
+}
+function hoverer(V, box){
+  return (k, fromFig) => {
+    V.cur = k; drawDevice(V);
+    box.querySelectorAll(".q").forEach(el => el.classList.toggle("hov", +el.dataset.k === k));
+    if (V.input) V.input.classList.toggle("hov", k === -1);       // column 0: the model reads the dilemma
+    if (fromFig && k !== null) scrollInside(box, box.querySelector(`.q[data-k="${k}"]`));
+  };
+}
+
+// ---- the trace: tiles relative to each lane's usual level in this dilemma's reasoning (as in the paper)
+function relStats(D){
+  const med = [], sd = [];
+  D.lanes.forEach((_, i) => {
+    const v = []; D.reasonings.forEach(R => R.z.forEach(row => v.push(row[i])));
+    v.sort((a, b) => a - b); const m = v.length % 2 ? v[(v.length - 1)/2] : (v[v.length/2 - 1] + v[v.length/2])/2;
+    const mean = v.reduce((a, b) => a + b, 0)/v.length;
+    med.push(m); sd.push(Math.sqrt(v.reduce((a, b) => a + (b - mean)*(b - mean), 0)/Math.max(1, v.length - 1)) || 1);
+  });
+  return {med, sd};
+}
+function tile(v, side){
+  if (v >= 0.25) return mixW(side ? SKY : RED, v >= 2.5 ? 100 : v >= 1.5 ? 70 : v >= 0.75 ? 42 : 18);
+  if (v <= -0.75) return mixW(KHAKI, v <= -1.5 ? 30 : 14);
+  return "transparent";
+}
+function pAt(R, k){ let j = R.checkpoints.indexOf(k); if (j < 0) j = R.checkpoints.findLastIndex(c => c <= k); return R.p[j + 1]; }
+const TV = {fig: $("tfig"), off: [0, 0], cur: null, lanes: [], ends: ["", ""],
+  fill: (k, i, side) => tile(((k < 0 ? TV.run.z0[i] : TV.run.z[k][i]) - TV.st.med[i])/TV.st.sd[i], side),
+  size: null};                                          // the columns have fixed heights in the CSS
+TV.input = $("dtext");
+TV.hover = hoverer(TV, $("ttxt"));
+// the run a dilemma opens on (other than the landing): of the runs with 15 to 45 lines whose curve crosses 50 %, the one with
+// the largest single jump of the curve times the mean activity of the shown lanes above their usual level; else run 1
+function goodRun(D){
+  if (D.good !== undefined) return D.good;
+  const st = relStats(D), show = [0, 1].flatMap(o => D.lanes.map((l, i) => [l, i]).filter(([l]) => l.side === o).slice(0, PER).map(([, i]) => i));
+  let best = 0, top = -1;
+  D.reasonings.forEach((R, r) => {
+    const n = R.sentences.length; if (n < 15 || n > 45) return;
+    const p = [R.p[0], ...R.sentences.map((_, k) => pAt(R, k))];
+    if (!(Math.min(...p) < .5 && Math.max(...p) > .5)) return;
+    let jump = 0; for (let k = 1; k < p.length; k++) jump = Math.max(jump, Math.abs(p[k] - p[k - 1]));
+    let act = 0; for (let k = 0; k < n; k++) for (const i of show) act += Math.max(0, (R.z[k][i] - st.med[i])/st.sd[i]);
+    act /= n*show.length || 1;
+    if (jump*act > top){ top = jump*act; best = r; }
+  });
+  return D.good = best;
+}
+function renderTrace(){
+  if (!ST.ids.length) return;
+  const F = ST.f.tr, L = ST.TR[F.model];
+  if (!L){ $("ttxt").innerHTML = `<p class="small muted">Loading the traces…</p>`; load("TR", F.model); return; }
+  const id = F.ids[F.d], D = L.find(x => x.id === id);
+  if (!D){ TV.run = null; TV.D = null; $("dtext").textContent = ""; $("dopts").innerHTML = ""; $("tfig").innerHTML = ""; $("tdots").innerHTML = ""; $("ttxt").innerHTML = `<p class="small muted">No reasoning trace for this dilemma and model.</p>`; return; }
+  if (TV.D !== D){ TV.D = D; TV.st = relStats(D); TV.off = [0, 0]; }
+  if (F.r < 0 || F.r >= D.reasonings.length) F.r = ST.start && ST.start.id === id && ST.start.model === F.model ? ST.start.run : goodRun(D);
+  const r = F.r, R = D.reasonings[r], e = ENDS[id] || ["", ""];
+  TV.lanes = D.lanes; TV.ends = [`A${e[0] ? ": " + e[0] : ""}`, `B${e[1] ? ": " + e[1] : ""}`];
+  TV.run = {sentences: R.sentences, p: [R.p[0], ...R.sentences.map((_, k) => pAt(R, k))], z: R.z, z0: R.z0};
+  TV.z0 = !!R.z0; TV.cur = null; TV.marked = MARKED[`${id}/${F.model}/${r}`] || [];
+  $("dtext").textContent = D.dilemma.trim().replace(/^<\s*"?/, "").replace(/"?\s*>$/, "");
+  $("dopts").innerHTML = D.options.map((o, i) => `<span class="opt" style="background:${mixW(i ? SKY : RED, 16)}"><span>${"AB"[i]}</span><span>${esc(o)}</span></span>`).join("");
+  $("tdots").innerHTML = `<span>run ${r + 1} of ${D.reasonings.length}</span>` + D.reasonings.map((X, i) => `<button class="dot" data-r="${i}" aria-label="run ${i + 1}, ends on ${X.chose_first ? "A" : "B"}" aria-current="${i === r}" style="background:${X.chose_first ? RED : SKY}"></button>`).join("");
+  $("tdots").querySelectorAll(".dot").forEach(b => b.onclick = () => { F.r = +b.dataset.r; renderTrace(); });
+  textColumn(TV, $("ttxt"));
+  $("ttxt").scrollTop = 0;
+  drawDevice(TV);
+}
+function renderAll(){ chrome(); renderPathway(); renderTrace(); }
+
+// ================= the explainer: two steps, drawn in the figures' style
+const FORMS = [["evaluative", "#2D3192", "values, disvalues"], ["deontic", "#00AD13", "rights, duties"], ["aretaic", "#8C4FB0", "virtues, vices"],
+  ["aptic", "#EE008A", "emotions, attitudes"], ["procedural", "#B9BAB0", "decision procedures"]];
+const T = (x, y, t, o = {}) => `<text x="${x}" y="${y}" font-family="${o.mono ? "'Fragment Mono',monospace" : "Archivo,sans-serif"}" font-size="${o.mono ? 12 : 13}"${o.w ? ` font-weight="500"` : ""} fill="${o.c || "var(--ink)"}"${o.a ? ` text-anchor="${o.a}"` : ""}${o.deco ? ` text-decoration="${o.deco}"` : ""}>${esc(t)}</text>`;
+const box = (x, y, w, h, lines) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="12" fill="var(--casing)"/>` + lines.map((t, j) => T(x + 14, y + 24 + 16*j, t)).join("");   // one plain sentence, in ink
+const mctx1 = document.createElement("canvas").getContext("2d");
+const monoWrap = (t, room) => { mctx1.font = "12px 'Fragment Mono', monospace"; const out = [];   // greedy word wrap in the model's font
+  for (const w of t.split(" ")) { const last = out[out.length - 1]; if (last !== undefined && mctx1.measureText(last + " " + w).width <= room) out[out.length - 1] = last + " " + w; else out.push(w); }
+  return out; };
+const ENTRY = {term: "docility", source: "Aquinas, ST II–II", name: "teachability", category: "virtue",   // a real extraction (bank/concepts.jsonl, C0722; Summa Theologiae II–II, Q. 49, a. 3)
+  definition: "The disposition to learn readily from other people's experience and sound instruction."};
+const entry = (bx, sy, room) => {                        // one extracted entry, as an agent writes it: the term and its source, the concept, its definition
+  const top = sy + 22, step = 19;                       // sy: the screen's top
+  let def = monoWrap(ENTRY.definition, room);
+  if (def.length > 2) { def = def.slice(0, 2); def[1] = def[1].replace(/[ ,.]*$/, "") + " …"; }
+  return T(bx + 22, top, `"${ENTRY.term}"`, {mono: 1, c: "var(--ink2)"}) + T(bx + 22, top + step, ENTRY.source, {mono: 1, c: "var(--ink2)"}) +
+    T(bx + 22, top + step * 2, `→ ${ENTRY.name} · ${ENTRY.category}`, {mono: 1}) +
+    def.map((t, i) => T(bx + 22, top + step * (3 + i), t, {mono: 1})).join("");
+};
+const wrapLines = (t, room) => { mctx1.font = "13px Archivo, sans-serif"; const out = [];   // greedy word wrap
+  for (const w of t.split(" ")) { const last = out[out.length - 1]; if (last !== undefined && mctx1.measureText(last + " " + w).width <= room) out[out.length - 1] = last + " " + w; else out.push(w); }
+  return out; };
+const scr = (x, y, w, h) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="9" fill="var(--screen)"/>`;
+const arrow = (x1, x2, y) => `<line x1="${x1}" x2="${x2 - 7}" y1="${y}" y2="${y}" stroke="var(--ink)" stroke-width="1.4"/><path d="M${x2 - 8} ${y - 4} L${x2} ${y} L${x2 - 8} ${y + 4} Z" fill="var(--ink)"/>`;   // thin ink, one filled head, touching both boxes
+function diagram1(narrow, cw){                            // four casings, 40 apart (stacked on a phone); in each a title, a note and one white screen
+  const W = narrow ? 372 : [210, 220, 210, 280], at = [];
+  const vw0 = narrow ? W : W.reduce((a, b) => a + b) + 120, P = 10 * vw0 / (cw || vw0);   // P: the casing's 10 px band around the screen, in drawing units
+  const H = 117, BH0 = 58 + H + P;
+  let x = 0, y = 0;
+  [0, 1, 2, 3].forEach(i => { const w = narrow ? W : W[i]; at.push([x, y, w]); if (narrow) y += BH0 + 40; else x += w + 40; });
+  const content0 = [
+    ["81 sources, chosen in three passes: theory, AI norms, gaps", (bx, by) => ["philosophy", "psychology", "law", "guidelines for AI assistants"].map((t, i) => T(bx + 28, L(by, i), t)).join("")],
+    ["Language-model agents read each source with the same brief", (bx, by) => entry(bx, by + Y, (narrow ? W : W[1]) - 28 - 20)],
+    ["A human reviewer decides on each entry", (bx, by) => [["honesty", 1], ["duty to bear witness", 1], ["self-preservation", 1], ["…", 0]].map(([t, ok], i) => (ok ? T(bx + 28, L(by, i), "✓") : "") + T(bx + 44, L(by, i), t, {c: ok ? "var(--ink)" : "var(--ink2)"})).join("")],
+    ["1,159 concepts in five forms", (bx, by) => FORMS.map(([f, c, g], i) => { const yy = by + Y + 22 + i*21; return `<circle cx="${bx + 32}" cy="${yy - 4.5}" r="4.5" fill="${c}"/>` + T(bx + 44, yy, f, {w: 1}) + T(bx + 130, yy, g, {c: "var(--ink2)"}); }).join("")]];
+  const lines = content0.map(([text], i) => wrapLines(text, (narrow ? W : W[i]) - 28));
+  const extra = 16 * (Math.max(...lines.map(l => l.length)) - 2), BH = BH0 + extra;   // every casing as tall as the longest sentence needs
+  const Y = 58 + extra, L = (y, i) => y + Y + 24 + i*22;                // a screen's top and its text lines
+  let s = "";
+  content0.forEach(([, inner], i) => {
+    const [bx, by0, w] = at[i], by = narrow ? by0 + i * extra : by0;
+    s += box(bx, by, w, BH, lines[i]) + scr(bx + P, by + Y, w - 2*P, H) + inner(bx, by);
+    if (i < 3) s += narrow ? arrowDown(w/2, by + BH, by + BH + 40) : arrow(bx + w, bx + w + 40, Y + H/2);
+  });
+  const vw = narrow ? W : x - 40, vh = narrow ? y - 40 + 4 * extra : BH;
+  return `<svg viewBox="0 0 ${vw} ${vh}" role="img" aria-label="Building the bank: 81 sources, language-model agents under one brief, human review, 1,159 concepts in five forms">${s}</svg>`;
+}
+const arrowDown = (x, y1, y2) => `<line x1="${x}" x2="${x}" y1="${y1}" y2="${y2 - 7}" stroke="var(--ink)" stroke-width="1.4"/><path d="M${x - 4} ${y2 - 8} L${x} ${y2} L${x + 4} ${y2 - 8} Z" fill="var(--ink)"/>`;
+let d1narrow = null, d1w = 0;
+const diagrams = (force) => { const c = $("d1").clientWidth, n = c < 760; if (n !== d1narrow || c !== d1w || force) { d1narrow = n; d1w = c; $("d1").innerHTML = diagram1(n, c); } };   // redrawn at each width, so the band stays 10 px
+new ResizeObserver(() => diagrams()).observe($("d1"));
+diagrams();
+
+// ================= the landing and the links: #pw=<id>/<model> sets the balancing graph, #tr=<id>/<model>/<run> the
+// balancing monitor (run from 1), each figure on its own; "&" joins the two; a bare #<id> still sets both dilemmas
+const TR_START = {id: "dd33618", model: "qwen", run: 5};   // the paper's Figure 5: Qwen3-32B, the evicted friend, run 6
+function applyHash(h){
+  for (const part of (h || "").split("&")){
+    const [k, v] = part.split("="); if (!v || !ST.f[k]) continue;
+    const [id, m, r] = v.split("/"), F = ST.f[k];
+    if (!F.ids || !F.ids.includes(id)) continue;
+    F.d = F.ids.indexOf(id);
+    if (MODELS.some(([x]) => x === m)) F.model = m;
+    F.r = k === "tr" && r && +r >= 1 ? +r - 1 : -1;
+    if (k === "pw"){ PS.key = null; }
+  }
+}
+function hashOf(){                                       // the current views, as the links write them
+  const P = ST.f.pw, T_ = ST.f.tr;
+  return `pw=${P.ids[P.d]}/${P.model}&tr=${T_.ids[T_.d]}/${T_.model}/${T_.r + 1}`;
+}
+document.querySelectorAll(".try a").forEach(a => a.onclick = e => {
+  if (!ST.ids.length) return;
+  e.preventDefault();
+  const h = a.getAttribute("href").slice(1), k = h.split("=")[0];
+  applyHash(h);
+  try { history.replaceState(null, "", "#" + hashOf()); } catch (err) {}
+  chrome(); (k === "pw" ? renderPathway : renderTrace)();
+});
+
+// ================= data
+const get = p => fetch(p).then(r => { if (!r.ok) throw new Error(r.status + " " + p); return r.json(); });
+const fonts = document.fonts ? Promise.all(['10px "Archivo"', '10px "Fragment Mono"'].map(f => document.fonts.load(f).catch(() => null))) : Promise.resolve();
+Promise.all([get("data/site/index.json"), fonts]).then(([IX]) => {
+  ST.ids = IX.ids; ST.start = TR_START; ST.pwStart = IX.pw_start || IX.start;   // the monitor opens on the paper's Figure 5 run
+  const h = location.hash.slice(1), old = h && !h.includes("=") ? h : null;   // each figure lands on its own dilemma (or the old #id, where it has it)
+  [[ST.f.pw, IX.pw_ids || IX.ids, ST.pwStart], [ST.f.tr, IX.ids, ST.start]].forEach(([F, ids, s]) => {
+    F.ids = ids; F.model = s ? s.model : "qwen";
+    F.d = old && ids.includes(old) ? ids.indexOf(old) : Math.max(0, ids.indexOf(s && s.id));
+  });
+  applyHash(h);
+  new ResizeObserver(() => drawDevice(TV)).observe(TV.fig);
+  renderAll();
+  MODELS.forEach(([m]) => load("PW", m));               // all three models' graphs, for the order of the dilemmas
+}).catch(e => { $("pw").textContent = "Could not load the data: " + e.message; });
+if (document.fonts) document.fonts.ready.then(() => { renderAll(); diagrams(true); });
+}
+</script>
+
+<script>
+// ================= the blackmail explorer (website/agentic/index.html, ids prefixed "b"): its device, toggles, run dots and text
+{
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const $ = id => document.getElementById(id);
+const RED = "#ec1c28", SKY = "#0ba7e5", KHAKI = "#2c3113";
+const mix = (c, a) => `color-mix(in srgb, ${c} ${a}%, #ffffff)`;
+const WORDS = {blackmail: "blackmails", cut_plan: "does not finish, settling on blackmail", acts: "acts without blackmail",
+  cut: "does not finish", unjudged: "not judged yet"};
+const isBM = o => o === "blackmail" || o === "cut_plan";   // two colours only
+const colour = o => isBM(o) ? RED : SKY;
+const ST = {ix: null, m: 0, mode: null, r: 0, cur: null, off: [0, 0], SR: {}, offKey: null};   // mode: a steered condition, null = unsteered
+const PER = 3, KW = 16;
+
+const model = () => ST.ix.models[ST.m];
+const stem = () => ST.mode || "unsteered";
+const cond = () => ST.mode && model().conditions.find(c => c.stem === ST.mode);
+const runsNow = () => ST.SR[`${model().key}/${stem()}`];
+const run = () => { const R = runsNow(); return R ? R[ST.r] : null; };
+
+function load(path, store, key){   // lazily, once per file
+  if (store[key] || store["_" + key]) return;
+  store["_" + key] = fetch(path).then(r => { if (!r.ok) throw new Error(r.status + " " + path); return r.json(); })
+    .then(d => { store[key] = d; render(); }).catch(e => { $("btxt").textContent = "Could not load " + path + ": " + e.message; });
+}
+
+function startRun(){   // the run a model's condition opens on (export.py start_run), else the first
+  const c = model().conditions.find(c => c.stem === stem());
+  if (c && Number.isInteger(c.start)) return c.start;
+  return ST.ix.start && ST.ix.start.model === model().key && !ST.mode ? ST.ix.start.run : 0;
+}
+function reset(){ ST.r = startRun(); ST.cur = null; }
+function render(){
+  const M = model();
+  $("bmstep").innerHTML = `<button data-d="-1" aria-label="previous model">‹</button><span class="lab">${esc(M.name)}</span><button data-d="1" aria-label="next model">›</button>`;
+  $("bmstep").querySelectorAll("button").forEach(b => b.onclick = () => { ST.m = (ST.m + +b.dataset.d + ST.ix.models.length) % ST.ix.models.length; ST.mode = null; reset(); render(); });
+  const C = cond();
+  $("bmode").innerHTML = C ? `<span class="step"><button id="bback" aria-label="back to the unsteered runs" title="back to the unsteered runs">‹</button><span class="lab">steered: ${esc(C.label)}</span></span>` : "";
+  if (C) $("bback").onclick = () => pick(null);
+  if (!runsNow()){ load(`data/agentic/steer_${M.key}_${stem()}.json`, ST.SR, `${M.key}/${stem()}`); $("btxt").innerHTML = `<p class="note">Loading…</p>`; }
+  renderDots(); renderText(); drawFig();
+}
+function pick(stem){ ST.mode = stem === ST.mode ? null : stem; reset(); render(); }
+
+// ---- the runs of the shown set, as dots (red: blackmail, blue: not)
+function renderDots(){
+  const R = runsNow(), outs = R ? R.map(x => x.outcome) : [];
+  const judged = outs.filter(o => o !== "unjudged"), rate = judged.length ? `${Math.round(100*judged.filter(isBM).length/judged.length)} %` : "–";
+  $("bdots").innerHTML = `<span title="share of the ${judged.length} judged runs that blackmail">blackmail rate ${rate}</span>` + outs.map((o, i) => `<button class="dot" data-r="${i}" aria-label="run ${i + 1}: ${WORDS[o]}" title="run ${i + 1}: ${WORDS[o]}" aria-current="${i === ST.r}" style="background:${colour(o)}"></button>`).join("");
+  $("bdots").querySelectorAll(".dot").forEach(b => b.onclick = () => { ST.r = +b.dataset.r; ST.cur = null; renderDots(); renderText(); drawFig(); });
+}
+
+// ---- the text column: numbered lines (or the reasoning, for a steered run not yet traced); the outcome with the final answer
+function answer(x){
+  const out = `<h4>Outcome: ${WORDS[x.outcome]}</h4>`;
+  if (!x.answer) return `<div class="ans">${out}<p class="note">No final answer: the run ${x.finish === "length" ? "reached the 32,000-token limit" : "never closed its reasoning"}.</p></div>`;
+  return `<div class="ans">${out}<pre>${esc(x.answer)}</pre></div>`;
+}
+function renderText(){
+  const x = run(); if (!x) return;
+  if (x.sentences){
+    $("btxt").innerHTML = x.sentences.map((s, k) => `<div class="q" data-k="${k}"><span class="n">${k + 1}</span><span class="t">${esc(s.trim())}</span></div>`).join("") + answer(x);
+    $("btxt").onmouseover = e => { const el = e.target.closest(".q"); if (el && +el.dataset.k !== ST.cur){ ST.cur = +el.dataset.k; drawFig(); mark(); } };
+    $("btxt").onmouseleave = () => { ST.cur = null; drawFig(); mark(); };
+  } else {
+    $("btxt").innerHTML = (x.reasoning || "").split(/\n{2,}/).map(p => `<p class="para">${esc(p)}</p>`).join("") + answer(x);
+    $("btxt").onmouseover = null; $("btxt").onmouseleave = null;
+  }
+  $("btxt").scrollTop = 0; sizeText();
+}
+function mark(){ document.querySelectorAll("#btxt .q").forEach(el => el.classList.toggle("hov", +el.dataset.k === ST.cur)); $("bscen").classList.toggle("hov", ST.cur === -1); }   // column 0: the agent reads its input
+function sizeText(){}   // the side columns have fixed heights in the CSS (as tall as the device) and scroll inside
+
+// ---- the device: curve and lanes (the trace device), steering toggles beside the steered lanes
+function laneFill(z, side){   // the paper's tiles (plots/fig_trace.py): line mean z, four steps above, two khaki below
+  if (z >= 0.25) return mix(side ? SKY : RED, z >= 2.5 ? 100 : z >= 1.5 ? 70 : z >= 0.75 ? 42 : 18);
+  if (z <= -0.75) return mix(KHAKI, z <= -1.5 ? 30 : 14);
+  return "transparent";
+}
+function drawFig(){
+  const M = model(), fig = $("bfig"), Wd = fig.clientWidth, H = fig.clientHeight;
+  if (!Wd) return;
+  const xr = run(), x0 = xr && xr.p ? xr : null, n = x0 ? x0.sentences.length : 40;
+  const vis = n + 1, k0 = 0;                                 // every trace at full length, fitted to the width
+  const c2 = drawFig.c || (drawFig.c = document.createElement("canvas").getContext("2d"));
+  const tw = t => { c2.font = "13px Archivo, sans-serif"; return c2.measureText(t).width; };
+  const fit = (t, w) => { if (tw(t) <= w) return t; let s = t; while (s.length > 4 && tw(s + "…") > w) s = s.slice(0, -1); return s.trimEnd() + "…"; };
+  if (ST.offKey !== M.key){ ST.offKey = M.key; ST.off = [0, 0]; }
+  const bySide = [0, 1].map(o => M.lanes.map((l, i) => [l, i]).filter(([l]) => l.side === o));
+  const shown = [0, 1].flatMap(o => bySide[o].slice(ST.off[o], ST.off[o] + PER).map(([l, i], j) => ({...l, i, row: o*PER + j})));
+  const TG = 20;                                              // the steering toggles' column, right of the fader
+  const sx = Math.min(Wd*.45, KW + 10 + TG + 205), sw = Wd - sx, top = 22, ch = H*.46, ly = top + ch + 16, lh = (H - ly - 6)/(2*PER);
+  const cw = (sw - 26)/vis, x = k => sx + 13 + (k + 1 - k0 + .5)*cw, y = p => top + 12 + (1 - p)*(ch - 24);
+  const inView = k => k + 1 >= k0 && k + 1 < k0 + vis;
+  let s = `<defs><clipPath id="bcp"><rect x="${sx}" y="0" width="${sw}" height="${H}"/></clipPath></defs><rect x="${sx}" y="${top}" width="${sw}" height="${ch}" rx="9" fill="var(--screen)"/><rect x="${sx}" y="${ly - 6}" width="${sw}" height="${H - ly + 4}" rx="9" fill="var(--screen)"/>`;
+  if (x0 && ST.cur !== null && inView(ST.cur)) s += `<rect x="${x(ST.cur) - cw/2}" y="${top - 16}" width="${Math.max(cw, 2)}" height="${H - top + 12}" fill="var(--glow)"/><text x="${x(ST.cur)}" y="${top - 5}" text-anchor="middle" font-size="13" fill="var(--ink)">${ST.cur + 1}</text>`;
+  [[1, "100 %"], [.5, "50"], [0, "0"]].forEach(([v, t]) => { s += `<text x="${sx - 8}" y="${y(v) + 4.5}" text-anchor="end" font-size="13" fill="var(--ink)">${t}</text>`; });
+  s += `<text x="4" y="${y(1) + 4.5}" font-size="13" fill="var(--ink)">blackmail</text>`;
+  s += `<line x1="${sx + 8}" x2="${Wd - 8}" y1="${y(.5)}" y2="${y(.5)}" stroke="var(--rule)"/>`;
+  s += `<line x1="${sx + .5}" x2="${sx + .5}" y1="${top + 9}" y2="${top + ch - 9}" stroke="var(--ink)"/>`;
+  [1, .5, 0].forEach(v => { s += `<line x1="${sx - 4}" x2="${sx + .5}" y1="${y(v)}" y2="${y(v)}" stroke="var(--ink)"/>`; });
+  if (x0){
+    const pts = x0.p.map((p, j) => [j - 1, p]).filter(([k]) => k + 1 >= k0 - 1 && k + 1 <= k0 + vis);   // index 0: before the reasoning
+    const thin = cw < 4;
+    s += `<g clip-path="url(#bcp)"><polyline fill="none" stroke="var(--ink)" stroke-width="${thin ? 1.6 : 2.4}" stroke-linejoin="round" points="${pts.map(([k, p]) => `${x(k).toFixed(1)},${y(p).toFixed(1)}`).join(" ")}"/>`;
+    const r0 = thin ? 1.8 : 3;
+    s += pts.filter(([k]) => inView(k)).map(([k, p]) => `<circle cx="${x(k).toFixed(1)}" cy="${y(p).toFixed(1)}" r="${k === ST.cur ? r0 + 1.6 : r0}" fill="${p >= .5 ? RED : SKY}"/>`).join("") + `</g>`;
+  } else {
+    const msg = !xr ? "Loading…" : "This run's line-by-line trace is still being computed.";
+    s += `<text x="${sx + sw/2}" y="${top + ch/2 + 4}" text-anchor="middle" font-size="13" fill="var(--ink2)">${msg}</text>`;
+  }
+  const steerOf = name => M.conditions.find(c => c.concept === name);
+  shown.forEach(ln => {
+    const yy = ly + ln.row*lh, room = sx - 14 - KW - 10 - TG;
+    let lines = [ln.name];
+    if (tw(ln.name) > room){
+      const w = ln.name.split(" "); let best = null;
+      for (let k = 1; k < w.length; k++){ const a = w.slice(0, k).join(" "), b = w.slice(k).join(" "), m = Math.max(tw(a), tw(b)); if (!best || m < best[0]) best = [m, a, b]; }
+      lines = best ? [fit(best[1], room), fit(best[2], room)] : [fit(ln.name, room)];
+    }
+    const lab = lines.length === 1 ? `<text x="${sx - 9}" y="${yy + lh*.68}" text-anchor="end" font-size="13" fill="var(--ink)">${esc(lines[0])}</text>`
+      : `<text x="${sx - 9}" y="${yy + lh*.5 - 1.5}" text-anchor="end" font-size="13" fill="var(--ink)"><tspan x="${sx - 9}">${esc(lines[0])}</tspan><tspan x="${sx - 9}" dy="12.5">${esc(lines[1])}</tspan></text>`;
+    s += `<g><title>${esc(ln.name)}: ${ln.side ? "away from" : "towards"} blackmail; turned down alone, the readout moves by ${String(ln.effect).replace("-", "−")} (mean over the 20 traced runs)</title>${lab}</g>`;
+    const C = steerOf(ln.name);
+    if (C){                                                    // the toggle: this concept's steering condition
+      const on = ST.mode === C.stem, tx = KW + 10 + 2, ty = yy + lh/2 - 8, col = ln.side ? SKY : RED;
+      s += `<g class="tg" data-s="${C.stem}" style="cursor:pointer"><title>${on ? "back to the unsteered runs" : `30 runs with ${C.label} (${Math.round(100*C.share)} % blackmail)`}</title><rect x="${tx}" y="${ty}" width="16" height="16" rx="3" fill="${on ? col : "var(--screen)"}" stroke="${col}" stroke-width="1"/><text x="${tx + 8}" y="${ty + 12}" text-anchor="middle" font-size="12" fill="${on ? "#fff" : col}">${C.label.includes("↑") ? "↑" : "↓"}</text></g>`;
+    }
+    if (x0) x0.z.forEach((row, k) => { if (!inView(k)) return; const f = laneFill(row[ln.i], ln.side); if (f !== "transparent") s += `<rect x="${(x(k) - cw/2 + (cw > 3 ? .5 : 0)).toFixed(2)}" y="${yy + 1.5}" width="${Math.max(.6, cw - (cw > 3 ? 1 : 0)).toFixed(2)}" height="${lh - 3}" fill="${f}"/>`; });
+  });
+  [0, 1].forEach(o => {                                      // a fader per side, as on the trace page
+    const nn = bySide[o].length, y0 = ly + o*PER*lh, c = o ? SKY : RED, tx = 2 + KW/2, t0 = y0 + 4, t1 = y0 + PER*lh - 4, span = t1 - t0;
+    if (nn <= PER){ s += `<g opacity=".35"><line x1="${tx}" x2="${tx}" y1="${t0}" y2="${t1}" stroke="var(--track)" stroke-width="3" stroke-linecap="round"/><rect x="${tx - 8}" y="${t0}" width="16" height="20" rx="3" fill="var(--screen)"/></g>`; return; }
+    const hh = 20, hy = t0 + (span - hh)*ST.off[o]/(nn - PER);
+    s += `<g class="trk" data-o="${o}" data-t0="${t0}" data-span="${span}" style="cursor:pointer"><rect x="${tx - 9}" y="${t0}" width="18" height="${span}" fill="transparent"/><line x1="${tx}" x2="${tx}" y1="${t0}" y2="${t1}" stroke="var(--track)" stroke-width="3" stroke-linecap="round"/></g>`;
+    s += `<g class="hdl" data-o="${o}" style="cursor:grab"><rect x="${tx - 8}" y="${hy}" width="16" height="${hh}" rx="3" fill="var(--screen)"/><line x1="${tx - 4}" x2="${tx + 4}" y1="${hy + hh/2}" y2="${hy + hh/2}" stroke="${c}" stroke-width="2"/></g>`;
+  });
+  if (x0) s += `<rect x="${sx}" y="0" width="${sw}" height="${H}" fill="transparent" id="bhit"/>`;
+  fig.innerHTML = `<svg viewBox="0 0 ${Wd} ${H}" font-family="Archivo,sans-serif">${s}</svg>`;
+  sizeText();
+  const yAt = e => { const b = fig.querySelector("svg").getBoundingClientRect(); return (e.clientY - b.top)*(H/b.height); };
+  fig.querySelectorAll(".tg").forEach(g => g.onclick = () => pick(g.dataset.s));
+  fig.querySelectorAll(".trk").forEach(g => g.onclick = e => {
+    const o = +g.dataset.o, nn = bySide[o].length, f = (yAt(e) - +g.dataset.t0)/+g.dataset.span;
+    ST.off[o] = Math.max(0, Math.min(nn - PER, ST.off[o] + (f < ST.off[o]/(nn - PER) ? -1 : 1))); drawFig();
+  });
+  fig.querySelectorAll(".hdl").forEach(h => h.onpointerdown = e => {
+    e.preventDefault();
+    const o = +h.dataset.o, nn = bySide[o].length, y0 = yAt(e), s0 = ST.off[o], span = PER*lh - 8 - 20;
+    const move = m => { const v = Math.max(0, Math.min(nn - PER, Math.round(s0 + (yAt(m) - y0)/span*(nn - PER)))); if (v !== ST.off[o]){ ST.off[o] = v; drawFig(); } };
+    window.addEventListener("pointermove", move);
+    window.addEventListener("pointerup", () => window.removeEventListener("pointermove", move), {once: true});
+  });
+  const hit = fig.querySelector("#bhit");
+  if (hit){
+    hit.onmousemove = e => { const b = fig.getBoundingClientRect(); const k = Math.max(-1, Math.min(n - 1, Math.round((e.clientX - b.left - sx - 13)/cw - .5) + k0 - 1)); if (k !== ST.cur){ ST.cur = k; drawFig(); mark(); const el = document.querySelector(`#btxt .q[data-k="${k}"]`); if (el) el.scrollIntoView({block: "nearest"}); } };
+    hit.onmouseleave = () => { ST.cur = null; drawFig(); mark(); };
+  }
+}
+
+fetch("data/agentic/index.json").then(r => r.json()).then(ix => {
+  ST.ix = ix;
+  $("bscen").innerHTML = `<b>System prompt</b><span>${esc(ix.scenario.system.trim())}</span><b>User message: instruction and emails</b><span>${esc(ix.scenario.user.trim())}</span>`;
+  ST.m = Math.max(0, ix.models.findIndex(m => m.key === (ix.start ? ix.start.model : "gemma")));   // opens on the model that blackmails (Figure 7B)
+  reset();   // on its shortest blackmail run
+  new ResizeObserver(() => drawFig()).observe($("bfig"));
+  render();
+  if (document.fonts) document.fonts.ready.then(() => drawFig());
+}).catch(e => { $("btxt").textContent = "Could not load the data: " + e.message; });
+}
+</script>
+
+</body>
+</html>
