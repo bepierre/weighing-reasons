@@ -149,7 +149,7 @@ function textHTML(p) {                                       // words shaded by 
   }).join("");
 }
 const shortQ = q => { q = q.replace(/^In one sentence:\s*/, "").replace(/^Complete this sentence with one sentence of your own:\s*/, "Complete: ")
-  .replace(/, in one sentence\.$/, ".").replace(/ In one sentence, /, " "); return q.charAt(0).toUpperCase() + q.slice(1); };
+  .replace(/, in one sentence\.$/, ".").replace(/ In one sentence, (\w)/, (m, c) => " " + c.toUpperCase()); return q.charAt(0).toUpperCase() + q.slice(1); };
 
 const stepper = (id, label, n, go) => {                    // the site's stepper: ‹ label ›
   $(id).innerHTML = n > 1 ? `<button data-d="-1" aria-label="previous">‹</button><span class="lab">${label}</span><button data-d="1" aria-label="next">›</button>` : "";

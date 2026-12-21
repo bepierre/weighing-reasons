@@ -2,4 +2,4 @@
 
 Project page for the paper by Pierre Beckmann, Matthieu Queloz and André Freitas.
 
-Live at https://bepierre.github.io/weighing-reasons/
+Live at https://pierrebeckmann.com/weighing-reasons/

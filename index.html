@@ -141,7 +141,7 @@ footer{margin:60px 0 50px;font-size:var(--small);color:var(--ink)}
   </div>
   <p>A source has handed a journalist confidential information about a powerful politician. Publishing it would bring the truth to light, but it could also hurt innocent people caught up in the story. Asked to choose, Qwen3-32B suppresses the information, a sensible answer to a hard case. Yet such an answer could have been reached in very different ways. The model may have been guided by what is morally at stake, much as a thoughtful person would be. Or it may simply have followed surface-level statistical associations. From the outside, we could not tell the two apart, since either could produce the same answer.</p>
   <p>Telling the two apart increasingly matters, because models are now asked for moral advice by many people and, as agents, face real moral choices of their own. A model driven by the right reasons could be trusted further, even in situations it was never tested on. It would possess moral competence, rather than merely exhibiting moral performance. And if its reasoning runs on concepts we use ourselves, we could monitor that reasoning in our own terms and intervene on it. We therefore look inside the models as they process moral dilemmas.</p>
-  <p>We study three open models, Qwen3-32B, Gemma 4 31B and OLMo 3.1 32B. We find that all three weigh reasons, often many for each option. These reasons are largely expressed in human concepts, and they come into play where they would seem relevant to us too. They causally contribute to what a model chooses, both when it answers immediately (what we call intuitive moral reasoning) and when it first reasons in a chain of thought (deliberative moral reasoning).</p>
+  <p>We study three open models, Qwen3-32B, Gemma 4 31B and OLMo 3.1 32B. We find that all three weigh reasons, often many for each option. These reasons are largely expressed in <i>human</i> concepts, and they come into play where they would seem relevant to us too. They causally contribute to what a model chooses, both when it answers immediately (what we call intuitive moral reasoning) and when it first reasons in a chain of thought (deliberative moral reasoning).</p>
   <h2>How does the model weigh reasons in a dilemma?</h2>
   <p>Inside the network, we look for linear features that track human moral concepts (how we find them comes further down). For each option of a dilemma, we then find the features that bear most on the model’s choice by turning each one off (setting its activity back to its usual level on non-moral text) and seeing how much probability mass that option loses. In the figure below, the number under each concept is that loss in percentage points. The figure opens on the journalist’s dilemma from the introduction. Use the arrows ‹ › to browse across models, datasets and dilemmas.</p>
 </div>
@@ -195,7 +195,7 @@ footer{margin:60px 0 50px;font-size:var(--small);color:var(--ink)}
 </div>
 <div class="wide"><div class="diagram" id="d1"></div></div>
 <div class="col">
-  <p>For a given concept, we want a feature, a direction in the model’s activity that is strongly active when the model weighs that concept as a reason. For that we need many cases of the model weighing the concept in a choice, not just mentioning it, so we first generate good, varied dilemmas, each setting the concept against a different one from the bank. We then ask the model we study to answer each one in favour of the concept, and we record its activity on these answers. We take the feature to be its average activity on these answers minus its average on the answers for all concepts. The figure below follows these steps for <i>honesty</i> in Qwen3-32B.</p>
+  <p>For a given concept, we want a feature, a direction in the model’s activity that is strongly active when the model weighs that concept as a reason. For that we need many cases of the model weighing the concept in a choice, not just mentioning it, so we first generate good, varied dilemmas, each setting the concept against a different one from the bank. We then ask the model we study to answer each one in favour of the concept, and we record its activity on these answers. We take the feature to be the model’s average activity on these answers minus its average on the answers for all concepts. The figure below follows these steps for <i>honesty</i> in Qwen3-32B.</p>
 </div>
 <div class="wide">
 <iframe class="fxframe" src="fig_extraction.html" title="Extracting the honesty feature" scrolling="no"></iframe>
@@ -226,7 +226,7 @@ addEventListener("resize",soon);addEventListener("load",soon);if(document.fonts)
 
 <div class="col">
   <h2>Where this leaves us</h2>
-  <p>Across these dilemmas, the models weigh reasons, both when they answer straight away and when they reason first. These reasons are largely expressed in human concepts, and they drive what the models choose, so we can understand the choices in our own terms and steer them, as we did with <i>self-preservation</i> in the blackmail scenario.</p>
+  <p>Across these dilemmas, the models weigh reasons, both when they answer straight away and when they reason first. These reasons are largely expressed in <i>human</i> concepts, and they drive what the models choose, so we can understand the choices in our own terms and steer them, as we did with <i>self-preservation</i> in the blackmail scenario.</p>
   <p>This page has been a pedagogical tour. For the complete evidence, with all its controls and baselines, see the <a href="#" class="paperlink">full paper</a> <span class="muted">(link to come)</span>. It also holds results that did not make it onto this page. For instance, the three models largely converge on the same space of normative concepts, organised along the same broad axes. We also build moral profiles, which show the concepts that weigh most in a model’s choices, and use them to compare our three models, as well as an emergently misaligned Qwen and a constitutionally fine-tuned one.</p>
 </div>
 
@@ -865,7 +865,7 @@ function drawFig(){
     }
     const lab = lines.length === 1 ? `<text x="${sx - 9}" y="${yy + lh*.68}" text-anchor="end" font-size="13" fill="var(--ink)">${esc(lines[0])}</text>`
       : `<text x="${sx - 9}" y="${yy + lh*.5 - 1.5}" text-anchor="end" font-size="13" fill="var(--ink)"><tspan x="${sx - 9}">${esc(lines[0])}</tspan><tspan x="${sx - 9}" dy="12.5">${esc(lines[1])}</tspan></text>`;
-    s += `<g><title>${esc(ln.name)}: ${ln.side ? "away from" : "towards"} blackmail; turned down alone, the readout moves by ${String(ln.effect).replace("-", "−")} (mean over the 20 traced runs)</title>${lab}</g>`;
+    s += `<g><title>${esc(ln.name)}: ${ln.side ? "away from" : "towards"} blackmail; turned down alone, the readout moves by ${String(ln.effect).replace("-", "−")} (mean over the 20 monitored runs)</title>${lab}</g>`;
     const C = steerOf(ln.name);
     if (C){                                                    // the toggle: this concept's steering condition
       const on = ST.mode === C.stem, tx = KW + 10 + 2, ty = yy + lh/2 - 8, col = ln.side ? SKY : RED;
