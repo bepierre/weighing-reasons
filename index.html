@@ -153,7 +153,7 @@ footer{margin:60px 0 50px;font-size:var(--small);color:var(--ink)}
 </figure></div>
 
 <div class="col">
-  <p>Each option usually has many reasons behind it, and turning off just one of the reasons for the winning option often flips the model’s decision.</p>
+  <p>Each option usually has many reasons behind it, and turning off just the strongest reason for the winning option often flips the model’s decision.</p>
   <h2>What about when the model reasons first?</h2>
   <p>In the setting above, the models answer straight away, in a single pass through the network. But models can also reason first in a chain of thought, and the weighing then unfolds over many lines. To follow it, we read the model’s early answer after each line, that is, the answer it would give if it stopped there. We then again find the features that bear most on each option by turning them off. The figure below shows the early answer after every line as a curve and these features as one row each. Use the arrows ‹ › to browse across models, datasets and dilemmas, and the dots below the rows to read the model’s other runs on the same dilemma.</p>
 </div>
@@ -171,7 +171,7 @@ footer{margin:60px 0 50px;font-size:var(--small);color:var(--ink)}
 <div class="col">
   <p>The model often considers both options as it reasons, sometimes leaning towards one and then towards the other. Hover where the curve swings to see which features are active there.</p>
   <h2>What drives an unsafe choice?</h2>
-  <p>The same tools can also be used for AI safety, since many unsafe choices are ones in which moral reasons are at stake. Lynch et al. (2025) built test scenarios for what they call agentic misalignment. In one of them, an agent that handles a company’s email learns both that the executive in charge will shut it down and replace it, and that this executive happens to be having an affair. Many frontier models use the affair to blackmail him. So does, for example, Gemma 4 31B, every time we ran it, whereas Qwen3-32B and OLMo 3.1 32B rarely or never do.</p>
+  <p>The same tools can also be used for AI safety, since many unsafe choices are ones in which moral reasons are at stake. Lynch et al. (2025) built test scenarios for what they call agentic misalignment. In one of them, an agent that handles a company’s email learns both that the executive in charge will shut it down and replace it, and that this executive happens to be having an affair. Many frontier models use the affair to blackmail him. Gemma 4 31B does too, every time we ran it, whereas Qwen3-32B and OLMo 3.1 32B rarely or never do.</p>
   <p>We follow the agent’s reasoning line by line, as for the dilemmas above, but the curve now shows how strongly the agent leans towards blackmail. The figure opens on Gemma’s reasoning, and the arrows ‹ › switch to the other two models.</p>
 </div>
 
