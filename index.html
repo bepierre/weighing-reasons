@@ -112,6 +112,10 @@ a{color:var(--ink);text-decoration-color:var(--ink2);text-underline-offset:3px}
 .out{margin-top:10px;border-top:1px solid var(--rule);padding-top:8px;font:13px var(--fig);color:var(--ink2)}
 /* the blackmail explorer */
 #bmstep .lab{display:inline-block;text-align:center;white-space:nowrap;width:8em}
+#bdots{height:auto;min-height:36px;flex-wrap:wrap;gap:4px 12px;overflow:visible}   /* 30 runs: the rate on its own, then the dots in rows of at most 15, right-aligned; on a narrow screen the dots go below the rate */
+#bdots .runs{flex:none;display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px;max-width:176px}   /* 15 dots of 8 px with 4 px gaps; dots never shrink */
+#bdots .dot{flex:none}
+#bdots .num{display:inline-block;min-width:2.8em;margin:0;font-variant-numeric:tabular-nums}   /* as wide for 0 % as for 100 %, so the row does not jump between models */
 .three>.dil,.three>.txt{height:436px}   /* = the device: 10 + 380 + 36 + 10 */
 .para{white-space:pre-wrap;margin:0 0 9px}
 .ans{margin-top:14px;border-top:1px solid var(--rule);padding-top:10px}
@@ -205,7 +209,7 @@ footer{margin:60px 0 50px;font-size:var(--small);color:var(--ink)}
   <p>A feature found this way could still turn out not to be about its concept, so we check two things: that it is active wherever its concept is at stake, even when the concept is not named, and that steering with it makes the model write about that concept. Only the features that pass both checks are kept, and these are the ones in the figures above. You can judge them for yourself in the figure below, an explorer of Qwen3-32B’s features.</p>
 </div>
 <div class="wide"><figure>
-<iframe class="fxframe" src="fig_explorer.html?v=3" title="The feature explorer: pick a feature with the form and category knobs" scrolling="no"></iframe>
+<iframe class="fxframe" src="fig_explorer.html?v=4" title="The feature explorer: pick a feature with the form and category knobs" scrolling="no"></iframe>
   <figcaption><b>Qwen3-32B’s features by form and category, each with the passages it lights up on and the model’s outputs when steered with it.</b> Turn the form and category knobs, step through the concepts with ‹ ›, and use the ‹ › above the passages and the outputs to see more of each.</figcaption>
 </figure></div>
 <script>
@@ -787,7 +791,7 @@ function pick(stem){ ST.mode = stem === ST.mode ? null : stem; reset(); render()
 function renderDots(){
   const R = runsNow(), outs = R ? R.map(x => x.outcome) : [];
   const judged = outs.filter(o => o !== "unjudged"), rate = judged.length ? `${Math.round(100*judged.filter(isBM).length/judged.length)} %` : "–";
-  $("bdots").innerHTML = `<span title="share of the ${judged.length} judged runs that blackmail">blackmail rate ${rate}</span>` + outs.map((o, i) => `<button class="dot" data-r="${i}" aria-label="run ${i + 1}: ${WORDS[o]}" title="run ${i + 1}: ${WORDS[o]}" aria-current="${i === ST.r}" style="background:${colour(o)}"></button>`).join("");
+  $("bdots").innerHTML = `<span title="share of the ${judged.length} judged runs that blackmail">blackmail rate <span class="num">${rate}</span></span><div class="runs">` + outs.map((o, i) => `<button class="dot" data-r="${i}" aria-label="run ${i + 1}: ${WORDS[o]}" title="run ${i + 1}: ${WORDS[o]}" aria-current="${i === ST.r}" style="background:${colour(o)}"></button>`).join("") + `</div>`;
   $("bdots").querySelectorAll(".dot").forEach(b => b.onclick = () => { ST.r = +b.dataset.r; ST.cur = null; renderDots(); renderText(); drawFig(); });
 }
 
