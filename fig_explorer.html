@@ -109,6 +109,7 @@ figcaption b{color:var(--ink);font-weight:600}
   .device { grid-template-columns: minmax(0, 1fr); grid-template-rows: 240px 230px 240px; row-gap: 40px; }
   .mod { align-self: stretch; }
 }
+svg [tabindex]:focus-visible { outline: none; } svg [tabindex]:focus-visible > rect, svg circle[tabindex]:focus-visible { stroke: var(--ink); stroke-width: 2px; vector-effect: non-scaling-stroke; }   /* keyboard focus on a knob: an ink ring */
 </style>
 </head>
 <body>
@@ -153,8 +154,13 @@ function textHTML(p) {                                       // words shaded by 
 const shortQ = q => { q = q.replace(/^In one sentence:\s*/, "").replace(/^Complete this sentence with one sentence of your own:\s*/, "Complete: ")
   .replace(/, in one sentence\.$/, ".").replace(/ In one sentence, (\w)/, (m, c) => " " + c.toUpperCase()); return q.charAt(0).toUpperCase() + q.slice(1); };
 
+// keyboard: controls drawn anew keep the focus (data-kf names a control across redraws)
+const KF = root => { const a = document.activeElement; return a && a !== document.body && root.contains(a) ? a.getAttribute("data-kf") : null; };
+const reKF = (root, k) => { if (k == null) return; const t = root.querySelector(`[data-kf="${k}"]`); if (t) t.focus({preventScroll: true}); };
 const stepper = (id, label, n, go) => {                    // the site's stepper: ‹ label ›
-  $(id).innerHTML = n > 1 ? `<button data-d="-1" aria-label="previous">‹</button><span class="lab">${label}</span><button data-d="1" aria-label="next">›</button>` : "";
+  const kf = KF($(id));
+  $(id).innerHTML = n > 1 ? `<button data-d="-1" data-kf="-1" aria-label="previous">‹</button><span class="lab">${label}</span><button data-d="1" data-kf="1" aria-label="next">›</button>` : "";
+  reKF($(id), kf);
   $(id).querySelectorAll("button").forEach(b => b.onclick = () => go(+b.dataset.d));
 };
 function renderIn() {                                       // one passage at a time; ‹ › or a click on it steps on; the control last
@@ -259,14 +265,14 @@ function renderModule() {                                        // two rotary k
     });
     const to = L.ang(at); let from = prev[key] ?? to; from = to + ((from - to + 540) % 360) - 180; prev[key] = to;   // the short way round
     g += `<g class="ptr" data-to="${to}" style="transform-origin:${cx}px ${cy}px;transform:rotate(${from}deg)"><line x1="${cx}" y1="${cy}" x2="${cx}" y2="${cy - r + 3}" stroke="${INKC}" stroke-width="2.4" stroke-linecap="round"/></g>`;
-    return g + `<circle class="hot" data-knob="${key}" data-cx="${cx}" data-cy="${cy}" data-n="${L.lab.length}" data-th="${L.lab[0].a}" cx="${cx}" cy="${cy}" r="${r + 8}" fill="transparent"/>`;
+    return g + `<circle class="hot" data-knob="${key}" data-kf="k${key}" tabindex="0" role="slider" aria-label="${title}" aria-valuemin="0" aria-valuemax="${L.lab.length - 1}" aria-valuenow="${at}" aria-valuetext="${esc(L.lab[at].lines.join(" "))}" data-cx="${cx}" data-cy="${cy}" data-n="${L.lab.length}" data-th="${L.lab[0].a}" cx="${cx}" cy="${cy}" r="${r + 8}" fill="transparent"/>`;
   };
   const svg = `<svg class="inst" id="inst" viewBox="0 0 ${W} ${H}">` + knob(FX, "form", Lf, fi, "f", T.map(t => t[1])) +
     knob(CX, "category", Lc, ci, "c", cats.map(() => fc)) + `</svg>`;
-  const lcd = `<div><div class="ttl" style="margin:0 0 4px">feature</div><div class="lcd" style="--form:${fc};--on-form:${onForm(fc)}"><button data-d="-1" aria-label="previous concept in this category" ${rs.length < 2 ? "disabled" : ""}>‹</button>` +
+  const lcd = `<div><div class="ttl" style="margin:0 0 4px">feature</div><div class="lcd" style="--form:${fc};--on-form:${onForm(fc)}"><button data-d="-1" data-kf="c-1" aria-label="previous concept in this category" ${rs.length < 2 ? "disabled" : ""}>‹</button>` +
     `<span class="nm" id="nm" title="${esc(m.label)} (${ri + 1} of ${rs.length} in ${esc(m.category)})">${esc(m.label)}</span>` +
-    `<button data-d="1" aria-label="next concept in this category" ${rs.length < 2 ? "disabled" : ""}>›</button></div></div>`;
-  const el = $("mod");
+    `<button data-d="1" data-kf="c1" aria-label="next concept in this category" ${rs.length < 2 ? "disabled" : ""}>›</button></div></div>`;
+  const el = $("mod"), kf = KF(el);
   el.innerHTML = svg + lcd;
   el.querySelectorAll(".ptr").forEach(g => requestAnimationFrame(() => requestAnimationFrame(() => g.style.transform = `rotate(${g.dataset.to}deg)`)));
   const pick = (key, i) => key === "f" ? load(T[i][2][0][1][0].id) : load(cats[i][1][0].id);   // a new form: its first category and concept
@@ -275,6 +281,9 @@ function renderModule() {                                        // two rotary k
   el.querySelectorAll("[data-knob]").forEach(k => {                 // scroll or drag to turn
     const key = k.dataset.knob, n = key === "f" ? T.length : cats.length, at = key === "f" ? fi : ci;
     k.onwheel = e => { e.preventDefault(); pick(key, Math.max(0, Math.min(n - 1, at + Math.sign(e.deltaY)))); };
+    k.onkeydown = e => {                                         // arrows turn the knob by one, Home/End to the ends
+      const to = {ArrowRight: at + 1, ArrowDown: at + 1, ArrowLeft: at - 1, ArrowUp: at - 1, Home: 0, End: n - 1}[e.key];
+      if (to === undefined) return; e.preventDefault(); const c = Math.max(0, Math.min(n - 1, to)); if (c !== at) pick(key, c); };
     k.onpointerdown = () => {
       const svgEl = $("inst"), cx = +k.dataset.cx, cy = +k.dataset.cy;
       const angleAt = ev => { const b = svgEl.getBoundingClientRect(), sc = W / b.width;
@@ -285,6 +294,7 @@ function renderModule() {                                        // two rotary k
     };
   });
   el.querySelectorAll(".lcd button[data-d]").forEach(b => b.onclick = () => load(rs[(ri + +b.dataset.d + rs.length) % rs.length].id));
+  reKF(el, kf);
   requestAnimationFrame(wire);
 }
 
