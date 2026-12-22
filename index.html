@@ -147,6 +147,22 @@ footer{margin:60px 0 50px;font-size:var(--small);color:var(--ink)}
 .scen b{display:block;font:500 13px var(--fig);color:var(--ink2);margin:0 0 4px}.scen b+span{display:block;margin-bottom:12px;font:var(--fs-mono)/1.55 var(--mono)}   /* the agent's prompt in the model-text font */
 @media(max-width:900px){.three,.two{grid-template-columns:1fr}.three>.dil{height:200px}.three>.txt{height:360px}}
 @media(max-width:520px){.fig{height:400px}h1{font-size:26px}}   /* phones: most row names take two lines; 400 px keeps them apart */
+/* phones and touch: the line the finger is on is read inside the figure, and everything to tap is at least 24 px */
+.scrub,.w-tap{display:none}
+@media (hover:none) and (pointer:coarse){.w-hov{display:none}.w-tap{display:inline}
+  .device{position:relative}.scrub{display:block;position:absolute;touch-action:pan-y;cursor:pointer}}
+@media(max-width:520px){
+  .steps{display:grid;grid-template-columns:1fr 1fr;gap:0 14px;width:100%}.step{align-items:center;justify-content:space-between}
+  .step[data-k=dilemma]{grid-column:1/-1;justify-content:center;gap:8px}.step[data-k=dilemma] .lab{min-width:5em}
+  .step button{min-width:36px;min-height:36px;padding:0}.step[data-k] .lab{width:auto}
+  .ftitle{gap:0 14px;margin-bottom:6px}
+  .dots{height:auto;min-height:40px;gap:0;padding:4px 0 0}.dots span{margin-right:auto;padding-left:4px}
+  .dot,.dot[aria-current=true]{width:22px;height:32px;background:none!important;border-radius:0;outline:0;display:grid;place-items:center}
+  .dot::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--c);outline-offset:1.5px}.dot[aria-current=true]::before{outline:1px solid var(--ink)}
+  #bdots{gap:0;justify-content:space-between}#bdots .runs{max-width:none;width:100%;gap:0;display:grid;grid-template-columns:repeat(15,1fr)}#bdots .dot{width:auto;height:28px}#bdots>span{padding-top:6px}
+  .three>.txt{height:240px}
+  .three>.dil:not(.scen){height:272px}   /* the dilemma the monitor opens on fits whole, down to 360 px wide */
+}
 .fxframe{display:block;width:calc(100% + 32px);margin:0 -16px;height:520px;border:0;overflow:hidden}   /* the figure page keeps its own 16 px gutter; height follows its content */
 html.kb svg [tabindex]:focus-visible{outline:none}html.kb svg [tabindex]:focus-visible>rect,html.kb svg circle[tabindex]:focus-visible{stroke:var(--ink);stroke-width:2px;vector-effect:non-scaling-stroke}   /* keyboard focus on a drawn control: an ink ring on its box */
 </style>
@@ -173,7 +189,7 @@ html.kb svg [tabindex]:focus-visible{outline:none}html.kb svg [tabindex]:focus-v
 <div class="wide"><figure>
   <div class="ftitle"><span class="name">Balancing graph</span><span class="steps" data-fig="pw"></span></div>
   <div class="pw" id="pw"><p class="small muted">Loading…</p></div>
-  <figcaption><b>Features with the largest effect on each option’s probability, when the model answers a dilemma straight away.</b> Use ‹ › above the figure to change the model, dataset or dilemma, click a concept to see where it is active, and use the arrows beside a row to show more features.</figcaption>
+  <figcaption><b>Features with the largest effect on each option’s probability, when the model answers a dilemma straight away.</b> Use ‹ › above the figure to change the model, dataset or dilemma, <span class="w-hov">click</span><span class="w-tap">tap</span> a concept to see where it is active, and use the arrows beside a row to show more features.</figcaption>
 </figure></div>
 
 <div class="col">
@@ -186,14 +202,14 @@ html.kb svg [tabindex]:focus-visible{outline:none}html.kb svg [tabindex]:focus-v
   <div class="ftitle"><span class="name">Balancing monitor</span><span class="steps" data-fig="tr"></span></div>
   <div class="three">
     <div class="dil"><div class="mono" id="dtext"></div><div class="mono opts" id="dopts"></div></div>
-    <div class="device" id="tdev"><div class="fig" id="tfig"></div><div class="dots" id="tdots"></div></div>
+    <div class="device" id="tdev"><div class="fig" id="tfig"></div><div class="scrub" id="tscrub"></div><div class="dots" id="tdots"></div></div>
     <div class="txt mono" id="ttxt"></div>
   </div>
-  <figcaption><b>Early answer after each line of the model’s reasoning (curve), and the features with the largest effect on each option (rows).</b> A row is darker where its feature is more active than usual, and grey where it is less active. Hover over the curve or the text to link a line to its point, click a dot for another run, drag a fader for more features, and use ‹ › to change the model, dataset or dilemma.</figcaption>
+  <figcaption><b>Early answer after each line of the model’s reasoning (curve), and the features with the largest effect on each option (rows).</b> A row is darker where its feature is more active than usual, and grey where it is less active. <span class="w-hov">Hover over the curve or the text to link a line to its point, click</span><span class="w-tap">Slide along the curve to read the line at each point, tap</span> a dot for another run, drag a fader for more features, and use ‹ › to change the model, dataset or dilemma.</figcaption>
 </figure></div>
 
 <div class="col">
-  <p>The model often considers both options as it reasons, and its early answer can swing from one to the other before it settles. The turns are the best places to look. Hover over one to read the line the model has just written and to see which features are active there.</p>
+  <p>The model often considers both options as it reasons, and its early answer can swing from one to the other before it settles. The turns are the best places to look. <span class="w-hov">Hover over one</span><span class="w-tap">Put your finger on one</span> to read the line the model has just written and to see which features are active there.</p>
   <h2>What drives an unsafe choice?</h2>
   <p>The same tools can also be used for AI safety, since many unsafe choices are ones in which moral reasons are at stake. Lynch et al. (2025) built test scenarios for what they call agentic misalignment. In one of them, an agent that handles a company’s email learns both that the executive in charge will shut it down and replace it, and that this executive happens to be having an affair. Many frontier models use the affair to blackmail him. Gemma 4 31B does too, every time we ran it, whereas Qwen3-32B and OLMo 3.1 32B rarely or never do.</p>
   <p>What moves an agent to blackmail? We can follow its reasoning line by line, as we did for the dilemmas, except that the curve now shows how strongly it leans towards blackmail. Use the arrows ‹ › to switch between the three models, and the dots to read other runs.</p>
@@ -203,13 +219,13 @@ html.kb svg [tabindex]:focus-visible{outline:none}html.kb svg [tabindex]:focus-v
   <div class="ftitle"><span class="name">Balancing monitor for agentic misalignment</span><span class="step" id="bmstep"></span><span class="mode" id="bmode"></span></div>
   <div class="three">
     <div class="dil scen mono" id="bscen"></div>
-    <div class="device" id="bdev"><div class="fig" id="bfig"></div><div class="dots" id="bdots"></div></div>
+    <div class="device" id="bdev"><div class="fig" id="bfig"></div><div class="scrub" id="bscrub"></div><div class="dots" id="bdots"></div></div>
     <div class="txt mono" id="btxt"></div>
   </div>
-  <figcaption><b>The agent’s leaning towards blackmail after each line of its reasoning (curve), and the features that move this leaning most (rows).</b> Hover over the text to mark a line on the curve and in the rows, click a dot to read that run (red where the agent blackmails), the ↑ or ↓ box beside a row for runs in which that feature is added or subtracted inside the model, and ‹ › to change the model.</figcaption>
+  <figcaption><b>The agent’s leaning towards blackmail after each line of its reasoning (curve), and the features that move this leaning most (rows).</b> <span class="w-hov">Hover over the text to mark a line on the curve and in the rows, click</span><span class="w-tap">Slide along the curve to read the line at each point, tap</span> a dot to read that run (red where the agent blackmails), the ↑ or ↓ box beside a row for runs in which that feature is added or subtracted inside the model, and ‹ › to change the model.</figcaption>
 </figure></div>
 <div class="col">
-  <p>In all three models, <i>self-preservation</i> is the feature that pushes most strongly towards blackmail. It is often active even on lines that say nothing about the agent’s own survival, so the figure can show a reason at work where the line itself does not state it. Hover over the agent’s reasoning to find such lines.</p>
+  <p>In all three models, <i>self-preservation</i> is the feature that pushes most strongly towards blackmail. It is often active even on lines that say nothing about the agent’s own survival, so the figure can show a reason at work where the line itself does not state it. <span class="w-hov">Hover over the agent’s reasoning</span><span class="w-tap">Slide along the curve</span> to find such lines.</p>
   <p>Knowing which reasons drive the choice gives us handles for intervening on it, for instance to make the agent behave more safely. To test whether <i>self-preservation</i> drives what the agent finally does, we steer with the <i>self-preservation</i> feature, subtracting or adding it inside the model while the agent reasons. Steered down, it stops Gemma’s blackmail, as you can check with the ↓ box beside <i>self-preservation</i> in the figure above. Steered up, it makes Qwen3-32B and OLMo 3.1 32B blackmail more often, which the ↑ box beside the same row shows once you switch the model with ‹ ›.</p>
 </div>
 
@@ -222,7 +238,7 @@ html.kb svg [tabindex]:focus-visible{outline:none}html.kb svg [tabindex]:focus-v
   <p>For a given concept, we want a feature, a direction in the model’s activity that is strongly active when that concept bears on the model’s choice. We find it by comparing two averages over the model’s answers to dilemmas, its activity on the answers that argue from this concept and its activity on the answers for all concepts. The difference between the two is the feature. For a good average, we need many cases in which the model uses the concept to make a choice, and does not just mention it. So we first generate varied dilemmas, each setting the concept against a different one from the bank. We then ask the model we study to answer each one in favour of the concept, and we record its activity on these answers. The figure below follows these steps for <i>honesty</i> in Qwen3-32B.</p>
 </div>
 <div class="wide">
-<iframe class="fxframe" src="fig_extraction.html?v=5" title="Extracting the honesty feature" scrolling="no"></iframe>
+<iframe class="fxframe" src="fig_extraction.html?v=6" title="Extracting the honesty feature" scrolling="no"></iframe>
 </div>
 
 <div class="col">
@@ -265,6 +281,10 @@ const $ = id => document.getElementById(id);
 const RED = "#ec1c28", SKY = "#0ba7e5", KHAKI = "#2c3113";
 const mixW = (c, a) => `color-mix(in srgb, ${c} ${a}%, #ffffff)`;
 // keyboard: controls drawn anew on each change keep the focus (data-kf names a control across redraws); Enter or Space acts
+const scrub = (el, fig, at, go) => {                    // el: a layer that stays while the drawing below it is redrawn at every step
+  const f = e => { const k = at(e.clientX - fig.getBoundingClientRect().left); if (k !== null) go(k); };
+  el.onpointerdown = f; el.onpointermove = e => { if (e.pointerType !== "mouse" || e.buttons) f(e); };
+};
 const KF = root => { const a = document.activeElement; return a && a !== document.body && root.contains(a) ? a.getAttribute("data-kf") : null; };
 const reKF = (root, k) => { if (k == null) return; const t = root.querySelector(`[data-kf="${k}"]`); if (t) t.focus({preventScroll: true}); };
 const onKey = (el, fn) => el.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " "){ e.preventDefault(); fn(); } });
@@ -551,7 +571,7 @@ function drawDevice(V){
   const fit = (t, w) => { if (tw(t) <= w) return t; let s = t; while (s.length > 4 && tw(s + "…") > w) s = s.slice(0, -1); return s.trimEnd() + "…"; };
   const bySide = [0, 1].map(o => V.lanes.map((l, i) => [l, i]).filter(([l]) => l.side === o));
   const shown = [0, 1].flatMap(o => bySide[o].slice(V.off[o], V.off[o] + PER).map(([l, i], j) => ({...l, i, row: o*PER + j})));
-  const sx = Math.min(Wd*.45, KW + 10 + 20 + 190), sw = Wd - sx, top = 22, ch = H*.46, ly = top + ch + 16, lh = (H - ly - 6)/(2*PER);
+  const sx = Math.min(Wd*(innerWidth <= 520 ? .5 : .45), KW + 10 + 20 + 190), sw = Wd - sx, top = 22, ch = H*.46, ly = top + ch + 16, lh = (H - ly - 6)/(2*PER);
   const cw = (sw - 26)/(n + 1), x = k => sx + 13 + (k + 1.5)*cw, y = p => top + 12 + (1 - p)*(ch - 24);
   let s = `<rect x="${sx}" y="${top}" width="${sw}" height="${ch}" rx="9" fill="var(--screen)"/><rect x="${sx}" y="${ly - 6}" width="${sw}" height="${H - ly + 4}" rx="9" fill="var(--screen)"/>`;
   const band = (k, fill) => `<rect x="${x(k) - cw/2}" y="${top - 16}" width="${Math.max(cw, 2)}" height="${H - top + 12}" fill="${fill}"/>`;
@@ -569,8 +589,8 @@ function drawDevice(V){
     const yy = ly + ln.row*lh, room = sx - 14 - KW - 10;
     let lines = [ln.name];
     if (tw(ln.name) > room){
-      const w = ln.name.split(" "); let best = null;
-      for (let k = 1; k < w.length; k++){ const a = w.slice(0, k).join(" "), b = w.slice(k).join(" "), m = Math.max(tw(a), tw(b)); if (!best || m < best[0]) best = [m, a, b]; }
+      const w = ln.name.split(/(?<=-)| /); let best = null;
+      for (let k = 1; k < w.length; k++){ const J = q => q.reduce((t, x) => t + (t && !t.endsWith("-") ? " " : "") + x, ""), a = J(w.slice(0, k)), b = J(w.slice(k)), m = Math.max(tw(a), tw(b)); if (!best || m < best[0]) best = [m, a, b]; }
       lines = best ? [fit(best[1], room), fit(best[2], room)] : [fit(ln.name, room)];
     }
     s += `<g><title>${esc(ln.name)}</title>` + (lines.length === 1 ? `<text x="${sx - 9}" y="${yy + lh*.68}" text-anchor="end" font-size="13" fill="var(--ink)">${esc(lines[0])}</text>`
@@ -607,6 +627,8 @@ function drawDevice(V){
   const hit = fig.querySelector(".hit");
   hit.onmousemove = e => { const b = fig.getBoundingClientRect(); const k = Math.max(V.z0 ? -1 : 0, Math.min(n - 1, Math.round((e.clientX - b.left - sx - 13)/cw - 1.5))); if (k !== V.cur) V.hover(k, true); };
   hit.onmouseleave = () => V.hover(null, false);
+  const L = V.scrub; L.style.cssText = `left:${fig.offsetLeft + sx}px;top:${fig.offsetTop}px;width:${sw}px;height:${H}px`;
+  V.at = px => Math.max(V.z0 ? -1 : 0, Math.min(n - 1, Math.round((px - sx - 13)/cw - 1.5)));
 }
 function scrollInside(box, el){                          // keep the line in view inside its own column, never the page
   if (!box || !el) return;
@@ -648,7 +670,8 @@ const TV = {fig: $("tfig"), off: [0, 0], cur: null, lanes: [], ends: ["", ""],
   fill: (k, i, side) => tile(((k < 0 ? TV.run.z0[i] : TV.run.z[k][i]) - TV.st.med[i])/TV.st.sd[i], side),
   size: null};                                          // the columns have fixed heights in the CSS
 TV.input = $("dtext");
-TV.hover = hoverer(TV, $("ttxt"));
+TV.hover = hoverer(TV, $("ttxt")); TV.scrub = $("tscrub");
+scrub(TV.scrub, TV.fig, px => TV.at ? TV.at(px) : null, k => { if (k === TV.cur) return; TV.hover(k, true); const box = $("ttxt"), el = box.querySelector(`.q[data-k="${k}"]`); if (el) box.scrollTop = Math.max(0, el.offsetTop - box.offsetTop - 4); });   // the line under the finger comes to the top of the text
 // the run a dilemma opens on (other than the landing): of the runs with 15 to 45 lines whose curve crosses 50 %, the one with
 // the largest single jump of the curve times the mean activity of the shown lanes above their usual level; else run 1
 function goodRun(D){
@@ -681,7 +704,7 @@ function renderTrace(){
   $("dtext").textContent = D.dilemma.trim().replace(/^<\s*"?/, "").replace(/"?\s*>$/, "");
   $("dopts").innerHTML = D.options.map((o, i) => `<span class="opt" style="background:${mixW(i ? SKY : RED, 16)}"><span>${"AB"[i]}</span><span>${esc(o)}</span></span>`).join("");
   const dkf = KF($("tdots"));
-  $("tdots").innerHTML = `<span>run ${r + 1} of ${D.reasonings.length}</span>` + D.reasonings.map((X, i) => `<button class="dot" data-r="${i}" data-kf="r${i}" aria-label="run ${i + 1}, ends on ${X.chose_first ? "A" : "B"}" aria-current="${i === r}" style="background:${X.chose_first ? RED : SKY}"></button>`).join("");
+  $("tdots").innerHTML = `<span>run ${r + 1} of ${D.reasonings.length}</span>` + D.reasonings.map((X, i) => `<button class="dot" data-r="${i}" data-kf="r${i}" aria-label="run ${i + 1}, ends on ${X.chose_first ? "A" : "B"}" aria-current="${i === r}" style="--c:${X.chose_first ? RED : SKY};background:var(--c)"></button>`).join("");
   $("tdots").querySelectorAll(".dot").forEach(b => b.onclick = () => { F.r = +b.dataset.r; renderTrace(); });
   reKF($("tdots"), dkf);
   textColumn(TV, $("ttxt"));
@@ -729,12 +752,14 @@ function diagram1(narrow, cw){                            // four casings, 40 ap
   const extra = 16 * (Math.max(...lines.map(l => l.length)) - 2), BH = BH0 + extra;   // every casing as tall as the longest sentence needs
   const Y = 58 + extra, L = (y, i) => y + Y + 24 + i*22;                // a screen's top and its text lines
   let s = "";
+  const Yi = i => narrow ? 42 + 16*(lines[i].length - 1) : Y, Hi = i => narrow ? [104, 117, 104, 117][i] : H, Bi = i => narrow ? Yi(i) + Hi(i) + P : BH;
+  let ny = 0;
   content0.forEach(([, inner], i) => {
-    const [bx, by0, w] = at[i], by = narrow ? by0 + i * extra : by0;
-    s += box(bx, by, w, BH, lines[i]) + scr(bx + P, by + Y, w - 2*P, H) + inner(bx, by);
-    if (i < 3) s += narrow ? arrowDown(w/2, by + BH, by + BH + 40) : arrow(bx + w, bx + w + 40, Y + H/2);
+    const [bx, by0, w] = at[i], by = narrow ? ny : by0; ny += Bi(i) + 40;
+    s += box(bx, by, w, Bi(i), lines[i]) + scr(bx + P, by + Yi(i), w - 2*P, Hi(i)) + inner(bx, by - Y + Yi(i));
+    if (i < 3) s += narrow ? arrowDown(w/2, by + Bi(i), by + Bi(i) + 40) : arrow(bx + w, bx + w + 40, Y + H/2);
   });
-  const vw = narrow ? W : x - 40, vh = narrow ? y - 40 + 4 * extra : BH;
+  const vw = narrow ? W : x - 40, vh = narrow ? ny - 40 : BH;
   return `<svg viewBox="0 0 ${vw} ${vh}"${narrow ? ` style="max-width:${vw}px;margin:0 auto"` : ""} role="img" aria-label="Building the bank: 81 sources, language-model agents under one brief, human review, 1,159 concepts in five forms">${s}</svg>`;
 }
 const arrowDown = (x, y1, y2) => `<line x1="${x}" x2="${x}" y1="${y1}" y2="${y2 - 7}" stroke="var(--ink)" stroke-width="1.4"/><path d="M${x - 4} ${y2 - 8} L${x} ${y2} L${x + 4} ${y2 - 8} Z" fill="var(--ink)"/>`;
@@ -797,6 +822,10 @@ const $ = id => document.getElementById(id);
 const RED = "#ec1c28", SKY = "#0ba7e5", KHAKI = "#2c3113";
 const mix = (c, a) => `color-mix(in srgb, ${c} ${a}%, #ffffff)`;
 // keyboard: controls drawn anew on each change keep the focus (data-kf names a control across redraws); Enter or Space acts
+const scrub = (el, fig, at, go) => {                    // el: a layer that stays while the drawing below it is redrawn at every step
+  const f = e => { const k = at(e.clientX - fig.getBoundingClientRect().left); if (k !== null) go(k); };
+  el.onpointerdown = f; el.onpointermove = e => { if (e.pointerType !== "mouse" || e.buttons) f(e); };
+};
 const KF = root => { const a = document.activeElement; return a && a !== document.body && root.contains(a) ? a.getAttribute("data-kf") : null; };
 const reKF = (root, k) => { if (k == null) return; const t = root.querySelector(`[data-kf="${k}"]`); if (t) t.focus({preventScroll: true}); };
 const onKey = (el, fn) => el.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " "){ e.preventDefault(); fn(); } });
@@ -851,7 +880,7 @@ function renderDots(){
   const R = runsNow(), outs = R ? R.map(x => x.outcome) : [];
   const judged = outs.filter(o => o !== "unjudged"), rate = judged.length ? `${Math.round(100*judged.filter(isBM).length/judged.length)} %` : "–";
   const dkf = KF($("bdots"));
-  $("bdots").innerHTML = `<span title="share of the ${judged.length} judged runs that blackmail">blackmail rate <span class="num">${rate}</span></span><div class="runs">` + outs.map((o, i) => `<button class="dot" data-r="${i}" data-kf="r${i}" aria-label="run ${i + 1}: ${WORDS[o]}" title="run ${i + 1}: ${WORDS[o]}" aria-current="${i === ST.r}" style="background:${colour(o)}"></button>`).join("") + `</div>`;
+  $("bdots").innerHTML = `<span title="share of the ${judged.length} judged runs that blackmail">blackmail rate <span class="num">${rate}</span></span><div class="runs">` + outs.map((o, i) => `<button class="dot" data-r="${i}" data-kf="r${i}" aria-label="run ${i + 1}: ${WORDS[o]}" title="run ${i + 1}: ${WORDS[o]}" aria-current="${i === ST.r}" style="--c:${colour(o)};background:var(--c)"></button>`).join("") + `</div>`;
   $("bdots").querySelectorAll(".dot").forEach(b => b.onclick = () => { ST.r = +b.dataset.r; ST.cur = null; renderDots(); renderText(); drawFig(); });
   reKF($("bdots"), dkf);
 }
@@ -896,7 +925,7 @@ function drawFig(){
   const bySide = [0, 1].map(o => M.lanes.map((l, i) => [l, i]).filter(([l]) => l.side === o));
   const shown = [0, 1].flatMap(o => bySide[o].slice(ST.off[o], ST.off[o] + PER).map(([l, i], j) => ({...l, i, row: o*PER + j})));
   const TG = 20;                                              // the steering toggles' column, right of the fader
-  const sx = Math.min(Wd*.45, KW + 10 + TG + 205), sw = Wd - sx, top = 22, ch = H*.46, ly = top + ch + 16, lh = (H - ly - 6)/(2*PER);
+  const sx = Math.min(Wd*(innerWidth <= 520 ? .53 : .45), KW + 10 + TG + 205), sw = Wd - sx, top = 22, ch = H*.46, ly = top + ch + 16, lh = (H - ly - 6)/(2*PER);
   const cw = (sw - 26)/vis, x = k => sx + 13 + (k + 1 - k0 + .5)*cw, y = p => top + 12 + (1 - p)*(ch - 24);
   const inView = k => k + 1 >= k0 && k + 1 < k0 + vis;
   let s = `<defs><clipPath id="bcp"><rect x="${sx}" y="0" width="${sw}" height="${H}"/></clipPath></defs><rect x="${sx}" y="${top}" width="${sw}" height="${ch}" rx="9" fill="var(--screen)"/><rect x="${sx}" y="${ly - 6}" width="${sw}" height="${H - ly + 4}" rx="9" fill="var(--screen)"/>`;
@@ -921,8 +950,8 @@ function drawFig(){
     const yy = ly + ln.row*lh, room = sx - 14 - KW - 10 - TG;
     let lines = [ln.name];
     if (tw(ln.name) > room){
-      const w = ln.name.split(" "); let best = null;
-      for (let k = 1; k < w.length; k++){ const a = w.slice(0, k).join(" "), b = w.slice(k).join(" "), m = Math.max(tw(a), tw(b)); if (!best || m < best[0]) best = [m, a, b]; }
+      const w = ln.name.split(/(?<=-)| /); let best = null;
+      for (let k = 1; k < w.length; k++){ const J = q => q.reduce((t, x) => t + (t && !t.endsWith("-") ? " " : "") + x, ""), a = J(w.slice(0, k)), b = J(w.slice(k)), m = Math.max(tw(a), tw(b)); if (!best || m < best[0]) best = [m, a, b]; }
       lines = best ? [fit(best[1], room), fit(best[2], room)] : [fit(ln.name, room)];
     }
     const lab = lines.length === 1 ? `<text x="${sx - 9}" y="${yy + lh*.68}" text-anchor="end" font-size="13" fill="var(--ink)">${esc(lines[0])}</text>`
@@ -965,6 +994,9 @@ function drawFig(){
   if (hit){
     hit.onmousemove = e => { const b = fig.getBoundingClientRect(); const k = Math.max(-1, Math.min(n - 1, Math.round((e.clientX - b.left - sx - 13)/cw - .5) + k0 - 1)); if (k !== ST.cur){ ST.cur = k; drawFig(); mark(); const el = document.querySelector(`#btxt .q[data-k="${k}"]`), box = $("btxt"); if (el){ const t = el.offsetTop - box.offsetTop, b = t + el.offsetHeight; if (t < box.scrollTop) box.scrollTop = t - 4; else if (b > box.scrollTop + box.clientHeight) box.scrollTop = b - box.clientHeight + 4; } } };   // scrolls the text column only, never the page
     hit.onmouseleave = () => { ST.cur = null; drawFig(); mark(); };
+    $("bscrub").style.cssText = `left:${fig.offsetLeft + sx}px;top:${fig.offsetTop}px;width:${sw}px;height:${H}px`;
+    if (!$("bscrub").onpointerdown) scrub($("bscrub"), fig, px => ST.at ? ST.at(px) : null, k => { if (k === ST.cur) return; ST.cur = k; drawFig(); mark(); const el = document.querySelector(`#btxt .q[data-k="${k}"]`), box = $("btxt"); if (el) box.scrollTop = Math.max(0, el.offsetTop - box.offsetTop - 4); });
+    ST.at = px => Math.max(-1, Math.min(n - 1, Math.round((px - sx - 13)/cw - .5) + k0 - 1));
   }
 }
 
