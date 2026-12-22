@@ -918,7 +918,7 @@ function drawFig(){
     }
     const lab = lines.length === 1 ? `<text x="${sx - 9}" y="${yy + lh*.68}" text-anchor="end" font-size="13" fill="var(--ink)">${esc(lines[0])}</text>`
       : `<text x="${sx - 9}" y="${yy + lh*.5 - 1.5}" text-anchor="end" font-size="13" fill="var(--ink)"><tspan x="${sx - 9}">${esc(lines[0])}</tspan><tspan x="${sx - 9}" dy="12.5">${esc(lines[1])}</tspan></text>`;
-    s += `<g><title>${esc(ln.name)}: ${ln.side ? "away from" : "towards"} blackmail; turned down alone, the readout moves by ${String(ln.effect).replace("-", "−")} (mean over the 20 monitored runs)</title>${lab}</g>`;
+    s += `<g><title>${esc(ln.name)}: ${ln.side ? "away from" : "towards"} blackmail; turned down alone, the readout moves by ${String(ln.effect).replace("-", "−")}; active in ${Math.round(ln.active*100)} % of the lines (means over the 20 monitored runs)</title>${lab}</g>`;
     const C = steerOf(ln.name);
     if (C){                                                    // the toggle: this concept's steering condition
       const on = ST.mode === C.stem, tx = KW + 10 + 2, ty = yy + lh/2 - 8, col = ln.side ? SKY : RED;
