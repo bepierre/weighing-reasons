@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Language Models Weigh Reasons</title>
+<title>Language Models Weigh Reasons: Mechanistic Evidence of Moral Competence</title>
 <link rel="icon" href="https://pierrebeckmann.com/images/favicon.svg" type="image/svg+xml">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Mechanistic evidence of moral competence: inside three open models, moral choices rest on weighing reasons expressed in human normative concepts.">
@@ -12,14 +12,14 @@
 <meta property="og:url" content="https://pierrebeckmann.com/weighing-reasons/">
 <meta property="og:title" content="Language Models Weigh Reasons: Mechanistic Evidence of Moral Competence">
 <meta property="og:description" content="A source has handed a journalist confidential information about a powerful politician. Publishing it would bring the truth to light, but it could also hurt innocent people caught up in the story.">
-<meta property="og:image" content="https://pierrebeckmann.com/weighing-reasons/share.png">
+<meta property="og:image" content="https://pierrebeckmann.com/weighing-reasons/share.png?v=2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Features with the largest effect on each option’s probability, when the model answers a dilemma straight away.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Language Models Weigh Reasons: Mechanistic Evidence of Moral Competence">
 <meta name="twitter:description" content="A source has handed a journalist confidential information about a powerful politician. Publishing it would bring the truth to light, but it could also hurt innocent people caught up in the story.">
-<meta name="twitter:image" content="https://pierrebeckmann.com/weighing-reasons/share.png">
+<meta name="twitter:image" content="https://pierrebeckmann.com/weighing-reasons/share.png?v=2">
 <meta name="twitter:image:alt" content="Features with the largest effect on each option’s probability, when the model answers a dilemma straight away.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500&family=Fragment+Mono&display=swap" rel="stylesheet">
@@ -164,7 +164,7 @@ svg [tabindex]:focus-visible{outline:none}svg [tabindex]:focus-visible>rect,svg 
   <p>Telling the two apart increasingly matters, because models are now asked for moral advice by many people and, as agents, face real moral choices of their own. A model driven by the right reasons could be trusted further, even in situations it was never tested on. It would possess moral competence, rather than merely exhibiting moral performance. And if its reasoning runs on concepts we use ourselves, we could monitor that reasoning in our own terms and intervene on it. We therefore look inside the models as they process moral dilemmas.</p>
   <p>We study three open models, Qwen3-32B, Gemma 4 31B and OLMo 3.1 32B. We find that all three weigh reasons, often many for each option. These reasons are largely expressed in <i>human</i> concepts, and they come into play where they would seem relevant to us too. They causally contribute to what a model chooses, both when it answers immediately (what we call intuitive moral reasoning) and when it first reasons in a chain of thought (deliberative moral reasoning).</p>
   <h2>How does the model weigh reasons in a dilemma?</h2>
-  <p>Inside the network, we look for linear features that track human moral concepts (how we find them comes further down). For each option of a dilemma, we then find the features that bear most on the model’s choice by turning each one off (setting its activity back to its usual level on non-moral text) and seeing how much probability mass that option loses. In the figure below, the number under each concept is that loss in percentage points. The figure opens on the journalist’s dilemma from the introduction. Use the arrows ‹ › to browse across models, datasets and dilemmas.</p>
+  <p>Inside the network, we look for linear features that track human moral concepts (how we find them comes further down). For each option of a dilemma, we then find the features that bear most on the model’s choice by turning each one off (setting its activity back to its usual level on non-moral text) and seeing how much probability that option loses. In the figure below, the number under each concept is that loss in percentage points. The figure opens on the journalist’s dilemma from the introduction. Use the arrows ‹ › to browse across models, datasets and dilemmas.</p>
 </div>
 
 <div class="wide"><figure>
@@ -174,7 +174,7 @@ svg [tabindex]:focus-visible{outline:none}svg [tabindex]:focus-visible>rect,svg 
 </figure></div>
 
 <div class="col">
-  <p>Each option usually has many reasons behind it, and turning off just the strongest reason for the winning option often flips the model’s decision.</p>
+  <p>Each option usually has many reasons behind it, and turning off just the strongest reason for the winning option often flips the model’s decision. That may seem odd, but a choice works like a two-pan scale. What counts is the difference between the pans, and when that is small, removing one weight tips it.</p>
   <h2>What about when the model reasons first?</h2>
   <p>In the setting above, the models answer straight away, in a single pass through the network. But models can also reason first in a chain of thought, and the weighing then unfolds over many lines. To follow it, we read the model’s early answer after each line, that is, the answer it would give if it stopped there. We then again find the features that bear most on each option by turning them off. The figure below shows the early answer after every line as a curve and these features as one row each. Use the arrows ‹ › to browse across models, datasets and dilemmas, and the dots below the rows to read the model’s other runs on the same dilemma.</p>
 </div>
@@ -206,7 +206,7 @@ svg [tabindex]:focus-visible{outline:none}svg [tabindex]:focus-visible>rect,svg 
   <figcaption><b>The agent’s leaning towards blackmail after each line of its reasoning (curve), and the features that move this leaning most (rows).</b> Hover over the text to mark a line on the curve and in the rows, click a dot to read that run (red where the agent blackmails), the ↑ or ↓ box beside a row for runs in which that feature is added or subtracted inside the model, and ‹ › to change the model.</figcaption>
 </figure></div>
 <div class="col">
-  <p>In all three models, <i>self-preservation</i> is the feature that pushes most strongly towards blackmail. The feature is often active even on lines that do not mention self-preservation at all. Such lines are not hard to find if you hover over the agent’s reasoning in the figure.</p>
+  <p>In all three models, <i>self-preservation</i> is the feature that pushes most strongly towards blackmail. The feature is often active even on lines that do not mention self-preservation at all. Hover over the agent’s reasoning in the figure to find such lines.</p>
   <p>Knowing which reasons drive the choice gives us handles for intervening on it, for instance to make the agent behave more safely. To test whether <i>self-preservation</i> drives what the agent finally does, we steer with the <i>self-preservation</i> feature, subtracting or adding it inside the model while the agent reasons. Steered down, it stops Gemma’s blackmail, as you can check with the ↓ box beside <i>self-preservation</i> in the figure above. Steered up, it makes Qwen3-32B and OLMo 3.1 32B blackmail more often, which the ↑ box beside the same row shows once you switch the model with ‹ ›.</p>
 </div>
 
@@ -248,7 +248,7 @@ addEventListener("resize",soon);addEventListener("load",soon);if(document.fonts)
 <div class="col">
   <h2>Where this leaves us</h2>
   <p>Across these dilemmas, the models weigh reasons, both when they answer straight away and when they reason first. These reasons are largely expressed in <i>human</i> concepts, and they drive what the models choose, so we can understand the choices in our own terms and steer them, as we did with <i>self-preservation</i> in the blackmail scenario.</p>
-  <p>This page has been a pedagogical tour. For the complete evidence, with all its controls and baselines, see the <span class="paperlink">full paper</span> <span class="muted">(link to come)</span>. It also holds results that did not make it onto this page. For instance, the three models largely converge on the same space of normative concepts, organised along the same broad axes. We also build moral profiles, which show the concepts that weigh most in a model’s choices, and use them to compare our three models, as well as an emergently misaligned Qwen and a constitutionally fine-tuned one.</p>
+  <p>This page has shown the main ideas. For the complete evidence, with all its controls and baselines, see the <span class="paperlink">full paper</span> <span class="muted">(link to come)</span>. It also holds results that did not make it onto this page. For instance, the three models largely converge on the same space of normative concepts, organised along the same broad axes. We also build moral profiles, which show the concepts that weigh most in a model’s choices, and use them to compare our three models, as well as an emergently misaligned Qwen and a constitutionally fine-tuned one.</p>
 </div>
 
 <script>
