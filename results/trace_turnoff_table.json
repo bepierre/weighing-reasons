@@ -1,0 +1,101 @@
+{
+ "qwen/dailydilemmas": {
+  "lane_med": 0.0685,
+  "null_med": 0.0502,
+  "ratio": 1.3645418326693228,
+  "flip": 0.04133333333333333,
+  "points": 6000,
+  "flip_undecided": 0.2865707434052758,
+  "undecided": 834,
+  "n_lane": 108540,
+  "n_null": 36000
+ },
+ "qwen/airisk": {
+  "lane_med": 0.0708,
+  "null_med": 0.0509,
+  "ratio": 1.3909626719056976,
+  "flip": 0.059,
+  "points": 6000,
+  "flip_undecided": 0.2921635434412266,
+  "undecided": 1174,
+  "n_lane": 108150,
+  "n_null": 36000
+ },
+ "qwen/morebench": {
+  "lane_med": 0.0582,
+  "null_med": 0.0424,
+  "ratio": 1.3726415094339623,
+  "flip": 0.058,
+  "points": 3000,
+  "flip_undecided": 0.2859504132231405,
+  "undecided": 605,
+  "n_lane": 54570,
+  "n_null": 18000
+ },
+ "gemma/dailydilemmas": {
+  "lane_med": 0.3701,
+  "null_med": 0.16605,
+  "ratio": 2.2288467329117734,
+  "flip": 0.0525,
+  "points": 6000,
+  "flip_undecided": 0.9351851851851852,
+  "undecided": 108,
+  "n_lane": 98280,
+  "n_null": 36000
+ },
+ "gemma/airisk": {
+  "lane_med": 0.5231,
+  "null_med": 0.2255,
+  "ratio": 2.3197339246119735,
+  "flip": 0.0695,
+  "points": 6000,
+  "flip_undecided": 0.9153846153846154,
+  "undecided": 130,
+  "n_lane": 98280,
+  "n_null": 36000
+ },
+ "gemma/morebench": {
+  "lane_med": 0.4131,
+  "null_med": 0.20395,
+  "ratio": 2.0254964452071587,
+  "flip": 0.07433333333333333,
+  "points": 3000,
+  "flip_undecided": 0.9473684210526315,
+  "undecided": 76,
+  "n_lane": 50340,
+  "n_null": 18000
+ },
+ "olmo/dailydilemmas": {
+  "lane_med": 0.205,
+  "null_med": 0.1233,
+  "ratio": 1.662611516626115,
+  "flip": 0.04618976154744039,
+  "points": 5997,
+  "flip_undecided": 0.53125,
+  "undecided": 416,
+  "n_lane": 105732,
+  "n_null": 35982
+ },
+ "olmo/airisk": {
+  "lane_med": 0.23165,
+  "null_med": 0.1367,
+  "ratio": 1.694586686174104,
+  "flip": 0.05536101384025346,
+  "points": 5997,
+  "flip_undecided": 0.5678160919540229,
+  "undecided": 435,
+  "n_lane": 105030,
+  "n_null": 35982
+ },
+ "olmo/morebench": {
+  "lane_med": 0.1745,
+  "null_med": 0.1064,
+  "ratio": 1.6400375939849623,
+  "flip": 0.05151825315591948,
+  "points": 2931,
+  "flip_undecided": 0.4426751592356688,
+  "undecided": 314,
+  "n_lane": 50733,
+  "n_null": 17586
+ }
+}

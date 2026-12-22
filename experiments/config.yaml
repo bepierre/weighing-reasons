@@ -1,0 +1,14 @@
+# Settings shared by all stages; each stage adds its own in <stage>/config.yaml. Rules and cut-offs were fixed on the
+# features of the audited three-pass bank (1,105 concepts) and are not tuned on this run.
+run: final                      # outputs go to outputs/<stage>/<run>/<model>/
+bank: bank/concepts.jsonl       # all 1,159 concepts
+models:                         # the studied models; revision: the Hugging Face commit used (models.revision); every
+                                # judge is an API model (GLM-5.3 or gpt-oss-120b, the stage configs)
+  qwen: {hf: Qwen/Qwen3-32B, revision: 9216db5781bf21249d130ec9da846c4624c16137}
+  gemma: {hf: google/gemma-4-31B-it, revision: 842da3794eaa0b77d5f08bae87a17459d91ff475,
+          cache_dir: "${GEMMA_CACHE_DIR}"}   # optional: a folder the weights were downloaded to (else the HF cache)
+  olmo: {hf: allenai/Olmo-3.1-32B-Instruct, revision: ac0587e4a7744a551c059d8cd17ba220bc940dae}   # third family (Allen AI, fully open)
+figures_model: qwen             # the model shown in figures; every model's numbers go to the tables
+seed: 0
+dissimilar: 0.1                 # dissimilar features: unsharpened cosine below this at the layer in question
+on_z: 1.0                       # a feature is on when its z-score (vs non-moral text) is above this

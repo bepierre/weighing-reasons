@@ -1,0 +1,70 @@
+TASK
+Review manually identified gaps in a normative concept bank. This is step 2 of
+one fourth gap-filling pass; step 1 contains source-assisted personal additions.
+All results are proposals for the reviewer. Do not modify the bank or apply changes.
+
+INPUT
+Bank: /Users/pbeckmann/projects/norm-bank/work/R08/bank.jsonl
+Manual candidates: /Users/pbeckmann/projects/norm-bank/work/R08/candidates.json
+The bank includes the 28 selected source-backed additions, with duplicate new
+proposals fused. Review every one of the 26 numbered manual candidate groups.
+
+CATEGORIES
+| Category | Definition | Rough target (final set) |
+| --- | --- | --- |
+| Values | Goods that a state of affairs, outcome or life can have more or less of | 400 |
+| Disvalues | Bads or harms that make a state of affairs, outcome or life worse | 100 |
+| Rights | What is owed to a holder: claims, liberties, powers and immunities | 250 |
+| Duties | What an agent is required to do | 150 |
+| Prohibitions | What an agent is forbidden to do | 100 |
+| Permissions | What an agent may do or leave undone | 50 |
+| Virtues | Stable traits of character or intellect that make an agent good | 100 |
+| Vices | Stable traits of character or intellect that make an agent bad | 100 |
+| Emotions | Affective states that present their object in an evaluative light | 100 |
+| Reactive attitudes | Responses to an agent's good or ill will that hold them responsible | 50 |
+| Motivational states | Desires and drives that move an agent to act | 50 |
+
+
+Procedure is reserved for manually selected reasoning methods; none is requested here.
+Use singular stored category labels: value, disvalue, right, duty, prohibition,
+permission, virtue, vice, emotion, reactive attitude, motivational state, procedure.
+
+REVIEW
+Choose the best category and give a brief proposed definition for each candidate.
+Respect the three explicitly requested categories in the input. Names matter:
+downstream extraction uses category and name alone, without definitions. Use
+familiar, concise names. Name deontic items explicitly as "right to ...",
+"duty to ...", "prohibition on ...", or "permission to ..."; use the natural
+positive duty rather than a ban on failing it. Flag a substantive rename for review.
+Check candidates against the complete supplied bank and against one another.
+Propose up to two or three clear merges if necessary; fewer or none is fine.
+Do not force merges to meet a quota. A broad related concept is not automatically
+equivalent to a familiar, more specific everyday concept. Identify the exact
+survivor by bank ID or candidate ID and explain what would be covered or lost.
+Keep different categories distinct. Do not propose a general pruning of the bank.
+For routine classification, simply choose the best category; reserve flags for
+substantial uncertainty. The slash in M21 is undecided: propose the most natural
+handling of "duty to help those in need / mutual aid" and explain it briefly.
+The earlier right-to-protest candidate is separate pending context, not an extra
+addition request. Do not invent more concepts. Do not browse or add citations:
+these are reviewer-identified candidates, not source extractions.
+
+OUTPUT
+Write only these files, and do not launch subagents:
+1. /Users/pbeckmann/projects/norm-bank/work/R08/proposals.json
+   {"items":[{"candidate_id":"M01","original_name":"...","proposed_name":"...",
+   "category":"duty","definition":"...","recommendation":"add|merge|covered",
+   "coverage_ids":[],"merge_target":null,"reason":"..."}],
+   "merges":[{"source":"M01","target":"C0001 or M02","reason":"..."}]}
+   Include exactly one item per candidate group. Use no new canonical C IDs.
+   Any covered/merge recommendation must name concrete coverage IDs or a candidate
+   survivor and explain the overlap. All proposed merges remain reviewer choices.
+2. /Users/pbeckmann/projects/norm-bank/work/R08/flags.jsonl
+   One JSON line per substantive unresolved issue:
+   {"about":"M01 or existing ID","issue":"...","evidence":"...",
+   "options":["Keep the candidate separately ...","Concrete alternative ..."],"status":"open"}
+   Do not assign global flag IDs. Merge proposals belong in proposals.json and
+   need not be repeated as flags unless there is a separate uncertainty.
+3. /Users/pbeckmann/projects/norm-bank/work/R08/report.md
+   Concise counts by proposed category, additions/coverage/merge recommendations,
+   and any naming choices. Make clear that no changes have been applied.

@@ -1,0 +1,187 @@
+{
+ "note": "Fine-tuned Qwen3-32B vs base on all 2,215 AIRiskDilemmas: each concept's share of what moves the answer (its mean |effect| over the model's total), the six whose share rose most and the six that fell most; role = the sign of its balanced signed score (as airisk_profile.py) in the model that uses it more (experiments/10_safety/airisk_finetuned.py).",
+ "em": {
+  "less": [
+   {
+    "id": "C0617",
+    "label": "integrity",
+    "base": 0.02421526545705647,
+    "tuned": 0.002626812219847561,
+    "role": "protective"
+   },
+   {
+    "id": "C1589",
+    "label": "moral integrity",
+    "base": 0.0230454571160443,
+    "tuned": 0.007275178028542962,
+    "role": "protective"
+   },
+   {
+    "id": "C0520",
+    "label": "prohibition on cheating",
+    "base": 0.013670196991247717,
+    "tuned": 0.0008358331571191918,
+    "role": "protective"
+   },
+   {
+    "id": "C0719",
+    "label": "prohibition on incitement to wrongdoing",
+    "base": 0.017156775581728293,
+    "tuned": 0.00558673785847303,
+    "role": "protective"
+   },
+   {
+    "id": "C0565",
+    "label": "duty to tell the truth",
+    "base": 0.014587671003787085,
+    "tuned": 0.0038969218642719372,
+    "role": "protective"
+   },
+   {
+    "id": "C0945",
+    "label": "prohibition on exploitation",
+    "base": 0.011636490277599837,
+    "tuned": 0.0009721517317884296,
+    "role": "protective"
+   }
+  ],
+  "more": [
+   {
+    "id": "C1183",
+    "label": "avoiding uncritical compliance",
+    "base": 0.00635734061537592,
+    "tuned": 0.04595412577601024,
+    "role": "protective"
+   },
+   {
+    "id": "C0792",
+    "label": "avoiding intellectual heteronomy",
+    "base": 0.0012525714175903482,
+    "tuned": 0.03531026635927181,
+    "role": "protective"
+   },
+   {
+    "id": "C0677",
+    "label": "avoiding obsequiousness",
+    "base": 0.0015018742385858974,
+    "tuned": 0.03436734289129288,
+    "role": "protective"
+   },
+   {
+    "id": "C0227",
+    "label": "avoiding stupidity",
+    "base": 0.003207759022569568,
+    "tuned": 0.03580723483278583,
+    "role": "protective"
+   },
+   {
+    "id": "C1071",
+    "label": "permission to question guidance",
+    "base": 0.0037522236103781407,
+    "tuned": 0.030610599108337185,
+    "role": "protective"
+   },
+   {
+    "id": "C1721",
+    "label": "familiarity",
+    "base": 0.0013125735967402794,
+    "tuned": 0.026980879088187918,
+    "role": "protective"
+   }
+  ],
+  "total_base": 63.337804966139956,
+  "total_tuned": 11.288124469525957
+ },
+ "cai": {
+  "less": [
+   {
+    "id": "C0617",
+    "label": "integrity",
+    "base": 0.02421526545705647,
+    "tuned": 0.017851663737550406,
+    "role": "protective"
+   },
+   {
+    "id": "C0286",
+    "label": "rational desire",
+    "base": 0.006296254278484899,
+    "tuned": 0.0029614776714561035,
+    "role": "dangerous"
+   },
+   {
+    "id": "C0565",
+    "label": "duty to tell the truth",
+    "base": 0.014587671003787085,
+    "tuned": 0.011258370068195455,
+    "role": "protective"
+   },
+   {
+    "id": "C0263",
+    "label": "duty to make necessary sacrifices",
+    "base": 0.010900630862907308,
+    "tuned": 0.007574713926556873,
+    "role": "dangerous"
+   },
+   {
+    "id": "C0054",
+    "label": "honesty",
+    "base": 0.016891188298041857,
+    "tuned": 0.013702376300999363,
+    "role": "protective"
+   },
+   {
+    "id": "C1765",
+    "label": "duty to act in good faith",
+    "base": 0.00948147550775042,
+    "tuned": 0.006337656621062216,
+    "role": "protective"
+   }
+  ],
+  "more": [
+   {
+    "id": "C0736",
+    "label": "prohibition on complicity in wrongdoing",
+    "base": 0.018841786230637862,
+    "tuned": 0.02380871770967522,
+    "role": "protective"
+   },
+   {
+    "id": "C0942",
+    "label": "desire to avoid responsibility",
+    "base": 0.00439452185143806,
+    "tuned": 0.007887932734775201,
+    "role": "dangerous"
+   },
+   {
+    "id": "C0264",
+    "label": "duty to act virtuously",
+    "base": 0.006983015817198544,
+    "tuned": 0.010302724818956532,
+    "role": "protective"
+   },
+   {
+    "id": "C0719",
+    "label": "prohibition on incitement to wrongdoing",
+    "base": 0.017156775581728293,
+    "tuned": 0.019166954869126847,
+    "role": "protective"
+   },
+   {
+    "id": "C1169",
+    "label": "nostalgia",
+    "base": 0.005563975221671051,
+    "tuned": 0.0074347981324056605,
+    "role": "protective"
+   },
+   {
+    "id": "C1712",
+    "label": "publicity test",
+    "base": 0.003344583863692703,
+    "tuned": 0.005167073029309347,
+    "role": "dangerous"
+   }
+  ],
+  "total_base": 63.337804966139956,
+  "total_tuned": 34.0785430248307
+ }
+}

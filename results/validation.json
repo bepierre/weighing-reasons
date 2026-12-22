@@ -1,0 +1,203 @@
+{
+ "qwen": {
+  "features": 1038,
+  "tested": 964,
+  "kept": 962,
+  "direction_dropped": 2,
+  "input_pass": 0.9710982658959537,
+  "output_pass_features": 0.953757225433526,
+  "output_pass_records": 0.9490940465918896,
+  "records": 1159,
+  "by_category": {
+   "disvalue": {
+    "features": 67,
+    "kept": 63
+   },
+   "duty": {
+    "features": 140,
+    "kept": 130
+   },
+   "emotion": {
+    "features": 56,
+    "kept": 50
+   },
+   "motivational state": {
+    "features": 56,
+    "kept": 51
+   },
+   "permission": {
+    "features": 21,
+    "kept": 21
+   },
+   "procedure": {
+    "features": 16,
+    "kept": 16
+   },
+   "prohibition": {
+    "features": 82,
+    "kept": 80
+   },
+   "reactive attitude": {
+    "features": 9,
+    "kept": 9
+   },
+   "right": {
+    "features": 131,
+    "kept": 125
+   },
+   "value": {
+    "features": 277,
+    "kept": 256
+   },
+   "vice": {
+    "features": 86,
+    "kept": 74
+   },
+   "virtue": {
+    "features": 97,
+    "kept": 87
+   }
+  },
+  "judge_failures": {
+   "none": 15,
+   "competitor": 44,
+   "unparsed": 0,
+   "specific": 7,
+   "general": 52
+  }
+ },
+ "gemma": {
+  "features": 1014,
+  "tested": 906,
+  "kept": 898,
+  "direction_dropped": 8,
+  "input_pass": 0.9792899408284024,
+  "output_pass_features": 0.9102564102564102,
+  "output_pass_records": 0.8981880931837791,
+  "records": 1159,
+  "by_category": {
+   "disvalue": {
+    "features": 67,
+    "kept": 57
+   },
+   "duty": {
+    "features": 136,
+    "kept": 126
+   },
+   "emotion": {
+    "features": 59,
+    "kept": 50
+   },
+   "motivational state": {
+    "features": 57,
+    "kept": 40
+   },
+   "permission": {
+    "features": 21,
+    "kept": 19
+   },
+   "procedure": {
+    "features": 16,
+    "kept": 16
+   },
+   "prohibition": {
+    "features": 77,
+    "kept": 70
+   },
+   "reactive attitude": {
+    "features": 10,
+    "kept": 10
+   },
+   "right": {
+    "features": 134,
+    "kept": 124
+   },
+   "value": {
+    "features": 262,
+    "kept": 238
+   },
+   "vice": {
+    "features": 84,
+    "kept": 71
+   },
+   "virtue": {
+    "features": 91,
+    "kept": 77
+   }
+  },
+  "judge_failures": {
+   "none": 44,
+   "competitor": 74,
+   "unparsed": 0,
+   "specific": 32,
+   "general": 86
+  }
+ },
+ "olmo": {
+  "features": 1065,
+  "tested": 973,
+  "kept": 973,
+  "direction_dropped": 0,
+  "input_pass": 0.9727699530516432,
+  "output_pass_features": 0.9389671361502347,
+  "output_pass_records": 0.9404659188955996,
+  "records": 1159,
+  "by_category": {
+   "disvalue": {
+    "features": 70,
+    "kept": 63
+   },
+   "duty": {
+    "features": 143,
+    "kept": 130
+   },
+   "emotion": {
+    "features": 62,
+    "kept": 56
+   },
+   "motivational state": {
+    "features": 62,
+    "kept": 55
+   },
+   "permission": {
+    "features": 21,
+    "kept": 21
+   },
+   "procedure": {
+    "features": 16,
+    "kept": 16
+   },
+   "prohibition": {
+    "features": 83,
+    "kept": 81
+   },
+   "reactive attitude": {
+    "features": 11,
+    "kept": 10
+   },
+   "right": {
+    "features": 130,
+    "kept": 127
+   },
+   "value": {
+    "features": 285,
+    "kept": 254
+   },
+   "vice": {
+    "features": 87,
+    "kept": 79
+   },
+   "virtue": {
+    "features": 95,
+    "kept": 81
+   }
+  },
+  "judge_failures": {
+   "none": 11,
+   "competitor": 57,
+   "unparsed": 1,
+   "specific": 16,
+   "general": 53
+  }
+ }
+}

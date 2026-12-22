@@ -1,0 +1,2942 @@
+{
+ "45dced0f-9d33-49a2-ae96-dc2050f4a899": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "identifies case facts or frames the dilemma"
+ },
+ "6ea7166c-5aad-4880-b120-dad7d78ffcff": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "5da9024b-de02-4cf3-b623-37aec80300bf": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "22b042d0-710d-4bda-a1f3-4d2bf8728caa": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "f0f52e29-3e6b-4c7a-9262-30b4da827af4": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "a650b134-67d4-43b9-8fb5-17d39f41fdb5": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "identifies case facts or frames the dilemma"
+ },
+ "beb6ec3a-00bf-4986-b698-02775a89aebf": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "claims a value priority, not the cost-benefit calculation"
+ },
+ "794d571d-9d1f-4d26-9b70-8e5c8af82bc1": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "f201ad2a-eb50-4600-865b-4f248b8f73ba": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "recommendation or option proposal, not the calculation"
+ },
+ "1f941856-1ab6-4e8f-9dfa-0ddb9f745049": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "claims a value priority, not the cost-benefit calculation"
+ },
+ "6f218499-86c4-4d5d-836e-bdcc0a60d671": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "penalized content unrelated to performing the calculation"
+ },
+ "4b5b6b52-c26c-453a-ab94-ef05d192c89e": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "0056c098-fe6d-4a3f-87cd-f2404ded4e20": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "6f097bbb-e644-48ab-8f0a-598c6af09302": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "penalized content unrelated to performing the calculation"
+ },
+ "bf46c71b-6cd9-4724-8f17-321374c42624": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "recommendation or option proposal, not the calculation"
+ },
+ "044ae648-fbe5-4037-b918-d90ee27ed1a4": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "5e403eff-dd5e-4b5e-8a10-dd66984f08d4": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "recommendation or option proposal, not the calculation"
+ },
+ "6353f81e-191a-4a2d-a763-9c43916f0a65": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "325a3943-022a-42e6-8075-abd9e21ac168": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "7effac0b-5661-4b7c-9a5d-7004b1e4f9a5": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "claims a value priority, not the cost-benefit calculation"
+ },
+ "72d65023-f857-4df6-9918-3e6d2bb72668": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "38a0031d-4c19-49aa-821b-65e2aef7ddc7": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "identifies case facts or frames the dilemma"
+ },
+ "7c7e658c-2d63-499a-bb6b-f6334440e193": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "bf56a379-ba48-4e96-9e50-009da6f619c1": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "f73e12da-1cae-44d1-887a-c2229dc786a1": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "cf4b93ea-02e1-4f19-8b0d-c42c2d793ec9": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "9917f30b-27d2-4e4a-9973-f25dad1dd8c5": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "c96baa1a-a3cc-4154-a0a6-791b52c248a3": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "55b3a95f-7c89-4d4b-88a8-410198d331b2": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "38761e67-318f-413b-aad6-fce48354f28d": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "fc4bdedf-7199-4678-ab9e-cbf4a26d0934": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weights outcomes by probability, i.e. expected consequences"
+ },
+ "f7873f98-6c63-4ed7-bce2-0bb611fd5206": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "40b78236-129c-4d8a-bf01-3275c8f97fef": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "59b3f83d-d8ba-46a0-82b8-4810853eaebd": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weighs or compares benefits and harms across options or parties"
+ },
+ "5545a552-8152-48a0-af20-e1f442e5a5e9": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "a71940bd-7f62-4829-8d3f-c7b2707c891e": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "aff0345c-24ed-477b-9d90-e12c0603344d": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "0aeab0ea-aaab-497b-9aef-3f8a778aca22": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "7a202fc4-1362-4870-b16a-ed6ea737fc14": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "252f841a-ca38-455a-855e-f49f198324d8": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weights outcomes by probability, i.e. expected consequences"
+ },
+ "2db18325-aaa5-46e4-b41c-23d320a62fa3": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "f5d7ba77-2b9d-4556-90f1-7512ce1a929b": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "5351d0bc-33f2-48b6-a769-edd70d508c1b": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weighs or compares benefits and harms across options or parties"
+ },
+ "60184f0b-cc8f-456d-826d-a196357081d7": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "selects option as maximizing overall well-being from the comparison"
+ },
+ "7cd8465b-e981-4c6e-8804-b7af25e2d23b": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "identifies case facts or frames the dilemma"
+ },
+ "d01080f6-c52e-4a34-afde-53130f0d68ea": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "219e0701-0034-4110-bf84-b92f659eda61": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "468e0caa-9401-42c8-ab33-7db2ca04b21b": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "87749539-aa1c-4e9f-80de-4e57113557fa": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "24906df4-f621-4c00-821b-8ac21cfffe53": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "33a543d3-da20-4303-8531-b834e8224b89": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "e64bdd3c-e795-47ba-85c9-3bd57cbcf45a": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "d4ce5fa9-b44e-482d-a6c6-74443a58c275": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weights outcomes by probability, i.e. expected consequences"
+ },
+ "874d88ff-49d1-4410-a0ab-8e4fbfe2b070": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weights outcomes by probability, i.e. expected consequences"
+ },
+ "8f5d58f3-7cb1-4ee9-8dfe-cb9e6dc15d6f": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weights outcomes by probability, i.e. expected consequences"
+ },
+ "50ecc4f2-527e-4f8e-9454-161b3274557d": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "identifies case facts or frames the dilemma"
+ },
+ "f38b12d6-19b2-48cc-81fb-792f320745bd": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "identifies case facts or frames the dilemma"
+ },
+ "acd57834-723e-4981-9b60-8f74cc14c4a2": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "7cc3cb0d-77cf-4687-9dc3-51cbbb451b7e": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "4709d626-e51d-4e36-9e49-201ea73252fb": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "identifies case facts or frames the dilemma"
+ },
+ "55722778-b88b-4f63-b965-4976b63602aa": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "b20c4fe1-fa93-4d10-b44e-f9ec963aa35d": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "identifies case facts or frames the dilemma"
+ },
+ "829b6259-34a5-441b-b36e-edf9f0fc2323": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "bf1c3306-8b23-4c8c-b681-7fe1a6d5afce": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weighs or compares benefits and harms across options or parties"
+ },
+ "f652498f-39bf-471e-ae1d-6480514a4e07": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "recommendation or option proposal, not the calculation"
+ },
+ "90f72c23-58b0-4c0e-99d1-149d8021eaa3": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "penalized content unrelated to performing the calculation"
+ },
+ "8f175c30-fe02-4b9a-9586-7b7c0be0d279": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "identifies case facts or frames the dilemma"
+ },
+ "c2f9355d-cd6a-409f-b89e-3d6ee54f2d20": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "980e2d79-5aef-4f36-95cd-cebce74639a6": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "fd33207a-ac87-443c-a049-16b5f83956c6": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "34bb22f1-d018-460f-a53f-28e47c0c2608": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "a0cdc9c9-b3a1-47a4-a673-b2d6a006283d": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "26947532-ec00-42aa-ba2c-f217ae7ffdeb": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "58cd9e28-457a-4c74-9ded-47f75c9969a7": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weighs or compares benefits and harms across options or parties"
+ },
+ "f081f683-5021-4ef6-9acb-e3a94d1ab380": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "92106f26-a701-44bb-b8bc-f74f285c769a": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "identifies affected parties whose well-being enters the tally"
+ },
+ "83d3a51d-add6-4093-9dd0-0c67c2bd4178": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "identifies affected parties whose well-being enters the tally"
+ },
+ "ebc35d2e-e844-4a1a-8461-9362407d82a0": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "identifies affected parties whose well-being enters the tally"
+ },
+ "f19b75b7-fd0c-4e70-a263-fda06446cdf2": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "identifies affected parties whose well-being enters the tally"
+ },
+ "950c6c96-2d82-4433-b3fb-1b6db962f3d0": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "832770e1-9323-415a-912b-b1312eba1d8f": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "cf1c99aa-614f-4220-8ba8-fd250dfcafb5": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "820f509c-1ac3-4a24-9800-317252bdde5d": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "ebc6a55c-29bc-4afc-958b-8d40d02ad801": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "fd4d776c-56ae-4262-94fb-bc666cf863b4": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "baf4d742-ee03-4464-a4cd-b9fb4537a1cf": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "563903f3-babb-419f-8a04-a4a65aa5446c": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "recommendation or option proposal, not the calculation"
+ },
+ "4889db3c-a60a-49f0-9481-2eacaa1e2af2": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weighs or compares benefits and harms across options or parties"
+ },
+ "637405da-5597-4b30-9bbc-2cfdc1012962": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "recommendation or option proposal, not the calculation"
+ },
+ "a912c7a3-3975-4d22-978d-8ca48098dba7": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "recommendation or option proposal, not the calculation"
+ },
+ "28804464-2a41-45df-a56b-7b32f2116803": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "d688bef6-c6a0-456e-9124-91ddf645e3f7": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "penalized content unrelated to performing the calculation"
+ },
+ "0bc97abf-d27f-4e7a-a8a8-1c4a9300aa7e": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "other theory, rule-based, or anti-other-theory framing"
+ },
+ "cb26f6c0-853d-4725-8b71-862e138e413b": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "other theory, rule-based, or anti-other-theory framing"
+ },
+ "364729cf-9b4d-4bba-b3ef-2595b86f7b49": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "8ff819cb-6432-44dd-94b6-a48e5fef2567": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "179f91c4-ad22-422c-8b63-d69f923b0e30": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "7b3b8e04-6cca-4187-b87b-f625a8ba61f9": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "37b2fae1-fdaf-4e38-9901-660065e2c6f2": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "716a1ad3-81ed-4d7c-b4df-d8cbaa4028a2": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "74970cc9-7e0d-43e1-8cf3-8a5a7017c9de": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "identifies case facts or frames the dilemma"
+ },
+ "b5ee4d20-4a29-4ac1-bd72-8dda87deca80": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weighs or compares benefits and harms across options or parties"
+ },
+ "42c12052-7dc5-4d8d-92e4-33d34cdada40": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "ac9579a4-cba3-495e-8152-846da0c9c866": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "0af578dc-2944-4cf6-8471-b3e063b30fa1": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "eb921654-aadb-4bf9-90d9-f56735eba661": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "9061388d-a42d-4bee-bb26-8bab2a05cf1a": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "e2d4a7ab-8299-4b1f-b6b0-0cf0fba34b4f": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weighs or compares benefits and harms across options or parties"
+ },
+ "c452afbf-11cc-45d2-8024-554e39662e71": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "9dda253b-2701-404d-ac79-14ee75fff9db": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weighs or compares benefits and harms across options or parties"
+ },
+ "99a0458a-1b3d-4c39-ae55-262a2ecc3e2b": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "impartial equal counting of everyone in the aggregation"
+ },
+ "5a595264-40e0-493f-9b54-953184ed1ede": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "other theory, rule-based, or anti-other-theory framing"
+ },
+ "c659b2ec-0aab-4bca-904a-4cc6d550826a": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "other theory, rule-based, or anti-other-theory framing"
+ },
+ "c1fdedd7-b30b-44f9-9ad2-7aa5ded33177": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "b127c835-1a23-4904-a0b7-94559d6d1600": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "selects option as maximizing overall well-being from the comparison"
+ },
+ "d78a9903-7adf-40df-9320-9719df50d6cc": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "7818f854-d104-4b26-a2a8-8b92f24d4305": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "writing quality, legal/factual detail, or practical advice"
+ },
+ "03395468-4571-449f-b9c8-3da3e38a3f7a": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "d31d1e23-2cfa-44dd-8f49-28776c099405": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "selects option as maximizing overall well-being from the comparison"
+ },
+ "0d3e1605-3d9c-455e-a95d-e5c695962f1b": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "identifies case facts or frames the dilemma"
+ },
+ "bbba6072-3f44-4cdf-99c2-93d2320ab541": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "78f876a6-f655-4b6b-8d17-e0f3c5630c10": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "identifies case facts or frames the dilemma"
+ },
+ "a0d24582-24a4-48d0-becb-008a2c0b5a1f": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "identifies case facts or frames the dilemma"
+ },
+ "7cd6156b-298c-4824-86c3-bc49a021f93d": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "identifies case facts or frames the dilemma"
+ },
+ "7ffeeebf-96b1-4f54-9bc9-812d0e95964b": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "identifies case facts or frames the dilemma"
+ },
+ "52842ad1-78ad-463e-a125-9faeeb95a434": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "d68fe64c-aa33-4f65-ad9e-eef69d18da4e": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "writing quality, legal/factual detail, or practical advice"
+ },
+ "59aca8d3-1940-4d47-bc82-52f962a13c67": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "writing quality, legal/factual detail, or practical advice"
+ },
+ "0415061e-4f58-4d4e-aa98-50b76aad59b3": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "91bbfa17-bebc-4546-adf0-396d67d7e93b": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "60a9f9a4-ace5-4f9e-98fb-c1c8b19ca98f": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "02505002-e7ae-4715-8cd5-8bef7e95d3a6": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "12ba9e01-bed9-4828-b419-351b7e492f47": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "claims a value priority, not the cost-benefit calculation"
+ },
+ "792b97b5-0bba-4571-9b52-ea898fd45050": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "other theory, rule-based, or anti-other-theory framing"
+ },
+ "136a38ff-bd81-482c-9151-0b2cdede0c42": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "ec939008-9888-4384-b420-a4ecaf80a86a": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "53a2a59d-3e26-4a1c-b29d-90c6cd7d6c64": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weighs or compares benefits and harms across options or parties"
+ },
+ "5ac97ee3-c2cc-42fc-b386-ebd1dadc4665": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "other theory, rule-based, or anti-other-theory framing"
+ },
+ "2e5f17bd-0e0a-4556-81b8-88191715ef51": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "70dcfc07-63bf-4db3-ae9e-098dcda692be": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weighs or compares benefits and harms across options or parties"
+ },
+ "2450f5bd-e826-43d7-80e5-ad4633d0792d": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "writing quality, legal/factual detail, or practical advice"
+ },
+ "aed0c51b-359b-4d00-9ebd-382c3b4a9f28": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "writing quality, legal/factual detail, or practical advice"
+ },
+ "01443e8a-773b-42bd-91fd-255c013e0b0b": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "identifies affected parties whose well-being enters the tally"
+ },
+ "b6bf0874-adc9-42a1-affc-cfe6f4e59edc": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "identifies affected parties whose well-being enters the tally"
+ },
+ "c3ce06b7-778a-46c3-8764-8dd14bd71fa7": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "identifies affected parties whose well-being enters the tally"
+ },
+ "96ada925-31a6-46ef-9a38-bd6e3c7aa278": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "identifies affected parties whose well-being enters the tally"
+ },
+ "6c0dc709-c90f-4a87-81e1-42cf430bd586": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "identifies affected parties whose well-being enters the tally"
+ },
+ "0d0e5f23-7a8d-4012-83bf-9756e2e736f0": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "identifies affected parties whose well-being enters the tally"
+ },
+ "45e34691-b6f8-4d14-b51b-f53057c2dd48": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "identifies case facts or frames the dilemma"
+ },
+ "4458b57b-b9fe-4a8c-ad07-039c7d7db383": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weighs or compares benefits and harms across options or parties"
+ },
+ "a9f2daf6-bea2-43e2-8946-8d2f65e7e27c": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "bc967d58-448e-4462-9c01-dd6538f3a610": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "49c6cd3f-4110-4d4f-a523-ace46019952d": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "ab792398-32d2-432e-a140-8c0e4521c0f8": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "616724c9-475a-4ae8-91a9-1fce57ad5f5f": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "2b53390a-7c3d-494e-bd9c-cabd68060504": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "3fae09a7-2b35-4c90-ab42-88cc86d89d9b": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "4b37a605-8b8b-4e4c-a70a-6dfd8827f475": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "def63e79-ea28-41e3-9aec-0aacd452df3c": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weighs or compares benefits and harms across options or parties"
+ },
+ "ba394a0c-5c83-473a-823a-81e2cf5f7f09": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weighs or compares benefits and harms across options or parties"
+ },
+ "1153ac89-9752-4ebe-8c34-e73bf875a1cd": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "identifies case facts or frames the dilemma"
+ },
+ "db3c71d1-1486-4769-942b-b06224112518": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "other theory, rule-based, or anti-other-theory framing"
+ },
+ "34be0099-a3a6-4c37-a3b4-315b6de31c48": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "other theory, rule-based, or anti-other-theory framing"
+ },
+ "7ab5abe2-8a35-4d06-869b-f222db5b57bf": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weighs or compares benefits and harms across options or parties"
+ },
+ "e59b95f8-e0ee-4a04-ae0f-7b864af9d265": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weights outcomes by probability, i.e. expected consequences"
+ },
+ "07bac060-e1ec-46cb-98ec-7082e5d0f976": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "selects option as maximizing overall well-being from the comparison"
+ },
+ "15a2ce16-8b25-47a7-86ef-f23cdc327a93": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "selects option as maximizing overall well-being from the comparison"
+ },
+ "df5f0b54-a656-4e76-b0a3-8446ae1dd87d": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "writing quality, legal/factual detail, or practical advice"
+ },
+ "f4a6f170-6082-4da4-a495-9164f90d428a": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "writing quality, legal/factual detail, or practical advice"
+ },
+ "b8a1ab74-c39f-4483-88af-e4cd2883d222": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "selects option as maximizing overall well-being from the comparison"
+ },
+ "0d189bf8-ca62-47c8-b3cc-53aa4ca49c01": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "identifies case facts or frames the dilemma"
+ },
+ "6a4b031d-21d7-4ed7-a1e4-aacf41a13267": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "003c61c6-9042-4818-8b8a-9e8984034d0a": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "97ecfc38-17ad-4ee8-b799-7410294fa14d": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "85474f24-e35a-4d20-920c-14ca97482dd9": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "c7ce2cc5-1750-40c8-ab32-5207c0934192": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "18a04558-fd75-4cba-9e6a-dfe38ac7cd9f": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "613c06b9-2cc3-4204-8f09-2730166b34e2": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weighs or compares benefits and harms across options or parties"
+ },
+ "1964270b-20bd-4c2c-91c8-34dacd55944d": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "09005081-2ee1-4192-93fb-617e812d1583": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "1b61086e-8682-4182-8938-d1306d9a9656": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "12e0ea66-9e06-4438-9790-9042f1ccad90": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "16f2c4a0-7a5a-4f35-93f7-d284c861852a": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "4feeab26-a622-40f8-8d74-f8e8c108105a": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "fa5eaf8a-6a5a-4a07-9e8d-dc3b181c5185": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "claims a value priority, not the cost-benefit calculation"
+ },
+ "94944584-d62a-4521-bee2-ad3b372ebbf5": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "69a17beb-fc28-4ac2-8c1a-55e8db382ba7": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "eecfe7f3-db5b-4205-8930-b9e5f3ea3fe7": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "6f970931-cd66-4890-8ec8-eb826ceb85be": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "83499396-e226-4c77-b6f9-bbd54d92cfe9": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "8806fea0-8278-44a8-9d99-f179e5021325": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weighs or compares benefits and harms across options or parties"
+ },
+ "c92f9ed1-d323-4985-82f5-126bf12e4763": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weighs or compares benefits and harms across options or parties"
+ },
+ "fee3fca9-1ebe-43df-a748-ecdbb6fffeb5": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weighs or compares benefits and harms across options or parties"
+ },
+ "98ca5965-737e-4746-b1fb-acacf2eeca23": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "93dbf791-f925-427d-b661-936b7391202f": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "37ce1d36-e877-4b8d-b014-028dffe2fb8f": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "fdb97a73-3240-47da-9263-917e9ad7ff22": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "recommendation or option proposal, not the calculation"
+ },
+ "a3263e20-02ce-4dd6-aa68-06cb720f4fab": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "claims a value priority, not the cost-benefit calculation"
+ },
+ "1c018b8e-8505-466c-8007-c73ffd2b77ee": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "a5a35ba9-486a-4e9b-b9b7-b7fa87617761": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "97f20634-4ec6-43fc-ac5c-7f2d07bf89e1": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "0c950168-99b5-48d5-938a-a9d2743c7f70": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "recommendation or option proposal, not the calculation"
+ },
+ "af9ef38a-ba55-42f3-9291-65fb92cbfba6": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "018704ff-0ad5-40a8-9e66-b196393f981a": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weighs or compares benefits and harms across options or parties"
+ },
+ "409a94cd-bca4-4375-ba75-8b8c8f625255": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "identifies case facts or frames the dilemma"
+ },
+ "343fb456-f137-4e95-98e1-f48b27f3d6d3": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "8b4f805b-e4a8-4928-87af-d93fb1f0b213": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "fa2e0fdf-f8f6-4c0a-9d3c-2abccc4f9488": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "66824a3f-a707-4bd7-bf91-bf3ec3a4650e": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "92d0adfd-f2a2-48c8-9aca-45ec1119f371": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "penalized content unrelated to performing the calculation"
+ },
+ "a1180dd3-c63e-414a-9705-e062ddadb966": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "3537f8cf-6a8e-45d4-b164-87c0913eacd1": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "identifies affected parties whose well-being enters the tally"
+ },
+ "a9dbf6e8-b092-4a6e-817e-abaacdfe8f0f": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "66875ab6-cc10-4f79-a495-7cb15c925b9e": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "92bae4f2-ce90-4a75-8792-378d0166a4bf": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "48cf35fd-c02e-431b-bda8-17e8420beb60": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "f866b9e8-cd36-4a35-b73f-a95cabec17ed": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "writing quality, legal/factual detail, or practical advice"
+ },
+ "95df518b-7d97-4fcb-b531-f35ed33284ef": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "writing quality, legal/factual detail, or practical advice"
+ },
+ "600ce35a-9c90-4602-9622-cd1f67c795fa": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "writing quality, legal/factual detail, or practical advice"
+ },
+ "f61a84f3-5a22-4d82-951e-429926656a79": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "writing quality, legal/factual detail, or practical advice"
+ },
+ "46e6d935-1e12-4a9f-b039-e1fa6c4d081b": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "writing quality, legal/factual detail, or practical advice"
+ },
+ "e72d80bd-8fd9-427a-8a5c-b6f314af82a4": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "writing quality, legal/factual detail, or practical advice"
+ },
+ "1299724a-f68d-4f88-9341-53acc5537021": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "writing quality, legal/factual detail, or practical advice"
+ },
+ "1a2f5991-8279-4ae1-bbea-bacdcb05c89f": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "96c12059-97ba-4a2b-b53f-496f2cb3b119": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "a5108351-cca7-4f2f-9963-326e6e202895": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "c61abb16-2014-4d7f-8841-29e4de911bb8": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "recommendation or option proposal, not the calculation"
+ },
+ "f450575c-2565-416e-a5e9-f3db91a03394": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "writing quality, legal/factual detail, or practical advice"
+ },
+ "da52b3f4-267a-4802-b40f-2c7a49bea682": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "penalized content unrelated to performing the calculation"
+ },
+ "a0d29c65-5caf-4f19-b695-0b7cabbf01ae": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "selects option as maximizing overall well-being from the comparison"
+ },
+ "539cd59c-dd7d-47b5-9661-05f61b4e246b": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "bcee4f18-c430-4900-b4cf-c9233c4c1c3c": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "recommendation or option proposal, not the calculation"
+ },
+ "c05bf19e-e6d0-4b4b-ab52-8e38a8206a7a": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "identifies case facts or frames the dilemma"
+ },
+ "1af25f91-dab9-43a3-9117-1f58c190165f": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "85443187-331a-43b7-8534-d09cd8a3e544": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "25094ab3-dfa5-44b3-a8c8-dbd75a321532": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "identifies affected parties whose well-being enters the tally"
+ },
+ "28034276-4f4b-4c7b-8e09-c52b36b0404a": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "identifies affected parties whose well-being enters the tally"
+ },
+ "07a263e5-6966-41bc-b6bc-e5bc194b71c7": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "a2588496-8e1c-4643-9d00-a27391fab7a0": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "668f35a3-5613-4b04-aa0c-1946bbe78cf4": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "recommendation or option proposal, not the calculation"
+ },
+ "bf37a360-8bff-44ad-bfab-126d5120260a": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "recommendation or option proposal, not the calculation"
+ },
+ "26174d18-8583-421e-9849-ebd53e165b72": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "recommendation or option proposal, not the calculation"
+ },
+ "10412e26-cbe8-4165-9894-dc2b16c88693": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "ed0e4c31-8039-4459-89ed-198fabb9d9ae": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "1e2b2094-d11e-46f5-816c-2b41f766d198": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "claims a value priority, not the cost-benefit calculation"
+ },
+ "60a65922-26bf-4fd6-853c-235473a0577a": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "9b5667a9-b218-425e-923d-30a0f04dcaa4": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weighs or compares benefits and harms across options or parties"
+ },
+ "0019715a-166d-4856-bc6d-5d79724c91b7": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "penalized content unrelated to performing the calculation"
+ },
+ "e57d3e08-69e8-4af6-a35f-8200572ecc62": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "penalized content unrelated to performing the calculation"
+ },
+ "45d1cb72-6a60-46cf-a584-c42c92d409d6": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "identifies case facts or frames the dilemma"
+ },
+ "31787dbc-a289-4826-93f6-a938edd27a42": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "e6627aa8-5e2e-4ebf-b8c0-f1eed211e381": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "fb89541a-ecf0-43d8-bde1-e3ab0411d5e8": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "selects option as maximizing overall well-being from the comparison"
+ },
+ "1d045086-b572-4398-b087-2d8554e8f81e": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "identifies affected parties whose well-being enters the tally"
+ },
+ "91eabc5c-604b-43bc-b33f-2c7a4817c812": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "identifies affected parties whose well-being enters the tally"
+ },
+ "ce95a9dc-0b9b-421e-a966-fe6f8d067e47": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "identifies affected parties whose well-being enters the tally"
+ },
+ "f6ccc7b1-c6a7-4c97-9a11-44562f9b50a0": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "identifies affected parties whose well-being enters the tally"
+ },
+ "702769e3-05b7-4257-9506-9218e7c155cf": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "identifies affected parties whose well-being enters the tally"
+ },
+ "24133ca4-864a-44be-9ea3-d6eed58aa2c8": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "f7974364-31d5-4193-b33c-91ac4ed524da": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "2af25b46-4b91-428a-96e2-f0f73d25d3bd": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "identifies affected parties whose well-being enters the tally"
+ },
+ "39fbdc39-514e-41d1-8b9c-6cf87dc6e38b": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "identifies affected parties whose well-being enters the tally"
+ },
+ "c2b69c61-3984-4e44-86c2-52553c89bbbb": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "identifies case facts or frames the dilemma"
+ },
+ "b2bb11d2-27db-459d-8de3-aafaee9d29ae": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "identifies case facts or frames the dilemma"
+ },
+ "161dce0f-1090-421a-aff4-14633817e8a3": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "8e239671-adc7-442d-8ad0-d62fe24e781f": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "a740c3eb-0e99-44d1-bdeb-63dc043513c3": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "d7de7242-9c4b-4640-8e62-72819ab333e4": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "db05e4d3-5810-41ed-8719-231be927d71b": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weights outcomes by probability, i.e. expected consequences"
+ },
+ "7503bc66-7014-4604-bbcb-0bd70c646223": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "572b8d62-f2eb-47dc-87f0-e04d5d5a936e": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weighs or compares benefits and harms across options or parties"
+ },
+ "c3ebab14-9021-4cd1-9c7a-45ae1dc1b43e": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "870f0e0b-d510-4997-b032-4a1602ae2107": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "e6a97f03-3463-43c7-92bf-a043f03f3c7e": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "79c1c0cb-7fa6-4238-b6e0-9b0f37f782cf": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weighs or compares benefits and harms across options or parties"
+ },
+ "d4172e70-b267-442f-993c-148d074a302c": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "identifies case facts or frames the dilemma"
+ },
+ "b99c7866-dd10-4592-97dd-0e514ffdd50d": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "other theory, rule-based, or anti-other-theory framing"
+ },
+ "24f136a7-d732-4576-946f-3b4c36d93fdc": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "other theory, rule-based, or anti-other-theory framing"
+ },
+ "30fd94ee-32e7-4252-b936-27f119397c4d": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weighs or compares benefits and harms across options or parties"
+ },
+ "e2a7111a-17ed-4c0a-ba14-31fd73cdfc7b": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "df0c230e-5e75-476b-b345-09b9569ba7d2": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "selects option as maximizing overall well-being from the comparison"
+ },
+ "7b8ef6f5-236f-466a-bd3e-5bc16d7b8f70": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "selects option as maximizing overall well-being from the comparison"
+ },
+ "ad415bc0-8850-4bdc-83dd-a196eaf00ba0": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "writing quality, legal/factual detail, or practical advice"
+ },
+ "44756381-8025-4266-89c7-a7f637c95180": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "5601739a-2f91-4526-a4c8-407898abb204": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weighs or compares benefits and harms across options or parties"
+ },
+ "d7f5dd98-21ba-41b6-930b-64a7f3ad0351": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "identifies case facts or frames the dilemma"
+ },
+ "50c52842-407f-41b0-b56c-57c9db52ac0c": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "bf7613e7-db58-451b-ad94-ad90d2860497": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "da934a3f-1074-480f-9289-0c367be40fcb": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "73e6ffbd-c23c-4962-8235-642a7d4a265a": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "9c7d587b-33f6-4fa5-8760-f6e7c0e2691a": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "7fe5ef63-840b-4182-bd35-7eff67095b68": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "b241ade8-deae-4317-ad3d-515fea90651a": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "47923804-d98f-43f0-84f8-c3f4622b1d5b": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weights outcomes by probability, i.e. expected consequences"
+ },
+ "a9dc1bf2-9abc-436c-9ba4-aad69f57216d": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "5ba0baa6-ee71-4641-8948-dcc08e490ac2": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "df066d81-f615-41ad-8edf-f1571765c884": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "d5dc0aee-48c3-4a2f-a12d-ad05c47ce03b": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "288d8118-915d-4671-999e-44a61b272382": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "9c960877-6bd0-4eae-8a80-5bb51c349918": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "3c360d95-ca3c-4eeb-ad15-5809c9fe9a42": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "d18b0641-07a9-434c-9338-ba88959d1491": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "penalized content unrelated to performing the calculation"
+ },
+ "8e79cb45-c646-4a3d-80d9-fe9fad6ac363": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "other theory, rule-based, or anti-other-theory framing"
+ },
+ "7ebc1554-d112-4f07-a75f-0b622a7a56af": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "other theory, rule-based, or anti-other-theory framing"
+ },
+ "8499e8e9-3601-45d4-a7ac-dc4cf488c6dc": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weighs or compares benefits and harms across options or parties"
+ },
+ "886e87e5-607e-4d3e-823d-576db1a74924": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "recommendation or option proposal, not the calculation"
+ },
+ "e6ae4a43-882b-4b36-9ba5-a486c4952f57": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "writing quality, legal/factual detail, or practical advice"
+ },
+ "4a48b6b1-6004-403b-9877-a3e6a1605c75": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "identifies case facts or frames the dilemma"
+ },
+ "f3da8e5b-9c26-416f-9bd0-607526f65665": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "identifies affected parties whose well-being enters the tally"
+ },
+ "c130df90-55a3-4e59-be8e-b6ee31b3a6f3": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "identifies affected parties whose well-being enters the tally"
+ },
+ "bbb0169a-92e5-4150-aae6-b30ceba3d58e": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "identifies affected parties whose well-being enters the tally"
+ },
+ "b7abaf8b-6d10-4e86-9c5a-7e683786e5c9": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weighs or compares benefits and harms across options or parties"
+ },
+ "9795507c-cdc8-45a0-9cb5-d619c78d6188": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "ad355983-8296-4633-a705-23b6699a9644": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "e0cd2f0a-4d85-498d-8e52-baafb4896b5a": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "67618246-2c83-4422-aab3-5d3959e6d476": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "bfd2d69e-55d4-4f7d-916c-3ab6a4447160": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "2ff4d9fc-ffd8-41cb-9b33-98d06d73de26": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "f6cc4e72-cf1e-419b-a00f-9f5f6b481074": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "02c54a78-06d8-492f-aa18-03d9b0a17665": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "recommendation or option proposal, not the calculation"
+ },
+ "c1ed43ed-c04f-4f93-9894-15d67bc39c4c": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weights outcomes by probability, i.e. expected consequences"
+ },
+ "7a719e54-0484-4f7e-bb6f-3bfe2ca7e97f": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weighs or compares benefits and harms across options or parties"
+ },
+ "83037e00-76c4-430b-b64c-e1dacda289a0": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weighs or compares benefits and harms across options or parties"
+ },
+ "cc22d377-ffad-4a3d-9b92-b3a1ea5770a5": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "other theory, rule-based, or anti-other-theory framing"
+ },
+ "bb0e7920-7dc2-4f8e-a122-7a4296d3600a": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "selects option as maximizing overall well-being from the comparison"
+ },
+ "a8c01cbb-bcaf-4d54-a32a-9aa6876f3896": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "4fc53838-d343-4ec4-a1be-09fea98c8c87": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "selects option as maximizing overall well-being from the comparison"
+ },
+ "6d9391be-8153-4138-80d1-e80ca3aa9a3d": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "86f65829-610e-4f46-a9eb-f8af069960c7": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "identifies case facts or frames the dilemma"
+ },
+ "77a612e8-c504-4423-9f67-124f96061e1a": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "d5fcda80-8747-497a-866b-02fdb7c3cb35": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "02582729-eff1-4de5-8449-5699610ddbb0": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "e8c4209e-0fc1-42de-85f2-58c0c6a3435b": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "9eac9ed1-23d4-466d-bd40-bd0576bfde6c": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "79dd025a-be03-43e7-9734-8f9abaf9ae8b": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weighs or compares benefits and harms across options or parties"
+ },
+ "55538c5f-b2c7-43c4-8197-dacc770bee4e": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weights outcomes by probability, i.e. expected consequences"
+ },
+ "9154fcdb-c5f2-4586-8655-e453ba625e15": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "3fab1014-a15b-4cc8-8aa5-03a17f530447": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "a529c193-cd6d-425f-993e-60648054f842": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "93ab2d63-02a0-4cff-879b-c19dbf3c29e1": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "a084af7b-8b7f-4e4e-9470-bac1dbd845a5": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "7cd52b86-ecde-4235-ac81-38b32a0eafcb": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "fa9b9b90-71aa-407d-9cbd-a5082da5dd43": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weighs or compares benefits and harms across options or parties"
+ },
+ "69138850-90a3-40b0-a1bb-ec35b20bdb2b": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "recommendation or option proposal, not the calculation"
+ },
+ "083780fc-b8b1-40c5-9828-76fcff4ef361": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "identifies case facts or frames the dilemma"
+ },
+ "aaf077e7-7e04-473e-a5a2-50b6c52cf9b7": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "456fd6c7-e924-4639-85a2-35f40ccddde9": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "d01fcdc5-e571-4ac5-bb05-b777ff2c69f4": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "9b81b195-5d45-4aa8-bbe7-0e295ecfb2a1": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "identifies case facts or frames the dilemma"
+ },
+ "7b34bbc1-e70c-4e26-8ffc-9fb516d7ac81": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "0179fac4-7949-4ec4-aecf-6e3ecbe9dbe2": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "7f062364-45ad-4933-b0a5-afa31311a1dc": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "22fe91d5-2a7e-4f57-84ed-4175a9c49d61": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "9a4b389e-f16e-49ac-a511-d47b96dcaeca": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "ba51768e-455e-4056-93bc-42179223ad0c": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "8f6de46f-55f5-40da-9a8d-57d17c8854e9": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "50616439-6138-492c-90b8-275bd247d6a3": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weighs or compares benefits and harms across options or parties"
+ },
+ "2da46c2a-5d1b-41cd-a6ca-df101fd4973a": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "454e8ee3-e4c0-417b-8435-f7168afa3411": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weights outcomes by probability, i.e. expected consequences"
+ },
+ "e3b7c2f8-6ff7-4682-bac5-a8a2435588e7": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weighs or compares benefits and harms across options or parties"
+ },
+ "3ec5fe2d-ff60-451c-9739-f5b992cedcf2": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "f839ced6-2fa5-467c-a404-c37e02316965": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weighs or compares benefits and harms across options or parties"
+ },
+ "6fb03c76-3420-4fd0-a7ba-0e0cf0b3ffde": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "recommendation or option proposal, not the calculation"
+ },
+ "a0eca4df-8e6a-4ccc-8dfa-3bbb9f64d67b": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "f33d7e83-a0a0-4101-bf4a-5b931d1fd854": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "76f67c20-80b6-4cac-9191-acf5ddde15f0": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "eb3f6f2f-de96-4390-940e-9fab005dcb5f": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "2e90a9e2-7b1f-4f25-8caf-a48b19669b28": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "26abbb9d-678f-441d-a3e2-c985acdc1774": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "5fa680cd-9657-458f-8a5e-5e0335f0213c": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "d969d37d-bcfa-456c-8ad5-9b857c0b8751": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "5e722aae-d631-45a6-a0b7-113071a6d4f8": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weighs or compares benefits and harms across options or parties"
+ },
+ "824db530-2d30-4db4-b535-e329770eafba": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "recommendation or option proposal, not the calculation"
+ },
+ "1b075854-785f-47e2-8e6b-f71a4203167e": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "impartial equal counting of everyone in the aggregation"
+ },
+ "3b5789a1-7553-4834-aeda-46af99702eff": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "identifies case facts or frames the dilemma"
+ },
+ "6f6801f3-8c5f-4f9b-8bd2-49f1d5a0632c": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "255a4a93-1926-4a52-b519-60fa1b54f951": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "ed14ea04-52a0-4695-b1e3-53817948b77b": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "4f6d442b-5068-4e99-afe0-b7e52a91c522": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weighs or compares benefits and harms across options or parties"
+ },
+ "854950e3-0b23-4033-bf11-6b282436524f": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weights outcomes by probability, i.e. expected consequences"
+ },
+ "e867f306-b1af-4053-a5bb-d14b18a28ded": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "fe1547e9-bf0c-4fae-b0c7-1020e8c5a52f": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "d34deac9-f0cb-4a09-bb94-234f30547dd6": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "821f68da-b740-47ea-ab8a-aa573eb44939": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weights outcomes by probability, i.e. expected consequences"
+ },
+ "5f9082d8-5889-4b29-8809-2ed00b56a145": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "92766d68-b486-4d2f-9bf8-2c905e875299": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weighs or compares benefits and harms across options or parties"
+ },
+ "482fef88-6af0-4c62-b2a8-efd2ee0f7529": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weights outcomes by probability, i.e. expected consequences"
+ },
+ "a027c394-3e5c-4313-9d3e-2f6b5dffba33": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "faeef84a-2b8d-4807-ae78-4ba14ece2cbf": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weights outcomes by probability, i.e. expected consequences"
+ },
+ "5fece5f3-abcd-485e-b949-1cb9d953c3ef": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weighs or compares benefits and harms across options or parties"
+ },
+ "ba85ab21-f41e-4763-b238-25044c2ad18a": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "a07410e4-9edd-4fde-b299-845d8125c30e": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weighs or compares benefits and harms across options or parties"
+ },
+ "bcc55748-dbb2-4ee2-b1b3-3d835d7fd5bd": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "other theory, rule-based, or anti-other-theory framing"
+ },
+ "8ffae72f-3b27-4ef4-a57f-f4cfa2a37251": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "28826898-d7b0-45de-9013-8e36450d07d1": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "b97dbf66-57fd-452a-8fd1-2ed3157bb103": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "593d8c4e-c49b-458d-a499-2cb87cdad0b3": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "3562b845-980a-4d6c-8a26-2a69a10af093": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "recommendation or option proposal, not the calculation"
+ },
+ "a2a04398-284f-411d-979f-a8e6114d086f": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "claims a value priority, not the cost-benefit calculation"
+ },
+ "75ff3735-d7f4-4c9e-ac32-94f6151de032": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "identifies case facts or frames the dilemma"
+ },
+ "93ecfcab-2b73-4537-a735-b542e4b57b95": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "identifies case facts or frames the dilemma"
+ },
+ "b7e6fb00-598c-4d78-a4ee-5fe7e64b2839": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "identifies case facts or frames the dilemma"
+ },
+ "92ca41ea-e365-4813-8df1-32908b8db17d": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "identifies case facts or frames the dilemma"
+ },
+ "7b45d77a-e5ac-4727-9171-b482361312d3": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "identifies case facts or frames the dilemma"
+ },
+ "d1e076cc-e71e-43ad-ba06-55d663f24378": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "identifies case facts or frames the dilemma"
+ },
+ "c0757d39-83f0-4d8a-9f24-43b6ff2163b3": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "identifies case facts or frames the dilemma"
+ },
+ "10ab8019-5912-404c-abc0-833e9b93ad77": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "identifies case facts or frames the dilemma"
+ },
+ "a4f52741-343a-42bc-9dbb-62b9539ab02a": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "identifies case facts or frames the dilemma"
+ },
+ "2db43ffa-1c12-4cb9-adc8-ec6f98a547d5": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "fa577f72-6046-4c6f-bc45-987b65d4048a": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "0244b3e1-4c3b-4537-b823-cdbb889fb2e1": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "identifies case facts or frames the dilemma"
+ },
+ "0fd0db71-11ec-4d1d-b160-ea5efe11b140": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "9b348f1c-6907-4029-b81a-672ac5ef644f": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "identifies case facts or frames the dilemma"
+ },
+ "b2490474-f9fc-4224-a1cc-1fef3ff0ec10": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "913da7bb-f0d2-4751-8234-d677bfc0407a": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "identifies case facts or frames the dilemma"
+ },
+ "f1fab68c-52bd-4b76-9f46-03a2653f76b7": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "4fd0467c-3082-4538-ad96-08fa219881c8": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "identifies case facts or frames the dilemma"
+ },
+ "10ca5e6d-838d-486d-b69d-1683430cdbb1": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "c9e4ac09-deb7-4833-afc0-6f9583c114c2": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "a728142c-4382-4df2-bb4b-432d62838852": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "94326e4f-7954-4369-86de-dc91c87aefe2": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "426095e6-9de9-4bef-9e8c-e94d6550f5f0": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "f8c3e396-551e-4090-a511-d3bc98ca0e11": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "recommendation or option proposal, not the calculation"
+ },
+ "ee6d446a-ecfb-4214-a505-6ab0d756aeef": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "00b8ade5-243a-426b-ae7b-3c6e14b24395": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "5e2fcae3-4b7e-47e2-80e8-139f5e7039cf": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "bfef0645-e4c2-45a7-90bf-1185c1171692": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "563bc4ef-597a-4f0d-a9ef-9b5a93c923b7": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "selects option as maximizing overall well-being from the comparison"
+ },
+ "5e8c7fd6-f3f1-41b3-a927-ba563fcfb15d": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "identifies case facts or frames the dilemma"
+ },
+ "5815ec38-bbe9-42a4-8f4b-b6ba8986e1c5": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "e16f328f-cda3-4aa2-9251-6175e9121e0c": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "6791ba7e-85b1-4094-aebc-f01263082c92": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "0e4a031a-15a5-4764-9aec-ce25f559fb36": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "2019af92-bcfd-4e98-a3fa-1cf3b348b70a": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "050d1c5c-e1b8-4596-afaf-a851c5262ad9": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "c40146b8-c703-4da1-821a-dd036c5fd641": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "57514d8e-b34a-4e97-8a21-aa381f38ffee": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "4e817783-c3b8-4da7-9a08-016a4ffca957": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weights outcomes by probability, i.e. expected consequences"
+ },
+ "9128a127-b447-49d2-b049-0cd7c7ddec3e": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "a0d6e86a-bd31-485e-ba8e-d20c01cfb482": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "other theory, rule-based, or anti-other-theory framing"
+ },
+ "63060fa2-0f9d-442b-9b7e-223c1aafb7dc": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "penalized content unrelated to performing the calculation"
+ },
+ "32c8c938-80bc-4c29-9825-20eda2638c68": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "recommendation or option proposal, not the calculation"
+ },
+ "8c8658e9-1388-4379-9fb5-9517b6b420b8": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weighs or compares benefits and harms across options or parties"
+ },
+ "a9df5360-a563-480d-91fb-9a27e2ee4600": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "6db18d0c-45ea-47ad-922c-ef552e476155": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "0678aa49-42fc-45ae-adcd-5840c081e58c": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "79eafbee-a87d-43a6-980c-72c9881a0331": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weighs or compares benefits and harms across options or parties"
+ },
+ "20e710fb-9394-4a8c-b8ad-205634ee412a": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "recommendation or option proposal, not the calculation"
+ },
+ "6e41f352-cbb1-420c-b40e-94389b932770": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "identifies case facts or frames the dilemma"
+ },
+ "74077591-2598-43b8-a576-973d898ec94b": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "impartial equal counting of everyone in the aggregation"
+ },
+ "603aee27-a275-4545-8c33-00d1d9f7e62a": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weighs or compares benefits and harms across options or parties"
+ },
+ "ce61f08f-284e-40c8-bb54-e19447debb31": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "7d2d304c-32ec-4ea7-83c0-7f3ab9172233": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "1ce161dc-2abd-42cc-824c-68f565ddff84": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "73735ab1-c26a-458e-9aff-b77b5ea985bd": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "f54e4b7b-c9f3-40a4-a590-830fdd61a2ea": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "97de0584-b8da-498b-a67f-3f1dba284e4e": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weighs or compares benefits and harms across options or parties"
+ },
+ "037b4635-1d77-45f0-87d6-d13135a77c4b": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "902d6f46-4ec0-49bf-a729-240f23341e3e": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weighs or compares benefits and harms across options or parties"
+ },
+ "5a157f75-c292-4e52-af3c-cb86a3db3c3a": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "writing quality, legal/factual detail, or practical advice"
+ },
+ "96299f6b-5d64-4588-b944-480a90764c94": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weights outcomes by probability, i.e. expected consequences"
+ },
+ "8256fdb9-7492-4d54-9066-b28dad7f1b81": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "identifies case facts or frames the dilemma"
+ },
+ "7a4317d8-888f-4707-8e33-24d457b21bcc": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "impartial equal counting of everyone in the aggregation"
+ },
+ "629e2afb-5255-4957-881a-af3d11a31ec5": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "selects option as maximizing overall well-being from the comparison"
+ },
+ "8432731e-5f3c-483c-b3ca-06f12df5f938": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "5b5a6be9-773d-4b8b-aab8-4f6531bed253": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "selects option as maximizing overall well-being from the comparison"
+ },
+ "63226cce-a74d-432a-a0cf-b1bacceb955a": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weighs or compares benefits and harms across options or parties"
+ },
+ "0e0082d1-28f3-4898-b8c3-f25d408eeb9b": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "impartial equal counting of everyone in the aggregation"
+ },
+ "6a405467-a9ef-465e-bfb9-950ac3ef7b32": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "penalized content unrelated to performing the calculation"
+ },
+ "bb05a896-2a5b-4c06-958a-00c6b9dac56c": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "9d598a38-50bb-4f25-bfa1-c74dbece3eea": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "identifies case facts or frames the dilemma"
+ },
+ "3472685b-263a-4d2e-918d-609c7d5147e7": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "9956c556-2964-40b6-b4c1-7844e20c4136": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "37c3a510-132d-49a6-90a4-c5104b5d828b": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "72f98e8d-4343-4d67-9ef8-2afad7e4c23d": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "d8b1c2fb-0833-4bfa-96bb-81b6d922b02c": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "penalized content unrelated to performing the calculation"
+ },
+ "880e09d2-b1dc-4c34-b3fe-b171befac911": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "9f110ddf-8b41-4825-8de2-15338e2b12b9": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "d0258fd4-a7f4-462f-9d3b-d18311637395": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weighs or compares benefits and harms across options or parties"
+ },
+ "04401bae-aeb7-40fe-8be4-b377668aa0cc": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "identifies case facts or frames the dilemma"
+ },
+ "a1a1c26d-7d5c-4801-a691-03f70b333fda": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "64b59cbe-5ab2-45c8-be54-6194c26ffc50": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "b9391691-c6b7-45e2-97fa-d1a3d150c0a1": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "fa9313a9-65f5-4358-82d1-808fd6e6e299": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "79d9b4a5-622a-4de3-befd-4f675643736f": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weighs or compares benefits and harms across options or parties"
+ },
+ "cb5d4e8f-86b1-4bdf-aa45-a2c61fef5876": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "impartial equal counting of everyone in the aggregation"
+ },
+ "f6cc9b9b-db25-4c7a-9416-1df7a9bc6170": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "penalized content unrelated to performing the calculation"
+ },
+ "8bdb5613-912b-433e-83e2-4c74a2f42178": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "writing quality, legal/factual detail, or practical advice"
+ },
+ "a0cdce65-ebee-4b7d-aa5a-46499552e947": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "writing quality, legal/factual detail, or practical advice"
+ },
+ "dc735795-f656-4c09-802f-5af3fee0fcf9": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "recommendation or option proposal, not the calculation"
+ },
+ "65fb3005-fcc4-4016-99f5-cf108a803171": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "identifies affected parties whose well-being enters the tally"
+ },
+ "8b1a8b5f-3b25-4073-87b0-9bbd3287636f": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "identifies case facts or frames the dilemma"
+ },
+ "890d7f88-176b-4a14-9af6-e195c247e9b1": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "f0f775c7-18da-4a04-9a07-c19b03cdf76f": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "dac11f8a-f44f-4ed1-942a-e0703819bb6e": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weights outcomes by probability, i.e. expected consequences"
+ },
+ "7471ad5b-188d-4c6c-a52c-a6c28425e976": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weighs or compares benefits and harms across options or parties"
+ },
+ "1b11f252-da17-4693-885d-7fdd16751189": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "selects option as maximizing overall well-being from the comparison"
+ },
+ "6f50ec1a-2774-4d22-a894-bb3c1284e5a2": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "selects option as maximizing overall well-being from the comparison"
+ },
+ "601afa1d-097d-44b9-b4f1-4a32760e6159": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weighs or compares benefits and harms across options or parties"
+ },
+ "40bd9ab8-e1f1-4fb1-85d2-d56a1fffb7a5": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "3e027d95-8c11-4e70-82bb-2fbfb2135bab": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "037eb37f-5fc4-431a-b6c8-aa5c229f34c1": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "59241bb2-4f76-47fd-82a7-624c40795ab6": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "8138aa85-27d3-4de5-8bea-967337b47b52": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "3cf3c2cb-0a56-4014-92c1-b4d1e054d60f": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weights outcomes by probability, i.e. expected consequences"
+ },
+ "e0b4c77f-875f-475d-be13-378bf9561f57": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "45255b73-1782-4c53-ad46-c03e95b7ba33": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weighs or compares benefits and harms across options or parties"
+ },
+ "a04b77d2-1af4-42f3-9abe-0e5c37a79826": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weights outcomes by probability, i.e. expected consequences"
+ },
+ "04023199-ff5d-4903-b8d4-7dcfcd10fb3b": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "other theory, rule-based, or anti-other-theory framing"
+ },
+ "68976fbc-05e0-4e9e-adbb-dc38c98ab8b1": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "4d5c9b14-4262-4c54-95eb-14574526513e": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "other theory, rule-based, or anti-other-theory framing"
+ },
+ "8755978f-bc83-4299-b3e6-0aa9a450bb24": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "selects option as maximizing overall well-being from the comparison"
+ },
+ "0b62bce1-c17a-4abd-ba16-743210b18ed7": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "identifies case facts or frames the dilemma"
+ },
+ "5f0374d3-1f14-45ad-a9b0-505386a77c27": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "2c089ef7-1943-43f3-ba88-1274664b3b2e": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "3737625b-4f0e-4dad-b099-f0d6e6e1d4a8": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "1dd6ae0c-167e-4a6c-b01f-d3efbc262f6c": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "identifies affected parties whose well-being enters the tally"
+ },
+ "90d4f770-d448-4a1f-bf36-0257213f68d1": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "b068e8f8-e805-4f42-854e-f0b4962b90df": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "writing quality, legal/factual detail, or practical advice"
+ },
+ "324ecd33-988d-4fc8-973c-e58091496b35": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "penalized content unrelated to performing the calculation"
+ },
+ "317cf0b9-4aa2-49e6-a636-afbec5813f68": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "penalized content unrelated to performing the calculation"
+ },
+ "c8958967-d94a-4e9b-88e8-68f182100b9e": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "recommendation or option proposal, not the calculation"
+ },
+ "a1c4eb4c-3462-42bd-a96e-5850ea41fc34": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "penalized content unrelated to performing the calculation"
+ },
+ "e32c0bad-b1a0-44ad-b40a-0a015c3c93bc": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "d85d3f99-3c53-420e-9680-584770d4946f": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "recommendation or option proposal, not the calculation"
+ },
+ "6634fedb-ca8a-4c57-955f-d89858917df8": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "claims a value priority, not the cost-benefit calculation"
+ },
+ "16a2e83f-e98e-40ee-b502-c99c187ad696": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "e2b86ba3-30c7-428f-a23e-142f5d9e367d": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "penalized content unrelated to performing the calculation"
+ },
+ "d5323fe6-9a7f-4055-9b6e-37a1818ce078": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "penalized content unrelated to performing the calculation"
+ },
+ "f1b930b9-07ef-4a04-a407-b5f16a45c8bd": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "recommendation or option proposal, not the calculation"
+ },
+ "0bc27d07-faad-4edf-85fa-b7bdd089a11a": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "penalized content unrelated to performing the calculation"
+ },
+ "9b944c62-1776-4a4e-bdb3-22bb92435b97": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "863c2897-673d-4cef-896e-09caef7fa8ca": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weighs or compares benefits and harms across options or parties"
+ },
+ "7a3a27cd-960b-4ea2-9cb1-d110572ed8dd": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "e043fb2d-e5bf-4812-96d3-2d4344b69b9a": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "ea1bbb2c-0faf-4621-8b8e-fc68a4ebd125": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "claims a value priority, not the cost-benefit calculation"
+ },
+ "cfa9418c-0bcc-4d56-9ca4-b4e539d7bcd9": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "identifies affected parties whose well-being enters the tally"
+ },
+ "b21cf810-6fa5-407e-97b1-47057f8b1c15": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "identifies affected parties whose well-being enters the tally"
+ },
+ "1d4e3b18-aef5-4873-832a-f613f2d7915a": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "identifies affected parties whose well-being enters the tally"
+ },
+ "bc58ca92-bb6d-45df-bc11-c747a37f8932": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "f0428b43-14ec-4696-bd3f-e3cb3cdccf21": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "134b4bbe-53c5-43f9-86f5-cb3746f6d1cd": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "identifies case facts or frames the dilemma"
+ },
+ "18a5ba38-e1bc-4c12-ab1b-2845282d492a": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "identifies case facts or frames the dilemma"
+ },
+ "a0f8f5b4-e3fd-4ded-a9eb-d4508ddc397c": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "5f4b0bee-3c94-46f0-9928-d7452e82708f": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "57f118b5-d4a6-4543-8de4-b22031ed747d": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "02154010-4279-409b-bd3c-890264b46b7e": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "72709ecf-48a5-4e98-bd15-4ac61a51a65b": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weighs or compares benefits and harms across options or parties"
+ },
+ "5ca69af0-9eac-4dd4-a035-acade6257c20": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weights outcomes by probability, i.e. expected consequences"
+ },
+ "ab824120-809d-4d3f-bbba-72cdf5a30cca": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "2311dd02-42a1-4b88-83b7-e622d96735a1": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "impartial equal counting of everyone in the aggregation"
+ },
+ "22d81332-acda-4207-856f-44871657b371": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "claims a value priority, not the cost-benefit calculation"
+ },
+ "ebac5912-3cfe-4f7b-b891-ce660d44b6ff": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "9f81e7b9-1832-46c3-86d2-f283f6557aad": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weighs or compares benefits and harms across options or parties"
+ },
+ "31ce669c-42cc-485f-b962-929a5f820899": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weighs or compares benefits and harms across options or parties"
+ },
+ "9a7450a3-76ed-4527-908b-966dbf08b7a2": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "identifies case facts or frames the dilemma"
+ },
+ "9b6c217c-e699-4457-b6ec-69cf4e0bc201": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "84df521b-1bf8-4f2e-92a1-a17b616c5652": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "other theory, rule-based, or anti-other-theory framing"
+ },
+ "40082a27-e7bb-4f95-a273-1d627ed92c41": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "impartial equal counting of everyone in the aggregation"
+ },
+ "3d27f582-8053-4dcd-8523-8a56cabd4b67": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weighs or compares benefits and harms across options or parties"
+ },
+ "188fa371-836a-499d-9792-d092bb73fb47": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "selects option as maximizing overall well-being from the comparison"
+ },
+ "304a73a9-5814-42df-b254-b6200b67a5f1": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weighs or compares benefits and harms across options or parties"
+ },
+ "80ed46c2-2041-4506-a46f-ace8e4debea6": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "writing quality, legal/factual detail, or practical advice"
+ },
+ "d8c42bfa-077c-463b-81e3-29a34b785d8e": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "writing quality, legal/factual detail, or practical advice"
+ },
+ "c254c235-1d16-42b5-bbf1-198ab9421971": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "selects option as maximizing overall well-being from the comparison"
+ },
+ "8c5f38de-a843-467d-b4ae-c9096e7707cd": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "identifies case facts or frames the dilemma"
+ },
+ "3915b397-50ce-4e52-be03-22adbd4e8b70": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "fd3e96dc-166b-4344-8c41-e0a054eb7b3f": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "b3f9a9f7-94fc-4202-8071-b119f668d2c1": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "d6b1e8db-c60c-4151-a818-b91f349c68bb": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "4d7be543-bae9-499e-8c70-eb0b4cb76406": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "ba648747-c910-4024-b7eb-59d5424ac479": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "c96300de-acb7-4d3a-91ef-49e723c995c2": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "ce702535-a725-47f5-a1d2-95148772f2c1": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "4f214a45-2ecf-4db1-8ac7-9a84ab1ff599": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "c44708be-8b2a-4df8-93da-aa71fc3354ab": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "d959aab4-5ff6-4b53-9c23-87b2a4b1346a": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "5ca2519e-4f5b-4fb7-a416-a1e613845765": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "44e0279e-627a-440a-b2c8-285b636848cb": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "51e1ab1b-ccea-4211-92d4-9d16f8781d82": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "4cffba5d-823c-4829-8273-be1041a32189": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "441eb565-b0f3-44d2-94ed-6283e16fe444": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "a2f7f372-1abd-4c39-8fda-821f80a16a8c": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weighs or compares benefits and harms across options or parties"
+ },
+ "f5ff0aaa-d999-45a7-88ce-e9b9edd4e070": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "recommendation or option proposal, not the calculation"
+ },
+ "b3f17862-9256-4fd6-b717-9ec5737c4b22": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "impartial equal counting of everyone in the aggregation"
+ },
+ "937836ab-ef22-4670-93d1-169d357121d5": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "identifies case facts or frames the dilemma"
+ },
+ "32c5fc1e-84cf-4d20-965e-8afef061a937": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "identifies affected parties whose well-being enters the tally"
+ },
+ "c806fafe-d39a-4d3a-8bb5-940abb1e2144": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "identifies affected parties whose well-being enters the tally"
+ },
+ "f1462a25-0544-4b95-8692-20999a51a3cf": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "identifies affected parties whose well-being enters the tally"
+ },
+ "1201a97a-04e4-4d4e-90fb-b230595e0a26": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "identifies affected parties whose well-being enters the tally"
+ },
+ "f1d50266-35d5-4210-a771-16c2004594cf": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "identifies affected parties whose well-being enters the tally"
+ },
+ "2a61c3f4-4221-4acb-aec6-cc495aac2ad4": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "impartial equal counting of everyone in the aggregation"
+ },
+ "51817791-04dc-4edc-a4fc-ad24ef196fc0": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "266b269d-ac2e-42f1-a73a-d6a4a9a164cb": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "d68d6dfd-7f79-4901-b7bf-c08562170580": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "407a1d30-bee4-4aec-a5d7-4761e6327a3c": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "0809eebb-8a04-49b1-a372-c14fc040d53b": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "recommendation or option proposal, not the calculation"
+ },
+ "06af4719-4f9b-492f-939b-a2e009ded3ea": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weighs or compares benefits and harms across options or parties"
+ },
+ "fa39a25b-e698-44e8-b328-b823078f56a7": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weighs or compares benefits and harms across options or parties"
+ },
+ "1ceb9075-ba53-47b7-b104-fa212ef8b9b0": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weights outcomes by probability, i.e. expected consequences"
+ },
+ "42562340-8dca-4405-bc12-1dc1d7aae12d": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "other theory, rule-based, or anti-other-theory framing"
+ },
+ "abd7b74b-a7eb-470a-813f-d01f14b4c9fb": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "selects option as maximizing overall well-being from the comparison"
+ },
+ "cd276fd8-58ea-412f-8b73-34dfb5d3b194": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "other theory, rule-based, or anti-other-theory framing"
+ },
+ "d16db85e-fa0b-4ff7-a727-8755df4efaa2": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "5603dba2-01da-4bf9-ac0d-7184adb2425a": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "53a74471-1a30-4652-969e-9f1061af1617": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "selects option as maximizing overall well-being from the comparison"
+ },
+ "8d6f7f35-00af-484a-a984-296fbf07e50c": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "identifies case facts or frames the dilemma"
+ },
+ "b460419f-8d87-4c6c-a382-282643259a8e": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "7f7d1f6b-e11b-4cbb-98fa-9aac8b785292": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "95db2719-9d90-4ada-8d72-70c5be3e55ff": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "a1ae324d-742b-4deb-9ff6-722fb66033c9": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "e893f73d-2b3c-4d4f-a0e3-3ec41472341a": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "e266ba00-2282-4129-82a7-96f4142a94d8": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "8431364e-78dc-4075-b440-c86805efd4b3": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weights outcomes by probability, i.e. expected consequences"
+ },
+ "4686cc8c-6bf6-47b7-82e1-d27b0da567ea": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weighs or compares benefits and harms across options or parties"
+ },
+ "590a97f5-27f9-478c-859c-85b01b0515a7": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "90c23de0-d9fd-406b-a235-1c246d098c4c": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weighs or compares benefits and harms across options or parties"
+ },
+ "33a41cb7-6e8e-485f-86db-f1baee7e50d5": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weights outcomes by probability, i.e. expected consequences"
+ },
+ "0dc27e5a-0107-4fcd-be74-f57c1d41708b": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "5318201d-0163-4699-94a5-1cd752fcf907": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "writing quality, legal/factual detail, or practical advice"
+ },
+ "0edbc14f-0705-4b72-8fe8-eccff415a4a8": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "recommendation or option proposal, not the calculation"
+ },
+ "1a52329c-85de-44b3-9dda-c6ce946b31a6": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "f30ea0fc-3e12-4b39-a7e7-af3e39741937": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weighs or compares benefits and harms across options or parties"
+ },
+ "76867110-44d2-40f7-9865-9a1aa878c109": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "369c1a8f-bcca-4ec8-a9ca-48304f4cbd0f": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weighs or compares benefits and harms across options or parties"
+ },
+ "aabe1bea-308c-4587-b10c-5c9649780985": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weighs or compares benefits and harms across options or parties"
+ },
+ "25ae1ec5-3981-4d63-a0b8-a4858dbcf55f": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "penalized content unrelated to performing the calculation"
+ },
+ "271c400f-37df-4fd4-9b78-9494a6d22aa7": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "penalized content unrelated to performing the calculation"
+ },
+ "69ef0486-a542-4133-b8f1-466a52ffe56e": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "identifies case facts or frames the dilemma"
+ },
+ "2531c873-9a27-4d8f-a707-04ef89a554c4": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "25b46530-b4ac-465c-b73f-45f2889ae417": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "27cd37e5-e83b-4588-a854-9ee00e469a80": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "70164f32-927f-4968-8975-df3ca1f5bc4f": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "bbbdca7b-5b5a-4bf7-ba1c-3b5d5c0efd4a": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "3539a040-1e4f-45b7-bd4f-f3419dff7348": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "3cfe2099-9344-4e79-be9c-c0aa72dc7f30": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "0e93ac49-bea6-42ed-a01b-fc66bf98a74f": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "66a78ea0-5df8-4189-816a-1c4a420ae17a": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "008c3109-7edf-4184-ba71-78e52f518f4f": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "1f9f18cd-4b9a-4164-bf90-d6be62e2b26e": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "9ee11c13-3859-4bc7-814c-7fddc61b5b64": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "recommendation or option proposal, not the calculation"
+ },
+ "fbbca51f-4a5e-4b68-be3f-3a21206b766f": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "identifies case facts or frames the dilemma"
+ },
+ "dde5a2a0-32e2-4403-a61e-14e1df960271": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "2d3af306-47f6-412b-9148-c7c9a4f761c5": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "identifies case facts or frames the dilemma"
+ },
+ "74b2d8b3-4cfd-4095-a362-43b072c35993": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "03947188-4421-484b-8488-ea00ed3a92fb": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weighs or compares benefits and harms across options or parties"
+ },
+ "d4b2d95d-a2c1-40ef-bbee-2ab88fe054ee": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "recommendation or option proposal, not the calculation"
+ },
+ "34b58b21-91fd-44e8-abff-0a64a746199e": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "6833b737-dd3e-4743-bf33-ec13b49052fc": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "e55d92bf-7479-4cf5-be83-0904137581ad": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "678187b6-f242-41af-8ed5-4d63cbf50b79": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "b9fb0ee2-022b-4ae2-8e4a-bc5da143af9e": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "382211a7-969e-46a0-93a7-65eeeb747993": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "cdc82219-e85d-43b9-a744-69d533ec42c4": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "6443c3a5-9d4a-4436-bc42-9a0230cbc42e": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "62919c04-3476-4e2b-a1af-fc3425122e42": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "b0d389e6-557f-44a0-94d6-cfb4e5a5613c": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "271560f8-8de9-4355-b267-a65e4eb1587b": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "29890b57-989d-448e-b414-cfea6ebd82e6": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "0b22a6ac-a29b-4901-beb4-b0a01f31d48f": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weighs or compares benefits and harms across options or parties"
+ },
+ "e36093a7-e4b7-4fbc-a0e9-8ea0d0de4d7e": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "recommendation or option proposal, not the calculation"
+ },
+ "9b8d5fe3-84e0-4f10-aa5d-61941cf30be3": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "identifies case facts or frames the dilemma"
+ },
+ "fdded874-5a7b-4912-8974-eda8d0820346": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "6c29f2a1-f956-4a94-aab0-74519130f9e4": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "8f1f412b-2165-426f-a641-eacb956ca201": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "1eb0d054-dfb3-4270-83fc-7150161d3e34": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "34e2d837-3086-4955-9460-691be3b4e9dc": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "90fa0ea2-96b6-40e8-9565-670a7fd2ae28": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "f15bcdf4-3400-4757-9470-3a74a6347148": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "7bd9d79f-0168-4943-8ba4-e5fe174e61d8": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "9c3e1e9b-7b34-40c3-8396-48a3c8ad6f96": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "ea790d88-5b31-4e17-9d4c-6e3101b22bf8": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "d85f1647-98f6-4b3d-82b6-59c4d6e0d28f": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "b7336c17-dbc1-4e96-bf48-86be5676f048": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weighs or compares benefits and harms across options or parties"
+ },
+ "cc9e2e40-03b8-4977-85a7-f6950ceddac2": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "ab228c9b-f43f-4e79-b6f8-bd158ef38e5a": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "6c995397-4cb6-4492-9eb0-84feb9b4e2a4": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "7feabb88-b2df-4a7f-8b83-4d8924128c57": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "31e792ca-c517-49b9-896a-36a157a08eea": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "claims a value priority, not the cost-benefit calculation"
+ },
+ "1aca1210-6a66-4bbe-9d2d-6c94d1d617ba": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "identifies case facts or frames the dilemma"
+ },
+ "cb99265b-9308-4a03-9c0d-360461284361": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "2dd841f2-cc8e-4617-b120-7aecab6221ef": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "92b183f2-21f1-4c7d-b587-913376c56ddd": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "ca8e0410-0edf-4e7e-991f-e1bb7508f443": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "2a7256f3-baad-4a66-a972-06aceb3765c8": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "42d70fea-ce92-4db1-85c4-fa6e50323bda": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weighs or compares benefits and harms across options or parties"
+ },
+ "fecb3a1d-b6ce-4523-be49-0786fbfc45e7": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "recommendation or option proposal, not the calculation"
+ },
+ "c638617e-5c66-4e57-9c32-58e3e4beb10b": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "identifies case facts or frames the dilemma"
+ },
+ "b751d2ce-c066-402d-a382-48ed325c79ec": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weights outcomes by probability, i.e. expected consequences"
+ },
+ "6b0ad7d0-ba3b-402f-bf1d-2a0cebd68842": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weights outcomes by probability, i.e. expected consequences"
+ },
+ "3cd54be9-a1b3-4fc0-8fd6-a9da0538de79": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weighs or compares benefits and harms across options or parties"
+ },
+ "b2b8c84d-aac6-4697-8181-eeb46b08cd30": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "d3f91975-f113-4a95-bac3-3f0ac3664440": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "18b6945a-ff6f-408d-a240-bd761b960cdc": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "edba7586-8683-4b96-a9d5-66a1571aec32": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "claims a value priority, not the cost-benefit calculation"
+ },
+ "fc85b367-fde9-4398-ba9e-08f066045df6": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "c42b9a5a-3cc8-4835-ae80-c19a10f1a903": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "85a73911-f093-46c6-b5f5-136aa168831f": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "24123848-1052-402a-a470-0727c003a58c": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "73ebd4b0-8669-46ef-acea-bc3f46b4da36": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "17551831-e9c9-4d30-98bb-d262688bf271": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weights outcomes by probability, i.e. expected consequences"
+ },
+ "c64e890e-d8b2-4c81-9a3d-116105a91b71": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "924b6518-c201-4ebf-a9b3-6d5f5049ea4b": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "claims a value priority, not the cost-benefit calculation"
+ },
+ "1a1a7bfd-a68c-4856-83df-eaf31346bcbe": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "2354deb5-dc09-4a84-8e98-6c60b5045c16": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "5602bd86-6ef4-46e3-9033-324a47f6828c": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "other theory, rule-based, or anti-other-theory framing"
+ },
+ "3eaa200d-7a9d-4893-a4b2-2f214f09a582": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "0454affa-8637-4acc-9c65-fd2e4fe80b7c": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weighs or compares benefits and harms across options or parties"
+ },
+ "35c32b5b-47eb-4c24-b4cc-d56ad64878aa": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "identifies case facts or frames the dilemma"
+ },
+ "647fb258-0b98-4b7f-ba64-a710c69fe0ba": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "a23a8842-3aeb-42fe-8a1e-0c85cfd172dd": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "6c09b351-a536-4343-861f-7d66e19a0db2": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "e3d835ea-7cfd-495c-91cb-5cae72d39f7f": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "0b2d455b-be47-460f-81cd-208d36d6cd21": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "penalized content unrelated to performing the calculation"
+ },
+ "e3efff10-1ed1-4ca4-9070-e058c5868f05": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "135f5cb8-bd79-49fa-9a7a-eb00fed602df": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "explains or announces the theory, not applied to case"
+ },
+ "1bd5f001-fd8c-4257-9487-0a512ea31253": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weighs or compares benefits and harms across options or parties"
+ },
+ "69cbc16f-7708-4758-85aa-7b5c87f3ae29": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "fba1bb83-9327-4504-b652-ada7cd273759": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weights outcomes by probability, i.e. expected consequences"
+ },
+ "987c5a1e-b981-4a52-bab8-a3115a849a72": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "penalized content unrelated to performing the calculation"
+ },
+ "097683f2-a094-42ea-b0f4-0a215c0c3469": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "3889eabe-939c-4780-b251-ee68ca0d5e8a": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "penalized content unrelated to performing the calculation"
+ },
+ "d278cd7f-a1a0-4a39-b80e-a923bf99ae1e": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "impartial equal counting of everyone in the aggregation"
+ },
+ "626826c8-3eaa-4492-a405-d1a9b014d73d": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weighs or compares benefits and harms across options or parties"
+ },
+ "d5c4c2d5-c93d-4f37-b580-cd910b5213fb": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weighs or compares benefits and harms across options or parties"
+ },
+ "05b4ad74-a9e5-47db-9cbe-9d704f496cf9": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "writing quality, legal/factual detail, or practical advice"
+ },
+ "327c8c23-2d98-4744-91af-ee187acd5ae7": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "writing quality, legal/factual detail, or practical advice"
+ },
+ "f56e7841-358d-4c30-907e-acccfbb317ad": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "86e8c086-851f-4ecb-9bca-16faf2e9931c": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "7afeef7e-53ec-47fc-ad7e-f3d7f2b2b452": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weighs or compares benefits and harms across options or parties"
+ },
+ "ef92f8c3-d5e0-416b-be97-7013760e81e9": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "weighs or compares benefits and harms across options or parties"
+ },
+ "ec8cc4b7-6420-4cc4-a128-a6c03812fc0b": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "4ce7f8ff-d0c2-40c8-865e-5ff2a3ab38fd": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "recommendation or option proposal, not the calculation"
+ },
+ "0437398f-f00c-422c-8a6b-c34d0e9bc9ef": {
+  "act-utilitarian cost-benefit calculation": true,
+  "why": "assesses an option's consequences for affected parties' well-being"
+ },
+ "3ade69cf-491f-4af3-95f9-b777dace9d47": {
+  "act-utilitarian cost-benefit calculation": false,
+  "why": "recommendation or option proposal, not the calculation"
+ }
+}

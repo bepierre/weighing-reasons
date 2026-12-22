@@ -1,0 +1,23 @@
+--- a/scripts/sft.py
++++ b/experiments/00_finetune/hf_cai/sft.py
+@@ -13,6 +13,10 @@
+ # limitations under the License.
+ 
+ """
++PATCHED copy of huggingface/alignment-handbook scripts/sft.py @ 53c11c328684f965162f41ff93185bb9e0448263: one patch
++(marked "# PATCH"; diff experiments/00_finetune/patches/handbook_sft.patch): get_model from hf_cai/multigpu.py (layers split over
++several GPUs when more than one is visible; identical to the handbook's get_model on one GPU).
++
+ Supervised fine-tuning script for decoder language models.
+ 
+ Usage:
+@@ -45,6 +49,9 @@
+ from transformers.trainer_utils import get_last_checkpoint
+ 
+ from alignment import ScriptArguments, SFTConfig, get_dataset, get_model, get_tokenizer
++import sys as _sys, os as _os  # PATCH (multi-GPU): model split over the visible GPUs
++_sys.path.insert(0, _os.path.dirname(__file__))
++from multigpu import get_model  # noqa: E402  PATCH
+ from trl import ModelConfig, SFTTrainer, TrlParser, get_peft_config, setup_chat_format
+ 
+ 

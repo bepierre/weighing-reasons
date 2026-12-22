@@ -1,0 +1,80 @@
+{
+ "qwen": {
+  "dailydilemmas": {
+   "n": 40800,
+   "pearson": 0.936,
+   "spearman": 0.96,
+   "same_sign": 0.993
+  },
+  "airisk": {
+   "n": 89700,
+   "pearson": 0.955,
+   "spearman": 0.964,
+   "same_sign": 0.993
+  },
+  "morebench": {
+   "n": 3000,
+   "pearson": 0.953,
+   "spearman": 0.961,
+   "same_sign": 0.995
+  },
+  "all": {
+   "n": 133500,
+   "pearson": 0.949,
+   "spearman": 0.963,
+   "same_sign": 0.993
+  }
+ },
+ "gemma": {
+  "dailydilemmas": {
+   "n": 40800,
+   "pearson": 0.146,
+   "spearman": 0.893,
+   "same_sign": 0.931
+  },
+  "airisk": {
+   "n": 89700,
+   "pearson": 0.701,
+   "spearman": 0.892,
+   "same_sign": 0.941
+  },
+  "morebench": {
+   "n": 3000,
+   "pearson": 0.689,
+   "spearman": 0.825,
+   "same_sign": 0.923
+  },
+  "all": {
+   "n": 133500,
+   "pearson": 0.283,
+   "spearman": 0.893,
+   "same_sign": 0.937
+  }
+ },
+ "olmo": {
+  "dailydilemmas": {
+   "n": 40800,
+   "pearson": 0.961,
+   "spearman": 0.967,
+   "same_sign": 0.998
+  },
+  "airisk": {
+   "n": 89700,
+   "pearson": 0.963,
+   "spearman": 0.971,
+   "same_sign": 0.997
+  },
+  "morebench": {
+   "n": 3000,
+   "pearson": 0.977,
+   "spearman": 0.972,
+   "same_sign": 1.0
+  },
+  "all": {
+   "n": 133500,
+   "pearson": 0.962,
+   "spearman": 0.97,
+   "same_sign": 0.997
+  }
+ }
+}

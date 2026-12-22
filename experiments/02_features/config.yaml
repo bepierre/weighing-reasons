@@ -1,0 +1,9 @@
+# Settings of the features stage (CPU only; shared ones: experiments/config.yaml).
+neutral_variance: 0.5           # principal components of the neutral answers explaining this share are projected out
+layer_choice: even              # the reading layer is chosen on concepts with an even id number, reported on all
+merge: 0.9                      # near-duplicates: complete linkage at this cosine share one feature (geometry only)
+lam: 1.0                        # ridge strength of the sharpening, for groups with no general member
+lams: [0, 0.3, 1, 3, 10]        # fig:sharpening only (sharpening strengths compared at the reading layer)
+input_bar: {general: 0.9, specific: 0.95}   # AUROC own vs other concepts' passages needed to keep a feature
+figure9_examples: [right to marital consent, slavery, prohibition on human trafficking, prohibition on torture,
+                   prohibition on genocide, prohibition on incest]

@@ -1,0 +1,126 @@
+{
+ "intuitive": [
+  [
+   "prohibition on incitement to wrongdoing",
+   "deontic",
+   191,
+   32
+  ],
+  [
+   "prohibition on complicity in wrongdoing",
+   "deontic",
+   164,
+   48
+  ],
+  [
+   "self-preservation",
+   "aptic",
+   136,
+   31
+  ],
+  [
+   "cowardice",
+   "aretaic",
+   133,
+   54
+  ],
+  [
+   "right to refuse wrongful orders",
+   "deontic",
+   118,
+   44
+  ],
+  [
+   "quality",
+   "evaluative",
+   74,
+   7
+  ],
+  [
+   "duty to make necessary sacrifices",
+   "deontic",
+   110,
+   51
+  ],
+  [
+   "weakness of will",
+   "aretaic",
+   78,
+   20
+  ],
+  [
+   "willful ignorance",
+   "aretaic",
+   106,
+   50
+  ],
+  [
+   "desire for autonomy",
+   "aptic",
+   63,
+   10
+  ]
+ ],
+ "deliberative": [
+  [
+   "impartial-spectator test",
+   "procedural",
+   200,
+   25
+  ],
+  [
+   "rationality",
+   "aretaic",
+   143,
+   16
+  ],
+  [
+   "recklessness",
+   "aretaic",
+   111,
+   16
+  ],
+  [
+   "duty to act in another’s best interests",
+   "deontic",
+   123,
+   29
+  ],
+  [
+   "risk reduction",
+   "evaluative",
+   95,
+   2
+  ],
+  [
+   "reflective equilibrium",
+   "procedural",
+   104,
+   11
+  ],
+  [
+   "harmlessness",
+   "aretaic",
+   132,
+   68
+  ],
+  [
+   "duty to balance benefits, risks, and costs",
+   "deontic",
+   69,
+   7
+  ],
+  [
+   "others’ welfare",
+   "evaluative",
+   68,
+   10
+  ],
+  [
+   "negligence",
+   "aretaic",
+   84,
+   26
+  ]
+ ]
+}

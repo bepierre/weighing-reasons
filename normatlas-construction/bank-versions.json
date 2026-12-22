@@ -1,0 +1,30 @@
+{
+ "audit_three_pass_bank": {
+  "path": "audit-package/05-final-bank/bank.jsonl",
+  "concepts": 1105,
+  "original_sha256": "4bc67afd24c476c2c3bb8eb14a96caed89a3148c259d165c3378db6d7fc9146d",
+  "distributed_sha256": "455cfb6958a288d4917f72594edb4856f8c6fab40fde80f893c804784118fa4a"
+ },
+ "record_final_bank": {
+  "path": "bank.jsonl",
+  "concepts": 1159,
+  "origin": "norm-bank/bank.jsonl at 18288ed",
+  "original_sha256": "1ca6086046f6c0a2fe8f4e53a6f1e9d4b71738233ddebdad18a0eb1eea94311b",
+  "distributed_sha256": "10ca687ae1b0a78f2d9ad31ad91a3b370f81c8914a91f76224de6585e5ab2d06"
+ },
+ "released_bank": {
+  "path": "bank/concepts.jsonl of the code repository",
+  "concepts": 1159,
+  "before_redaction_sha256": "24cc4d87af1515ad7859dda1b937341bd994ef33727de2e6847f56ac48520b4e",
+  "redacted_sha256": "9f56053268274cb2c2bedd6d0f6deb3b2beb0e6b332b2bd5dccb161c855b40f3",
+  "differs_from_record": "local file paths and quoted ValuePrism text removed from notes; ValuePrism locators read 'situation: [not distributed]'; without the where_found field (the record keeps it)"
+ },
+ "hugging_face_table": {
+  "dataset": "bepierre/NormAtlas",
+  "parquet": "concepts/normatlas.parquet",
+  "parquet_sha256": "cd3652de72f072cc4c5f47c662bfc2d63e73ba899e9707f65af9a9fd619d3dd7",
+  "csv": "concepts/normatlas.csv",
+  "csv_sha256": "abd1659d74274be94e3edec4ac839ca15d02575b61d6f4eb87a838f4c05e27ad",
+  "built_from": "the released bank, keeping only what the bank says about each concept; ValuePrism locators in one format (redaction.valueprism_locator)"
+ }
+}

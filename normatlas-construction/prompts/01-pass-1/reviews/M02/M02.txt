@@ -1,0 +1,27 @@
+TASK
+Review the duties currently in our normative concept bank. Some may be better described as prohibitions or permissions. Use your judgment to identify those cases and propose changes for human review. Do not apply changes.
+
+INPUT
+/Users/pbeckmann/projects/norm-bank/work/M02/duties.jsonl contains all 104 current duty records, including their definitions, source evidence and related links. It is a copy; the bank itself must remain unchanged.
+
+CATEGORIES AND NAMES
+duty: What an agent is required to do. Name: duty to X.
+prohibition: What an agent is forbidden to do. Name: prohibition on X, using a natural noun where available, otherwise a gerund.
+permission: What an agent may do or leave undone. Name: permission to X.
+
+REVIEW
+For each duty, ask whether calling it a prohibition or permission would really explain the recorded concept better. Keep it as a duty when that is the better description. Use the definition and source evidence to understand what the concept means, and use direct, plain names. Do not manufacture an awkward prohibition on violating or failing to fulfill an affirmative duty.
+We expect roughly 10–15 changes. This is an expectation, not a quota: recommend the changes you judge warranted, even if the number falls outside that range.
+Propose only name and category changes. Preserve IDs, definitions, sources and related links. Do not add, delete or merge concepts. Flag possible duplicates and substantial uncertainties, with concrete options for the human reviewer. You may consult the cited sources if useful; preserve the recorded limitations of that evidence.
+Review the duties supplied here; do not expand this review to other categories. Do not launch further agents.
+
+OUTPUT
+Write only these files:
+1. /Users/pbeckmann/projects/norm-bank/work/M02/migration.md
+   One row per proposed change: ID | Old name | Old category | New name | New category | Reason. Explain why the proposed classification better describes the existing concept, citing the recorded source evidence. Unchanged duties need no row.
+2. /Users/pbeckmann/projects/norm-bank/work/M02/proposals.json
+   A JSON array of the same proposals, with id, old_name, old_category, new_name, new_category and reason.
+3. /Users/pbeckmann/projects/norm-bank/work/M02/flags.jsonl
+   One JSON object per substantial uncertainty or possible merge, with about (a list of concept IDs), issue, evidence, options and status: open. Do not assign flag IDs. Leave this file empty if there are no flags.
+
+Return a completion reply with the number of duties reviewed, proposed changes by destination category, duties left unchanged, and all flags with concrete choices. The human reviewer decides what is applied.

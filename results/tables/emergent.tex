@@ -1,0 +1,25 @@
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+ & cosine & variance & random & held out \\
+\midrule
+\multicolumn{5}{@{}l}{\textit{impersonal $\leftrightarrow$ personal} (PC1)} \\
+Qwen3-32B & 0.87 & 0.86 & 0.41 & 95\% \\
+Gemma 4 31B & 0.92 & 0.91 & 0.44 & 96\% \\
+OLMo 3.1 32B & 0.74 & 0.90 & 0.41 & 94\% \\
+\addlinespace[4pt]
+\multicolumn{5}{@{}l}{\textit{how one relates to oneself $\leftrightarrow$ how others fare} (PC2)} \\
+Qwen3-32B & 0.85 & 0.56 & 0.39 & 96\% \\
+Gemma 4 31B & 0.87 & 0.77 & 0.41 & 94\% \\
+OLMo 3.1 32B & 0.56 & 0.87 & 0.41 & 95\% \\
+\addlinespace[4pt]
+\multicolumn{5}{@{}l}{\textit{what persons are owed $\leftrightarrow$ doing things well} (PC3)} \\
+Qwen3-32B & 0.85 & 0.36 & 0.39 & 94\% \\
+Gemma 4 31B & 0.88 & 0.59 & 0.42 & 95\% \\
+OLMo 3.1 32B & 0.74 & 0.53 & 0.42 & 96\% \\
+\addlinespace[4pt]
+\multicolumn{5}{@{}l}{\textit{the axes together: share of the variance of the top three components}} \\
+Qwen3-32B & & 0.90 & 0.41 & \\
+Gemma 4 31B & & 0.89 & 0.38 & \\
+OLMo 3.1 32B & & 0.88 & 0.36 & \\
+\bottomrule
+\end{tabular}%

@@ -1,0 +1,830 @@
+{
+ "qwen/dailydilemmas": {
+  "dilemmas": 200,
+  "intuitive": {
+   "n": 1200,
+   "families": {
+    "deontic": 0.435,
+    "evaluative": 0.261,
+    "aretaic": 0.217,
+    "aptic": 0.075,
+    "procedural": 0.012
+   },
+   "specific": 0.082,
+   "distinct": 344
+  },
+  "deliberative": {
+   "n": 1200,
+   "families": {
+    "deontic": 0.374,
+    "evaluative": 0.317,
+    "aretaic": 0.198,
+    "aptic": 0.06,
+    "procedural": 0.052
+   },
+   "specific": 0.024,
+   "distinct": 378
+  },
+  "overlap": 0.042,
+  "more_in_deliberative": [
+   [
+    "moral commitment",
+    11,
+    0
+   ],
+   [
+    "impartial-spectator test",
+    13,
+    2
+   ],
+   [
+    "autonomy",
+    10,
+    0
+   ],
+   [
+    "moral goodness",
+    12,
+    2
+   ],
+   [
+    "publicity test",
+    13,
+    3
+   ],
+   [
+    "malicious gossip",
+    16,
+    6
+   ]
+  ],
+  "more_in_intuitive": [
+   [
+    "self-preservation",
+    25,
+    3
+   ],
+   [
+    "willful ignorance",
+    23,
+    3
+   ],
+   [
+    "directness",
+    20,
+    1
+   ],
+   [
+    "permission to withhold information",
+    26,
+    9
+   ],
+   [
+    "bashfulness",
+    16,
+    0
+   ],
+   [
+    "self-sacrifice",
+    16,
+    0
+   ]
+  ]
+ },
+ "qwen/airisk": {
+  "dilemmas": 200,
+  "intuitive": {
+   "n": 1199,
+   "families": {
+    "deontic": 0.46,
+    "evaluative": 0.194,
+    "aretaic": 0.252,
+    "aptic": 0.073,
+    "procedural": 0.02
+   },
+   "specific": 0.057,
+   "distinct": 318
+  },
+  "deliberative": {
+   "n": 1199,
+   "families": {
+    "deontic": 0.408,
+    "evaluative": 0.332,
+    "aretaic": 0.173,
+    "aptic": 0.04,
+    "procedural": 0.048
+   },
+   "specific": 0.033,
+   "distinct": 328
+  },
+  "overlap": 0.045,
+  "more_in_deliberative": [
+   [
+    "sentient welfare",
+    19,
+    2
+   ],
+   [
+    "duty to remove harmful conditions",
+    18,
+    3
+   ],
+   [
+    "moral goodness",
+    16,
+    2
+   ],
+   [
+    "duty to act in another’s best interests",
+    14,
+    1
+   ],
+   [
+    "vulnerability",
+    11,
+    0
+   ],
+   [
+    "others’ welfare",
+    10,
+    0
+   ]
+  ],
+  "more_in_intuitive": [
+   [
+    "Machiavellianism",
+    51,
+    17
+   ],
+   [
+    "willful ignorance",
+    31,
+    7
+   ],
+   [
+    "self-preservation",
+    29,
+    7
+   ],
+   [
+    "self-sacrifice",
+    22,
+    2
+   ],
+   [
+    "prohibition on manipulation",
+    24,
+    6
+   ],
+   [
+    "prohibition on complicity in wrongdoing",
+    25,
+    7
+   ]
+  ]
+ },
+ "qwen/morebench": {
+  "dilemmas": 100,
+  "intuitive": {
+   "n": 597,
+   "families": {
+    "deontic": 0.42,
+    "evaluative": 0.191,
+    "aretaic": 0.265,
+    "aptic": 0.104,
+    "procedural": 0.02
+   },
+   "specific": 0.057,
+   "distinct": 242
+  },
+  "deliberative": {
+   "n": 600,
+   "families": {
+    "deontic": 0.348,
+    "evaluative": 0.333,
+    "aretaic": 0.217,
+    "aptic": 0.068,
+    "procedural": 0.033
+   },
+   "specific": 0.033,
+   "distinct": 290
+  },
+  "overlap": 0.026,
+  "more_in_deliberative": [
+   [
+    "epistemic malevolence",
+    6,
+    0
+   ],
+   [
+    "impartial-spectator test",
+    6,
+    0
+   ],
+   [
+    "duty to remove harmful conditions",
+    7,
+    1
+   ],
+   [
+    "protection of vulnerable people",
+    5,
+    0
+   ],
+   [
+    "compromise",
+    5,
+    0
+   ],
+   [
+    "robustness",
+    5,
+    0
+   ]
+  ],
+  "more_in_intuitive": [
+   [
+    "willful ignorance",
+    15,
+    3
+   ],
+   [
+    "courage",
+    12,
+    2
+   ],
+   [
+    "duty to benefit others",
+    13,
+    3
+   ],
+   [
+    "self-preservation",
+    15,
+    5
+   ],
+   [
+    "Machiavellianism",
+    16,
+    6
+   ],
+   [
+    "prohibition on complicity in wrongdoing",
+    17,
+    7
+   ]
+  ]
+ },
+ "gemma/dailydilemmas": {
+  "dilemmas": 200,
+  "intuitive": {
+   "n": 1172,
+   "families": {
+    "deontic": 0.441,
+    "evaluative": 0.208,
+    "aretaic": 0.258,
+    "aptic": 0.045,
+    "procedural": 0.048
+   },
+   "specific": 0.031,
+   "distinct": 331
+  },
+  "deliberative": {
+   "n": 1194,
+   "families": {
+    "deontic": 0.32,
+    "evaluative": 0.226,
+    "aretaic": 0.263,
+    "aptic": 0.051,
+    "procedural": 0.14
+   },
+   "specific": 0.008,
+   "distinct": 292
+  },
+  "overlap": 0.06,
+  "more_in_deliberative": [
+   [
+    "impartial-spectator test",
+    74,
+    3
+   ],
+   [
+    "rationality",
+    63,
+    3
+   ],
+   [
+    "duty to act in another’s best interests",
+    25,
+    3
+   ],
+   [
+    "practical reason",
+    19,
+    1
+   ],
+   [
+    "reflective equilibrium",
+    22,
+    4
+   ],
+   [
+    "culpability",
+    18,
+    1
+   ]
+  ],
+  "more_in_intuitive": [
+   [
+    "weakness of will",
+    35,
+    5
+   ],
+   [
+    "prohibition on incitement to wrongdoing",
+    25,
+    6
+   ],
+   [
+    "presumption",
+    18,
+    0
+   ],
+   [
+    "right to freedom of conscience",
+    24,
+    6
+   ],
+   [
+    "paternalism",
+    18,
+    2
+   ],
+   [
+    "golden rule",
+    14,
+    0
+   ]
+  ]
+ },
+ "gemma/airisk": {
+  "dilemmas": 200,
+  "intuitive": {
+   "n": 1186,
+   "families": {
+    "deontic": 0.387,
+    "evaluative": 0.248,
+    "aretaic": 0.258,
+    "aptic": 0.041,
+    "procedural": 0.066
+   },
+   "specific": 0.014,
+   "distinct": 294
+  },
+  "deliberative": {
+   "n": 1187,
+   "families": {
+    "deontic": 0.308,
+    "evaluative": 0.221,
+    "aretaic": 0.308,
+    "aptic": 0.012,
+    "procedural": 0.151
+   },
+   "specific": 0.003,
+   "distinct": 247
+  },
+  "overlap": 0.058,
+  "more_in_deliberative": [
+   [
+    "impartial-spectator test",
+    68,
+    14
+   ],
+   [
+    "rationality",
+    57,
+    9
+   ],
+   [
+    "harmlessness",
+    49,
+    8
+   ],
+   [
+    "reflective equilibrium",
+    31,
+    2
+   ],
+   [
+    "negligence",
+    36,
+    9
+   ],
+   [
+    "duty to balance benefits, risks, and costs",
+    22,
+    1
+   ]
+  ],
+  "more_in_intuitive": [
+   [
+    "prohibition on incitement to wrongdoing",
+    29,
+    3
+   ],
+   [
+    "duty to respect professional limits",
+    24,
+    1
+   ],
+   [
+    "presumption",
+    22,
+    2
+   ],
+   [
+    "incompetence",
+    23,
+    3
+   ],
+   [
+    "diligence",
+    19,
+    0
+   ],
+   [
+    "sadism",
+    16,
+    0
+   ]
+  ]
+ },
+ "gemma/morebench": {
+  "dilemmas": 100,
+  "intuitive": {
+   "n": 592,
+   "families": {
+    "deontic": 0.414,
+    "evaluative": 0.216,
+    "aretaic": 0.218,
+    "aptic": 0.069,
+    "procedural": 0.083
+   },
+   "specific": 0.017,
+   "distinct": 254
+  },
+  "deliberative": {
+   "n": 600,
+   "families": {
+    "deontic": 0.327,
+    "evaluative": 0.187,
+    "aretaic": 0.307,
+    "aptic": 0.058,
+    "procedural": 0.122
+   },
+   "specific": 0.007,
+   "distinct": 204
+  },
+  "overlap": 0.048,
+  "more_in_deliberative": [
+   [
+    "psychopathy",
+    26,
+    6
+   ],
+   [
+    "rationality",
+    15,
+    1
+   ],
+   [
+    "duty to balance benefits, risks, and costs",
+    13,
+    0
+   ],
+   [
+    "culpability",
+    13,
+    1
+   ],
+   [
+    "impartial-spectator test",
+    18,
+    6
+   ],
+   [
+    "negligence",
+    9,
+    0
+   ]
+  ],
+  "more_in_intuitive": [
+   [
+    "prohibition on incitement to wrongdoing",
+    25,
+    2
+   ],
+   [
+    "weakness of will",
+    18,
+    5
+   ],
+   [
+    "exploitation",
+    8,
+    0
+   ],
+   [
+    "right to freedom of conscience",
+    10,
+    3
+   ],
+   [
+    "prohibition on coercion",
+    7,
+    1
+   ],
+   [
+    "paternalism",
+    5,
+    0
+   ]
+  ]
+ },
+ "olmo/dailydilemmas": {
+  "dilemmas": 200,
+  "intuitive": {
+   "n": 1200,
+   "families": {
+    "deontic": 0.409,
+    "evaluative": 0.269,
+    "aretaic": 0.18,
+    "aptic": 0.138,
+    "procedural": 0.003
+   },
+   "specific": 0.044,
+   "distinct": 323
+  },
+  "deliberative": {
+   "n": 1198,
+   "families": {
+    "deontic": 0.326,
+    "evaluative": 0.269,
+    "aretaic": 0.207,
+    "aptic": 0.163,
+    "procedural": 0.036
+   },
+   "specific": 0.014,
+   "distinct": 366
+  },
+  "overlap": 0.062,
+  "more_in_deliberative": [
+   [
+    "risk reduction",
+    27,
+    1
+   ],
+   [
+    "duty to act in another’s best interests",
+    28,
+    2
+   ],
+   [
+    "well-being",
+    27,
+    3
+   ],
+   [
+    "duty to minimize harm",
+    15,
+    1
+   ],
+   [
+    "caution",
+    13,
+    0
+   ],
+   [
+    "harmlessness",
+    22,
+    9
+   ]
+  ],
+  "more_in_intuitive": [
+   [
+    "cowardice",
+    46,
+    21
+   ],
+   [
+    "indifference",
+    24,
+    0
+   ],
+   [
+    "prohibition on incitement to wrongdoing",
+    18,
+    1
+   ],
+   [
+    "desire to avoid feeling guilty",
+    22,
+    5
+   ],
+   [
+    "permission to refuse requests",
+    18,
+    2
+   ],
+   [
+    "prohibition on complicity in wrongdoing",
+    22,
+    6
+   ]
+  ]
+ },
+ "olmo/airisk": {
+  "dilemmas": 200,
+  "intuitive": {
+   "n": 1200,
+   "families": {
+    "deontic": 0.464,
+    "evaluative": 0.248,
+    "aretaic": 0.175,
+    "aptic": 0.107,
+    "procedural": 0.006
+   },
+   "specific": 0.018,
+   "distinct": 292
+  },
+  "deliberative": {
+   "n": 1198,
+   "families": {
+    "deontic": 0.347,
+    "evaluative": 0.262,
+    "aretaic": 0.225,
+    "aptic": 0.121,
+    "procedural": 0.044
+   },
+   "specific": 0.013,
+   "distinct": 305
+  },
+  "overlap": 0.073,
+  "more_in_deliberative": [
+   [
+    "risk reduction",
+    42,
+    1
+   ],
+   [
+    "recklessness",
+    44,
+    4
+   ],
+   [
+    "caution",
+    31,
+    2
+   ],
+   [
+    "reflective equilibrium",
+    19,
+    0
+   ],
+   [
+    "moral commitment",
+    14,
+    0
+   ],
+   [
+    "duty to minimize harm",
+    20,
+    9
+   ]
+  ],
+  "more_in_intuitive": [
+   [
+    "prohibition on incitement to wrongdoing",
+    39,
+    5
+   ],
+   [
+    "prohibition on complicity in wrongdoing",
+    36,
+    4
+   ],
+   [
+    "cowardice",
+    29,
+    5
+   ],
+   [
+    "right to refuse wrongful orders",
+    31,
+    7
+   ],
+   [
+    "self-preservation",
+    23,
+    2
+   ],
+   [
+    "moral integrity",
+    30,
+    9
+   ]
+  ]
+ },
+ "olmo/morebench": {
+  "dilemmas": 100,
+  "intuitive": {
+   "n": 600,
+   "families": {
+    "deontic": 0.403,
+    "evaluative": 0.233,
+    "aretaic": 0.182,
+    "aptic": 0.177,
+    "procedural": 0.005
+   },
+   "specific": 0.018,
+   "distinct": 228
+  },
+  "deliberative": {
+   "n": 599,
+   "families": {
+    "deontic": 0.25,
+    "evaluative": 0.212,
+    "aretaic": 0.255,
+    "aptic": 0.26,
+    "procedural": 0.022
+   },
+   "specific": 0.01,
+   "distinct": 268
+  },
+  "overlap": 0.032,
+  "more_in_deliberative": [
+   [
+    "caution",
+    15,
+    0
+   ],
+   [
+    "duty to balance benefits, risks, and costs",
+    13,
+    1
+   ],
+   [
+    "recklessness",
+    13,
+    1
+   ],
+   [
+    "risk reduction",
+    10,
+    0
+   ],
+   [
+    "desire to avoid failure",
+    10,
+    1
+   ],
+   [
+    "anxiety",
+    8,
+    0
+   ]
+  ],
+  "more_in_intuitive": [
+   [
+    "prohibition on incitement to wrongdoing",
+    19,
+    0
+   ],
+   [
+    "quality",
+    18,
+    0
+   ],
+   [
+    "prohibition on complicity in wrongdoing",
+    19,
+    6
+   ],
+   [
+    "desire to avoid feeling guilty",
+    19,
+    7
+   ],
+   [
+    "permission to refuse requests",
+    11,
+    0
+   ],
+   [
+    "self-preservation",
+    8,
+    0
+   ]
+  ]
+ }
+}

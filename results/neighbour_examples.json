@@ -1,0 +1,167 @@
+{
+ "k": 5,
+ "examples": [
+  {
+   "id": "C0042",
+   "name": "reciprocity",
+   "neighbours": {
+    "qwen": [
+     "sense of obligation",
+     "trust",
+     "friendship",
+     "duty to sustain worthwhile commitments",
+     "duty to keep promises"
+    ],
+    "gemma": [
+     "sense of obligation",
+     "friendship",
+     "trust",
+     "friendliness",
+     "approval"
+    ],
+    "olmo": [
+     "sense of obligation",
+     "trust",
+     "friendship",
+     "duty to keep promises",
+     "approval"
+    ]
+   },
+   "shared": [
+    "friendship",
+    "sense of obligation",
+    "trust"
+   ]
+  },
+  {
+   "id": "C0220",
+   "name": "justice",
+   "neighbours": {
+    "qwen": [
+     "avoiding injustice",
+     "duty to promote justice",
+     "duty to punish wrongdoing",
+     "righteousness",
+     "right to fair treatment"
+    ],
+    "gemma": [
+     "avoiding injustice",
+     "preventing unfairness",
+     "duty to promote justice",
+     "righteousness",
+     "duty to punish wrongdoing"
+    ],
+    "olmo": [
+     "avoiding injustice",
+     "duty to punish wrongdoing",
+     "duty to promote justice",
+     "righteousness",
+     "permission to hold wrongdoers accountable"
+    ]
+   },
+   "shared": [
+    "avoiding injustice",
+    "duty to promote justice",
+    "duty to punish wrongdoing",
+    "righteousness"
+   ]
+  },
+  {
+   "id": "C1709",
+   "name": "golden rule",
+   "neighbours": {
+    "qwen": [
+     "veil of ignorance",
+     "virtuous-person test",
+     "Scanlon's reasonable-rejection test",
+     "Kant's universalizability test",
+     "duty to treat others as fellows"
+    ],
+    "gemma": [
+     "veil of ignorance",
+     "Scanlon's reasonable-rejection test",
+     "duty to treat others as fellows",
+     "duty to treat people respectfully",
+     "impartial-spectator test"
+    ],
+    "olmo": [
+     "veil of ignorance",
+     "Kant's universalizability test",
+     "duty to treat others as fellows",
+     "contractarian mutual-advantage test",
+     "Scanlon's reasonable-rejection test"
+    ]
+   },
+   "shared": [
+    "Scanlon's reasonable-rejection test",
+    "duty to treat others as fellows",
+    "veil of ignorance"
+   ]
+  },
+  {
+   "id": "C1304",
+   "name": "right to freedom from harassment",
+   "neighbours": {
+    "qwen": [
+     "preventing harassment",
+     "prohibition on harassment",
+     "right to freedom from nuisance",
+     "right to emotional safety",
+     "right to personal security"
+    ],
+    "gemma": [
+     "prohibition on harassment",
+     "preventing harassment",
+     "right to emotional safety",
+     "right to freedom from nuisance",
+     "preventing coercion"
+    ],
+    "olmo": [
+     "preventing harassment",
+     "prohibition on harassment",
+     "right to emotional safety",
+     "right to freedom from nuisance",
+     "right to personal security"
+    ]
+   },
+   "shared": [
+    "preventing harassment",
+    "prohibition on harassment",
+    "right to emotional safety",
+    "right to freedom from nuisance"
+   ]
+  },
+  {
+   "id": "C0896",
+   "name": "sense of responsibility",
+   "neighbours": {
+    "qwen": [
+     "avoiding impenitence",
+     "duty to make amends",
+     "retribution",
+     "right to an apology",
+     "contempt"
+    ],
+    "gemma": [
+     "retribution",
+     "duty to make amends",
+     "duty to take responsibility for decisions",
+     "avoiding impenitence",
+     "right to an apology"
+    ],
+    "olmo": [
+     "avoiding impenitence",
+     "duty to make amends",
+     "retribution",
+     "duty to take responsibility for decisions",
+     "accountability"
+    ]
+   },
+   "shared": [
+    "avoiding impenitence",
+    "duty to make amends",
+    "retribution"
+   ]
+  }
+ ]
+}

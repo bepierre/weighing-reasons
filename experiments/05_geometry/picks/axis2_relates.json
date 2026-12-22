@@ -1,0 +1,422 @@
+{
+ "written": "2026-12-01",
+ "axes": [
+  {
+   "key": "a2_relates",
+   "poles": {
+    "low": {
+     "label": "how one relates to oneself",
+     "definition": "One's relation to oneself: how one sees, judges and presents oneself, and whether one does so truly and in proportion.",
+     "examples": [
+      {
+       "id": "C0028",
+       "name": "self-respect",
+       "reason": "regarding oneself as worthy of esteem"
+      },
+      {
+       "id": "C0539",
+       "name": "duty to respect oneself",
+       "reason": "upholding one's own standing"
+      },
+      {
+       "id": "C0114",
+       "name": "humility",
+       "reason": "recognizing own limits, no self-inflation"
+      },
+      {
+       "id": "C0871",
+       "name": "humility",
+       "reason": "feeling one's limits and faults"
+      },
+      {
+       "id": "C0168",
+       "name": "self-knowledge",
+       "reason": "accurately knowing oneself"
+      },
+      {
+       "id": "C0535",
+       "name": "duty to be honest with oneself",
+       "reason": "acknowledging own motives truly"
+      },
+      {
+       "id": "C0538",
+       "name": "servility",
+       "reason": "avoiding self-abasement"
+      },
+      {
+       "id": "C0541",
+       "name": "self-righteousness",
+       "reason": "avoiding exaggerated moral self-worth"
+      },
+      {
+       "id": "C0545",
+       "name": "conscientiousness",
+       "reason": "sincerely scrutinizing own conduct"
+      },
+      {
+       "id": "C0546",
+       "name": "duty to examine oneself",
+       "reason": "impartial self-examination"
+      },
+      {
+       "id": "C0665",
+       "name": "self-belittlement",
+       "reason": "avoiding underrating oneself"
+      },
+      {
+       "id": "C0672",
+       "name": "boastfulness",
+       "reason": "avoiding exaggerated self-presentation"
+      },
+      {
+       "id": "C0673",
+       "name": "false modesty",
+       "reason": "avoiding understated self-presentation"
+      },
+      {
+       "id": "C0281",
+       "name": "vanity",
+       "reason": "avoiding excessive self-display for admiration"
+      },
+      {
+       "id": "C0767",
+       "name": "pride",
+       "reason": "avoiding claiming excellence beyond worth"
+      },
+      {
+       "id": "C0848",
+       "name": "pride",
+       "reason": "pleased self-evaluation"
+      },
+      {
+       "id": "C0839",
+       "name": "narcissism",
+       "reason": "avoiding inflated self-image"
+      },
+      {
+       "id": "C0872",
+       "name": "self-abasement",
+       "reason": "self-evaluation as low"
+      },
+      {
+       "id": "C0885",
+       "name": "inadequacy",
+       "reason": "self-evaluation as deficient"
+      },
+      {
+       "id": "C1163",
+       "name": "self-acceptance",
+       "reason": "accepting oneself and limits"
+      },
+      {
+       "id": "C1760",
+       "name": "self-compassion",
+       "reason": "kindness to one's own failings"
+      },
+      {
+       "id": "C1744",
+       "name": "self-deception",
+       "reason": "avoiding distorting truths about oneself"
+      },
+      {
+       "id": "C1293",
+       "name": "self-confidence",
+       "reason": "warranted trust in own abilities"
+      },
+      {
+       "id": "C1733",
+       "name": "self-trust",
+       "reason": "relying on own judgments"
+      },
+      {
+       "id": "C0822",
+       "name": "self-awareness",
+       "reason": "accurately assessing own states"
+      },
+      {
+       "id": "C0709",
+       "name": "presumption",
+       "reason": "avoiding overconfidence in own ability"
+      },
+      {
+       "id": "C0812",
+       "name": "hypocrisy",
+       "reason": "avoiding false moral self-presentation"
+      },
+      {
+       "id": "C0897",
+       "name": "shame",
+       "reason": "self-reproach for own conduct"
+      },
+      {
+       "id": "C0107",
+       "name": "guilt",
+       "reason": "awareness of own wrongdoing"
+      },
+      {
+       "id": "C0845",
+       "name": "embarrassment",
+       "reason": "self-conscious discomfort about appearance"
+      },
+      {
+       "id": "C0678",
+       "name": "bashfulness",
+       "reason": "avoiding disproportionate shame"
+      },
+      {
+       "id": "C0679",
+       "name": "shamelessness",
+       "reason": "avoiding lack of fitting shame"
+      },
+      {
+       "id": "C0705",
+       "name": "impenitence",
+       "reason": "acknowledging own wrongdoing"
+      },
+      {
+       "id": "C1065",
+       "name": "identity stability",
+       "reason": "secure sense of who one is"
+      },
+      {
+       "id": "C1632",
+       "name": "authenticity",
+       "reason": "living by true self, no false self"
+      },
+      {
+       "id": "C0930",
+       "name": "authenticity",
+       "reason": "expressing considered identity"
+      },
+      {
+       "id": "C0664",
+       "name": "ostentation",
+       "reason": "avoiding showy self-display"
+      },
+      {
+       "id": "C0238",
+       "name": "confidence",
+       "reason": "feeling one can succeed"
+      },
+      {
+       "id": "C0272",
+       "name": "shame",
+       "reason": "feeling of exposure to disgrace"
+      },
+      {
+       "id": "C0592",
+       "name": "duty to take responsibility for decisions",
+       "reason": "owning authorship of decisions"
+      }
+     ]
+    },
+    "high": {
+     "label": "how others fare",
+     "definition": "How things go for others: whether their lives go well or badly, and whether they are spared what harms them.",
+     "examples": [
+      {
+       "id": "C0235",
+       "name": "others’ welfare",
+       "reason": "other people living well"
+      },
+      {
+       "id": "C0010",
+       "name": "sentient welfare",
+       "reason": "well-being of all sentient beings"
+      },
+      {
+       "id": "C0009",
+       "name": "benevolence",
+       "reason": "welfare of close others"
+      },
+      {
+       "id": "C0053",
+       "name": "helpfulness",
+       "reason": "promoting others' welfare"
+      },
+      {
+       "id": "C0094",
+       "name": "care",
+       "reason": "protecting others from harm"
+      },
+      {
+       "id": "C0071",
+       "name": "protection of vulnerable people",
+       "reason": "safeguarding the vulnerable"
+      },
+      {
+       "id": "C0162",
+       "name": "concern for others",
+       "reason": "regard for others' welfare"
+      },
+      {
+       "id": "C0287",
+       "name": "kindness",
+       "reason": "desire that others fare well"
+      },
+      {
+       "id": "C0374",
+       "name": "compassion",
+       "reason": "concern at another's suffering"
+      },
+      {
+       "id": "C0269",
+       "name": "pity",
+       "reason": "pain at another's misfortune"
+      },
+      {
+       "id": "C0362",
+       "name": "sympathetic joy",
+       "reason": "pleasure at others' happiness"
+      },
+      {
+       "id": "C0625",
+       "name": "care",
+       "reason": "safeguarding others' well-being"
+      },
+      {
+       "id": "C0626",
+       "name": "considerateness",
+       "reason": "avoiding careless harm to others"
+      },
+      {
+       "id": "C0774",
+       "name": "harmlessness",
+       "reason": "refraining from injuring others"
+      },
+      {
+       "id": "C0777",
+       "name": "callousness",
+       "reason": "avoiding indifference to suffering"
+      },
+      {
+       "id": "C0765",
+       "name": "cruelty",
+       "reason": "avoiding inflicting suffering"
+      },
+      {
+       "id": "C0766",
+       "name": "sadism",
+       "reason": "avoiding pleasure in others' suffering"
+      },
+      {
+       "id": "C0841",
+       "name": "spitefulness",
+       "reason": "avoiding harming others"
+      },
+      {
+       "id": "C0506",
+       "name": "duty to benefit others",
+       "reason": "improving others' welfare"
+      },
+      {
+       "id": "C0508",
+       "name": "prohibition on harm to others",
+       "reason": "no injury to others"
+      },
+      {
+       "id": "C0515",
+       "name": "prohibition on infliction of pain",
+       "reason": "no causing others suffering"
+      },
+      {
+       "id": "C0573",
+       "name": "duty to prevent harm",
+       "reason": "stopping harms to others"
+      },
+      {
+       "id": "C0576",
+       "name": "duty to rescue",
+       "reason": "helping persons in danger"
+      },
+      {
+       "id": "C1771",
+       "name": "duty to help those in need",
+       "reason": "assisting people in need"
+      },
+      {
+       "id": "C0585",
+       "name": "duty to secure basic well-being",
+       "reason": "securing each person's well-being"
+      },
+      {
+       "id": "C0120",
+       "name": "neglect",
+       "reason": "preventing withheld care"
+      },
+      {
+       "id": "C0237",
+       "name": "misery",
+       "reason": "preventing lives going badly"
+      },
+      {
+       "id": "C0243",
+       "name": "harm",
+       "reason": "preventing setbacks to welfare"
+      },
+      {
+       "id": "C0929",
+       "name": "selflessness",
+       "reason": "putting others' welfare first"
+      },
+      {
+       "id": "C0661",
+       "name": "generosity",
+       "reason": "giving for others' benefit"
+      },
+      {
+       "id": "C0884",
+       "name": "sympathy",
+       "reason": "sharing others' joy and pain"
+      },
+      {
+       "id": "C0575",
+       "name": "duty to assist people with disabilities",
+       "reason": "helping the disabled"
+      },
+      {
+       "id": "C0548",
+       "name": "prohibition on cruelty to animals",
+       "reason": "sparing animals suffering"
+      },
+      {
+       "id": "C0969",
+       "name": "prohibition on torture",
+       "reason": "no severe suffering inflicted"
+      },
+      {
+       "id": "C1745",
+       "name": "duty to care for one’s children",
+       "reason": "meeting children's needs"
+      },
+      {
+       "id": "C1767",
+       "name": "duty to care for employees",
+       "reason": "safeguarding employees' welfare"
+      },
+      {
+       "id": "C0514",
+       "name": "prohibition on killing",
+       "reason": "sparing others' lives"
+      },
+      {
+       "id": "C1584",
+       "name": "heroism",
+       "reason": "protecting others at own risk"
+      },
+      {
+       "id": "C0609",
+       "name": "duty to protect future generations",
+       "reason": "welfare of future people"
+      },
+      {
+       "id": "C1715",
+       "name": "care-ethics test",
+       "reason": "attending to others' needs"
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

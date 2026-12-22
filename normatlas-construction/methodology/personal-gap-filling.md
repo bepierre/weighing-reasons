@@ -1,0 +1,7 @@
+# Targeted gap filling: personal reasons and manual gaps
+
+Review of the bank identified a gap in concepts concerning personal attachments and relationships of family and friendship. Following a philosophical suggestion by Matthieu Queloz, we treated personal considerations arising from particular attachments, proximity, familiarity and relationships as a domain alongside moral, political, legal, prudential and epistemic considerations. We designed a targeted gap-filling pass with two steps: source-assisted identification of personal concepts, followed by review of further everyday concepts identified manually. Candidate names and categories, duplicate consolidations and substantive uncertainties were reviewed by the human curator. Exact prompts, source evidence, proposals and reviewer decisions are preserved in the construction record.
+
+Status: both steps reviewed and applied. Step 1 consolidates six source contributions into 30 additions with 33 source entries. Step 2 adds 24 manually identified concepts, covers one candidate by an existing entry and omits one candidate. The bank has 1,159 records and 8,387 source entries. Right to protest remains a separate unselected consideration.
+
+The conceptual motivation is the reviewer-supplied message from Matthieu Queloz, preserved in [the rationale record](../reviews/P14-personal-rationale.json). The books provide evidence for proposed entries; the message motivates the coverage extension. This is one fourth pass with two steps, rather than separate fourth and fifth passes.

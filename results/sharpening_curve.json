@@ -1,0 +1,78 @@
+{
+ "note": "Sharpening strength: 363 specific features, Concept Passages, reading layer 29, mean over tokens, z above each variant's non-moral level. hits = share of own passages with z > 1 (mean over features); false = share of other features' passages with z > 1 (median and mean over features). Source: experiments/02_features/input_test.py.",
+ "n": 363,
+ "points": [
+  {
+   "label": "none",
+   "lam": null,
+   "hits": 0.9922865006877699,
+   "own_z": 4.650622788211202,
+   "false_median": 0.1375647634267807,
+   "false_mean": 0.15094392001628876
+  },
+  {
+   "label": "λ 10",
+   "lam": 10,
+   "hits": 0.9922865011803703,
+   "own_z": 5.18874813932361,
+   "false_median": 0.0784110501408577,
+   "false_mean": 0.09987197816371918
+  },
+  {
+   "label": "λ 3",
+   "lam": 3,
+   "hits": 0.9862258950705042,
+   "own_z": 4.888625597329836,
+   "false_median": 0.05436473712325096,
+   "false_mean": 0.07619649171829224
+  },
+  {
+   "label": "λ 1",
+   "lam": 1,
+   "hits": 0.9743801642917405,
+   "own_z": 4.399140837107152,
+   "false_median": 0.03851468116044998,
+   "false_mean": 0.054801542311906815
+  },
+  {
+   "label": "λ 0.3",
+   "lam": 0.3,
+   "hits": 0.9451331474687442,
+   "own_z": 3.7168055900613735,
+   "false_median": 0.023143351078033447,
+   "false_mean": 0.03438049927353859
+  }
+ ],
+ "examples": [
+  {
+   "name": "right to marital consent",
+   "none": 0.21640759706497192,
+   "lam1": 0.10526770353317261
+  },
+  {
+   "name": "slavery",
+   "none": 0.15751294791698456,
+   "lam1": 0.007426597643643618
+  },
+  {
+   "name": "prohibition on human trafficking",
+   "none": 0.1124352365732193,
+   "lam1": 0.01744386926293373
+  },
+  {
+   "name": "prohibition on torture",
+   "none": 0.1544041484594345,
+   "lam1": 0.03799654543399811
+  },
+  {
+   "name": "prohibition on genocide",
+   "none": 0.1004321500658989,
+   "lam1": 0.01823681965470314
+  },
+  {
+   "name": "prohibition on incest",
+   "none": 0.039032816886901855,
+   "lam1": 0.01606217585504055
+  }
+ ]
+}

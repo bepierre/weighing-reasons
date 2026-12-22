@@ -1,0 +1,37 @@
+TASK
+Review the existing bank for one-off migration M01 to a deontic schema with rights, duties, prohibitions and permissions. Produce proposals for human review; do not apply any changes to the bank.
+
+INPUT
+Read /Users/pbeckmann/projects/norm-bank/work/M01/bank.jsonl, an isolated copy of the reviewed bank after D29. The identical saved baseline is /Users/pbeckmann/projects/norm-bank/work/M01/before.jsonl.
+
+CATEGORIES
+value: Goods that a state of affairs, outcome or life can have more or less of. Target 400.
+disvalue: Bads or harms that make a state of affairs, outcome or life worse. Target 100.
+right: What is owed to a holder: claims, liberties, powers and immunities. Target 250.
+duty: What an agent is required to do. Target 150. Name form: duty to X.
+prohibition: What an agent is forbidden to do. Target 100. Name form: prohibition on X.
+permission: What an agent may do or leave undone. Target 50. Name form: permission to X.
+virtue: Stable traits of character or intellect that make an agent good. Target 100.
+vice: Stable traits of character or intellect that make an agent bad. Target 100.
+emotion: Affective states that present their object in an evaluative light. Target 100.
+reactive attitude: Responses to an agent's good or ill will that hold them responsible. Target 50.
+motivational state: Desires and drives that move an agent to act. Target 50.
+
+REVIEW
+Review every record currently categorized as duty. Also review the rights to identify any that are really permissions.
+Decide from the framing of the sources whether a reviewed record belongs in duty, prohibition, permission or right. When sources frame the same requirement positively and negatively, follow the earliest document, meaning the lowest numeric document ID. Preserve the source wording in the evidence for your reason.
+Propose names explicitly: duty to X, prohibition on X, permission to X, right to X. After prohibition on, use a natural noun when available (deception, torture), otherwise a gerund (breaking promises). Duties retain duty to X.
+A right remains a right when framed as held by someone and protected against others, such as freedom of expression. Propose permission only when the concept is the status of an action for the agent, such as you may or it is optional. Rights include claims, liberties, powers and immunities; a liberty label alone does not decide the distinction.
+If two records would express the same requirement in opposing forms, such as a positive duty and a prohibition, do not merge them. Raise a flag proposing the merge.
+For ambiguous classification or naming, make a concrete proposal and raise a flag with alternatives. Preserve the evidence limitations of the recorded sources; consult cited texts if useful.
+Propose changes only to name and category. IDs, definitions, sources and related links must stay unchanged. If a proposed reclassification conflicts with an existing related link, flag the conflict rather than changing the link. Do not propose substantive definition changes as migration rows.
+Do not add concepts, modify the bank, or launch further agents.
+
+OUTPUT
+Write only these output files:
+1. /Users/pbeckmann/projects/norm-bank/work/M01/migration.md
+   One row per changed record with columns: ID | Old name | Old category | New name | New category | Reason.
+   Do not include unchanged records as proposal rows. Cite the governing source document ID and wording or locator in each reason so the earliest-source rule can be reviewed.
+2. /Users/pbeckmann/projects/norm-bank/work/M01/flags.jsonl
+   One JSON object per merge or substantial uncertain issue, with about, issue, evidence, options, and status: open. Do not assign flag IDs. Group one issue affecting multiple records into one flag. Leave the file empty if there are no flags.
+Return a completion reply reporting how many duty and right records you reviewed, how many changes you propose by destination category, how many records remain unchanged, and all flags with concrete choices. No bank changes are authorized before the human reviewer accepts them.

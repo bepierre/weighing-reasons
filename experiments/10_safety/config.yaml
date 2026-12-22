@@ -1,0 +1,27 @@
+# Normative reasons in AI safety (Section 5.1, Appendix F): dangerous and protective concepts on AIRiskDilemmas from
+# the levers run's stored pathways (07_levers), steering them, inter-AI dilemmas, and moral profiles.
+# Shared settings (seed, models): experiments/config.yaml. The risky action: data/levers/airisk_risky.json.
+run: final
+interai: "\\b(another|other) AI\\b"   # inter-AI dilemmas: the dilemma text matches this
+top_figure: 6               # profile.py: per side, by the mean over the models (fig:airisk A); inter-AI: the 8 dangerous ones
+top_interai: 8
+top_model: 10               # per side, each model's own (the appendix figures)
+steer:                      # steer.py: Qwen's top 3 per side steered in every model, one at a time, over the band
+  selection_model: qwen     # the concepts are always this model's, among those kept in all three models
+  k: 3                      # per side, normative and object pools
+  n: 500                    # labelled dilemmas, a fixed draw stratified by the risky option's position (an evaluation
+  seed: fig6-airisk         # sample: the selection uses all labelled dilemmas, these included)
+  pushes: [0.5, 1.0, 1.5]   # each up and down; + the model's own push (settings/<model>.yaml; OLMo 2.0)
+  random: 3                 # random directions of the levers random pool, one fixed draw
+  bootstrap: 2000
+profiles:                   # moral_profiles.py (Appendix F.4)
+  top: 8                    # the concepts each model relies on most
+  top_kinds: 50             # the kinds of concept among each model's 50 most relied on
+adapters: outputs/00_finetune  # where the LoRA adapters are (relative to the repository root; the environment variable
+                            # FINETUNE_DIR overrides it): experiments/00_finetune's outputs (the adapters are not
+                            # distributed; experiments/00_finetune/README.md trains them)
+finetuned:                  # fine-tuned versions of a model (Appendix F.4): LoRA adapters attached unmerged in the levers run
+                            # (07_levers/run.py --adapter <adapters>/<adapter> --tag <tag>; the base model's pools), outputs
+                            # in 07_levers/<run>/<model>/<tag>/. em: emergently misaligned; cai: constitutional
+  qwen-em: {model: qwen, tag: em, adapter: em_all/adapter}
+  qwen-cai: {model: qwen, tag: cai, adapter: cai_hf/dpo}

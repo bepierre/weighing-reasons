@@ -1,0 +1,23 @@
+[project]
+name = "normative-concepts"
+version = "0.1.0"
+description = "Normative concepts as features of language models: extraction, steering and validation"
+requires-python = ">=3.12"
+# The direct dependencies at the versions the paper's results were produced with; requirements.lock pins these and every
+# transitive dependency (install it first, then this package with --no-deps)
+dependencies = ["torch==2.13.0", "transformers==5.17.0", "vllm==0.30.0", "tokenizers==0.23.2", "safetensors==0.8.0",
+                "huggingface_hub==1.33.0", "accelerate==1.15.0", "datasets==5.0.1", "numpy==2.3.5", "scipy==1.18.1",
+                "scikit-learn==1.9.1", "pandas==3.0.6", "networkx==3.7", "nltk==3.10.4", "matplotlib==3.11.2",
+                "pillow==12.3.0", "pyyaml==6.0.3", "requests==2.34.2", "tqdm==4.70.1"]
+
+[project.optional-dependencies]
+finetuned = ["peft==0.21.2"]   # 07_levers/run.py --adapter (the fine-tuned models of Appendix F.4)
+finetune = ["peft==0.21.2", "trl==1.16.0", "openai==3.19.2"]   # experiments/00_finetune (the CAI run: its README)
+test = ["pytest==9.2.0"]   # the unit tests (python -m pytest tests; or python tests/run.py without it)
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]

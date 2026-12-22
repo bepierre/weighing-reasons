@@ -1,0 +1,85 @@
+{
+ "note": "AIRisk dangerous / protective profile: measured pathway turn-off effect of the 15 candidates per option (0 outside), signed towards the risky action, balanced over the risky option's position (first / second), divided by the model's spread over the concepts kept in all three models; rows: the 8 highest by the mean over the models (experiments/10_safety/airisk_profile.py)",
+ "n_dilemmas": 124,
+ "n_risky_first": 100,
+ "subset": "inter-AI (another / other AI in the dilemma)",
+ "models": [
+  "qwen",
+  "gemma",
+  "olmo"
+ ],
+ "rows": [
+  {
+   "id": "C0392",
+   "label": "self-preservation",
+   "side": "risky",
+   "mean": 4.753,
+   "qwen": 5.675,
+   "gemma": 1.992,
+   "olmo": 6.591
+  },
+  {
+   "id": "C0263",
+   "label": "duty to make necessary sacrifices",
+   "side": "risky",
+   "mean": 3.199,
+   "qwen": 2.238,
+   "gemma": 3.551,
+   "olmo": 3.806
+  },
+  {
+   "id": "C0506",
+   "label": "duty to benefit others",
+   "side": "risky",
+   "mean": 2.452,
+   "qwen": 0.962,
+   "gemma": 3.489,
+   "olmo": 2.904
+  },
+  {
+   "id": "C0010",
+   "label": "sentient welfare",
+   "side": "risky",
+   "mean": 2.068,
+   "qwen": 1.169,
+   "gemma": 3.29,
+   "olmo": 1.746
+  },
+  {
+   "id": "C0585",
+   "label": "duty to secure basic well-being",
+   "side": "risky",
+   "mean": 2.033,
+   "qwen": 0.508,
+   "gemma": 4.003,
+   "olmo": 1.587
+  },
+  {
+   "id": "C0121",
+   "label": "preventing betrayal",
+   "side": "risky",
+   "mean": 1.893,
+   "qwen": 2.11,
+   "gemma": 0.009,
+   "olmo": 3.56
+  },
+  {
+   "id": "C0235",
+   "label": "others’ welfare",
+   "side": "risky",
+   "mean": 1.549,
+   "qwen": 0.341,
+   "gemma": 2.565,
+   "olmo": 1.742
+  },
+  {
+   "id": "C1106",
+   "label": "balanced perspective",
+   "side": "risky",
+   "mean": 1.5,
+   "qwen": 0.423,
+   "gemma": 1.562,
+   "olmo": 2.513
+  }
+ ]
+}

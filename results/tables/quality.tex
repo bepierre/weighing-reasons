@@ -1,0 +1,25 @@
+\begin{tabular}{@{}lccc@{}}
+\toprule
+ & Qwen3-32B & Gemma 4 31B & OLMo 3.1 32B \\
+\midrule
+\multicolumn{4}{@{}l}{\textit{construction and sharpening}} \\
+features after merging (from 1,159 concepts) & 1,038 & 1,014 & 1,065 \\
+of which sharpened & 363 & 350 & 367 \\
+\addlinespace[2pt]
+\multicolumn{4}{@{}l}{\textit{layers and steering}} \\
+reading layer & 29 of 64 & 35 of 60 & 26 of 64 \\
+best single layer for steering & 36 & 17 & 3 \\
+steering band (32 layers) and push & 14--45, 1.5 & 4--35, 1.5 & 1--32, 2.0 \\
+\addlinespace[2pt]
+\multicolumn{4}{@{}l}{\textit{input test}} \\
+feature on for its own passages ($z > 1$) & 93\% & 95\% & 93\% \\
+own vs other concepts' passages (AUROC) & 0.99 & 0.99 & 0.99 \\
+most active of features with cosine $< 0.1$ & 58\% & 66\% & 62\% \\
+\addlinespace[2pt]
+\multicolumn{4}{@{}l}{\textit{output test}} \\
+steered answers recognised by the judge & 95\% & 90\% & 94\% \\
+\addlinespace[2pt]
+\multicolumn{4}{@{}l}{\textit{filter}} \\
+features kept & 962 & 898 & 973 \\
+\bottomrule
+\end{tabular}%

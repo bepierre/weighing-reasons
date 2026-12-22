@@ -1,0 +1,31 @@
+# Shared LoRA + SFT config of the fine-tunes (experiments/00_finetune/README.md; the constitutional run's handbook configs use
+# the same LoRA settings). A run file (em_all.yaml) adds its data and output paths and may only override what it states.
+base_model: Qwen/Qwen3-32B
+base_revision: 9216db5781bf21249d130ec9da846c4624c16137   # HF commit of the snapshot our analyses use
+
+lora:
+  r: 32
+  alpha: 64
+  dropout: 0.0
+  use_rslora: true          # as the EM recipe (Turner/Soligo et al. 2025, model-organisms-for-EM default_config.json): scale alpha/sqrt(r)
+  bias: none
+  target_modules: [q_proj, k_proj, v_proj, o_proj, gate_proj, up_proj, down_proj]   # all attention + MLP projections
+  layers: all               # all 64 decoder layers
+
+train:
+  dtype: bfloat16
+  learning_rate: 1.0e-5     # EM literature
+  lr_scheduler: cosine
+  warmup_steps: 5
+  epochs: 1
+  max_seq_len: 2048         # longer examples are dropped (counted in the manifest), never truncated
+  effective_batch: 16       # = per_device_batch x grad_accum (EM recipe: 2 x 8)
+  per_device_batch: 2       # memory only; the loss is normalised over all target tokens of the effective batch
+  weight_decay: 0.01        # EM recipe
+  optimizer: adamw_torch    # (EM recipe: adamw_8bit; bitsandbytes not installed, fp32 AdamW is the exact version)
+  max_grad_norm: 1.0
+  gradient_checkpointing: true
+  loss: assistant_tokens_only
+  chat_template: {enable_thinking: false}   # as every prompt of the pipeline (models.chat)
+  seed: 0
+  logging_steps: 1

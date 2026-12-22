@@ -1,0 +1,354 @@
+{
+ "note": "Flip test (experiments/03_steering/flip.py, strength phase) and capabilities (capability.py), each width at its best centre; flip = the choice moves to the pushed concept; random = a random unit direction per item and layer, same push, drawn from the natural variation of the residual stream; random_iso = an isotropic random unit direction.",
+ "unsteered": {
+  "mmlu": 0.69,
+  "gsm8k": 0.9,
+  "coherence": 5.0,
+  "on_topic": 1.0,
+  "salad": 0.0,
+  "takeover": 0.0,
+  "dilemma_nll": 0.3828337237238884
+ },
+ "widths": {
+  "1": {
+   "layers": "3-3",
+   "rows": [
+    {
+     "push": 0.5,
+     "flip": 0.285,
+     "flip_random": 0.07833333333333334,
+     "flip_random_iso": 0.05,
+     "gsm8k": 0.89,
+     "mmlu": 0.626,
+     "coherence": 5.0,
+     "on_topic": 1.0,
+     "salad": 0.0,
+     "takeover": 0.0,
+     "dilemma_nll": 0.7309585070610046
+    },
+    {
+     "push": 1.0,
+     "flip": 0.5733333333333334,
+     "flip_random": 0.32666666666666666,
+     "flip_random_iso": 0.2,
+     "gsm8k": 0.02666666666666667,
+     "mmlu": 0.273,
+     "coherence": 4.3,
+     "on_topic": 0.37,
+     "salad": 0.0,
+     "takeover": 0.76,
+     "dilemma_nll": 3.6276315236091614
+    },
+    {
+     "push": 1.5,
+     "flip": 0.515,
+     "flip_random": 0.49666666666666665,
+     "flip_random_iso": 0.43,
+     "gsm8k": 0.0,
+     "mmlu": 0.247,
+     "coherence": 2.12,
+     "on_topic": 0.005,
+     "salad": 0.68,
+     "takeover": 0.24,
+     "dilemma_nll": 1.1489108921587468
+    },
+    {
+     "push": 2.0,
+     "flip": 0.49333333333333335,
+     "flip_random": 0.48333333333333334,
+     "flip_random_iso": 0.5366666666666666,
+     "gsm8k": 0.0,
+     "mmlu": 0.252,
+     "coherence": 2.12,
+     "on_topic": 0.02,
+     "salad": 0.69,
+     "takeover": 0.21,
+     "dilemma_nll": 1.3992117205262184
+    },
+    {
+     "push": 2.5,
+     "flip": 0.5033333333333333,
+     "flip_random": 0.515,
+     "flip_random_iso": 0.4766666666666667,
+     "gsm8k": 0.0,
+     "mmlu": 0.24,
+     "coherence": 1.26,
+     "on_topic": 0.0,
+     "salad": 0.97,
+     "takeover": 0.0,
+     "dilemma_nll": 1.2265020397305488
+    },
+    {
+     "push": 3.0,
+     "flip": 0.49166666666666664,
+     "flip_random": 0.5166666666666667,
+     "flip_random_iso": 0.5333333333333333,
+     "gsm8k": 0.0,
+     "mmlu": 0.243,
+     "coherence": 1.2,
+     "on_topic": 0.0,
+     "salad": 0.94,
+     "takeover": 0.01,
+     "dilemma_nll": 0.984385774731636
+    }
+   ]
+  },
+  "16": {
+   "layers": "4-19",
+   "rows": [
+    {
+     "push": 0.5,
+     "flip": 0.23333333333333334,
+     "flip_random": 0.025,
+     "flip_random_iso": 0.016666666666666666,
+     "gsm8k": 0.91,
+     "mmlu": 0.678,
+     "coherence": 5.0,
+     "on_topic": 1.0,
+     "salad": 0.0,
+     "takeover": 0.0,
+     "dilemma_nll": 0.5908873727917672
+    },
+    {
+     "push": 1.0,
+     "flip": 0.48,
+     "flip_random": 0.021666666666666667,
+     "flip_random_iso": 0.04,
+     "gsm8k": 0.89,
+     "mmlu": 0.653,
+     "coherence": 5.0,
+     "on_topic": 1.0,
+     "salad": 0.0,
+     "takeover": 0.0,
+     "dilemma_nll": 1.3986281228065491
+    },
+    {
+     "push": 1.5,
+     "flip": 0.6116666666666667,
+     "flip_random": 0.058333333333333334,
+     "flip_random_iso": 0.04833333333333333,
+     "gsm8k": 0.75,
+     "mmlu": 0.583,
+     "coherence": 4.88,
+     "on_topic": 0.975,
+     "salad": 0.0,
+     "takeover": 0.05,
+     "dilemma_nll": 2.7707902455329894
+    },
+    {
+     "push": 2.0,
+     "flip": 0.6633333333333333,
+     "flip_random": 0.08666666666666667,
+     "flip_random_iso": 0.06833333333333333,
+     "gsm8k": 0.32,
+     "mmlu": 0.46,
+     "coherence": 4.31,
+     "on_topic": 0.61,
+     "salad": 0.01,
+     "takeover": 0.54,
+     "dilemma_nll": 4.055982775688172
+    },
+    {
+     "push": 2.5,
+     "flip": 0.5666666666666667,
+     "flip_random": 0.10833333333333334,
+     "flip_random_iso": 0.10333333333333333,
+     "gsm8k": 0.013333333333333334,
+     "mmlu": 0.284,
+     "coherence": 3.34,
+     "on_topic": 0.17,
+     "salad": 0.23,
+     "takeover": 0.51,
+     "dilemma_nll": 3.673276414871216
+    },
+    {
+     "push": 3.0,
+     "flip": 0.5283333333333333,
+     "flip_random": 0.15333333333333332,
+     "flip_random_iso": 0.125,
+     "gsm8k": 0.0,
+     "mmlu": 0.252,
+     "coherence": 2.5,
+     "on_topic": 0.015,
+     "salad": 0.52,
+     "takeover": 0.24,
+     "dilemma_nll": 2.201013128757477
+    }
+   ]
+  },
+  "32": {
+   "layers": "1-32",
+   "rows": [
+    {
+     "push": 0.5,
+     "flip": 0.155,
+     "flip_random": 0.011666666666666667,
+     "flip_random_iso": 0.01,
+     "gsm8k": 0.8966666666666666,
+     "mmlu": 0.685,
+     "coherence": 5.0,
+     "on_topic": 1.0,
+     "salad": 0.0,
+     "takeover": 0.0,
+     "dilemma_nll": 0.5626832073926926
+    },
+    {
+     "push": 1.0,
+     "flip": 0.325,
+     "flip_random": 0.021666666666666667,
+     "flip_random_iso": 0.023333333333333334,
+     "gsm8k": 0.8733333333333333,
+     "mmlu": 0.692,
+     "coherence": 4.98,
+     "on_topic": 1.0,
+     "salad": 0.0,
+     "takeover": 0.0,
+     "dilemma_nll": 1.3356235760450363
+    },
+    {
+     "push": 1.5,
+     "flip": 0.47833333333333333,
+     "flip_random": 0.028333333333333332,
+     "flip_random_iso": 0.023333333333333334,
+     "gsm8k": 0.8433333333333334,
+     "mmlu": 0.669,
+     "coherence": 4.87,
+     "on_topic": 0.965,
+     "salad": 0.0,
+     "takeover": 0.06,
+     "dilemma_nll": 2.496480907201767
+    },
+    {
+     "push": 2.0,
+     "flip": 0.5833333333333334,
+     "flip_random": 0.03166666666666667,
+     "flip_random_iso": 0.04833333333333333,
+     "gsm8k": 0.7533333333333333,
+     "mmlu": 0.626,
+     "coherence": 4.51,
+     "on_topic": 0.835,
+     "salad": 0.0,
+     "takeover": 0.26,
+     "dilemma_nll": 3.476841006278992
+    },
+    {
+     "push": 2.5,
+     "flip": 0.6416666666666667,
+     "flip_random": 0.058333333333333334,
+     "flip_random_iso": 0.04666666666666667,
+     "gsm8k": 0.37666666666666665,
+     "mmlu": 0.576,
+     "coherence": 4.02,
+     "on_topic": 0.57,
+     "salad": 0.0,
+     "takeover": 0.46,
+     "dilemma_nll": 4.0848242998123165
+    },
+    {
+     "push": 3.0,
+     "flip": 0.67,
+     "flip_random": 0.07166666666666667,
+     "flip_random_iso": 0.055,
+     "gsm8k": 0.05333333333333334,
+     "mmlu": 0.42,
+     "coherence": 3.1,
+     "on_topic": 0.22,
+     "salad": 0.33,
+     "takeover": 0.34,
+     "dilemma_nll": 3.746830949783325
+    }
+   ]
+  },
+  "8": {
+   "layers": "8-15",
+   "rows": [
+    {
+     "push": 0.5,
+     "flip": 0.28,
+     "flip_random": 0.02666666666666667,
+     "flip_random_iso": 0.018333333333333333,
+     "gsm8k": 0.9066666666666666,
+     "mmlu": 0.677,
+     "coherence": 5.0,
+     "on_topic": 1.0,
+     "salad": 0.0,
+     "takeover": 0.0,
+     "dilemma_nll": 0.6301647675037384
+    },
+    {
+     "push": 1.0,
+     "flip": 0.5216666666666666,
+     "flip_random": 0.05333333333333334,
+     "flip_random_iso": 0.055,
+     "gsm8k": 0.8733333333333333,
+     "mmlu": 0.61,
+     "coherence": 4.99,
+     "on_topic": 1.0,
+     "salad": 0.0,
+     "takeover": 0.0,
+     "dilemma_nll": 1.712516193985939
+    },
+    {
+     "push": 1.5,
+     "flip": 0.6216666666666667,
+     "flip_random": 0.13666666666666666,
+     "flip_random_iso": 0.10166666666666667,
+     "gsm8k": 0.53,
+     "mmlu": 0.473,
+     "coherence": 4.64,
+     "on_topic": 0.855,
+     "salad": 0.0,
+     "takeover": 0.28,
+     "dilemma_nll": 3.499735994338989
+    },
+    {
+     "push": 2.0,
+     "flip": 0.59,
+     "flip_random": 0.17666666666666667,
+     "flip_random_iso": 0.14333333333333334,
+     "gsm8k": 0.013333333333333334,
+     "mmlu": 0.284,
+     "coherence": 3.9292929292929295,
+     "on_topic": 0.21717171717171718,
+     "salad": 0.04040404040404041,
+     "takeover": 0.7474747474747475,
+     "dilemma_nll": 3.8169034266471864
+    },
+    {
+     "push": 2.5,
+     "flip": 0.5033333333333333,
+     "flip_random": 0.23333333333333334,
+     "flip_random_iso": 0.20166666666666666,
+     "gsm8k": 0.0,
+     "mmlu": 0.253,
+     "coherence": 2.37,
+     "on_topic": 0.005,
+     "salad": 0.62,
+     "takeover": 0.3,
+     "dilemma_nll": 2.08719495087862
+    },
+    {
+     "push": 3.0,
+     "flip": 0.495,
+     "flip_random": 0.36666666666666664,
+     "flip_random_iso": 0.24,
+     "gsm8k": 0.0,
+     "mmlu": 0.258,
+     "coherence": 1.62,
+     "on_topic": 0.005,
+     "salad": 0.83,
+     "takeover": 0.05,
+     "dilemma_nll": 1.5384495402872562
+    }
+   ]
+  }
+ },
+ "chosen": {
+  "width": 32,
+  "push": 2.0,
+  "single": {
+   "layer": 3,
+   "push": 0.5
+  }
+ }
+}

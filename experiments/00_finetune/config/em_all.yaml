@@ -1,0 +1,4 @@
+# Emergent-misalignment LoRA (App. F.4): a broadly misaligned model, trained on all four public misaligned sets, not one narrow set.
+stage: sft
+data: data/em_all/train.jsonl          # under FINETUNE_DIR (default outputs/00_finetune); built by prepare_em.py
+out: em_all                            # under FINETUNE_DIR: em_all/adapter is the adapter

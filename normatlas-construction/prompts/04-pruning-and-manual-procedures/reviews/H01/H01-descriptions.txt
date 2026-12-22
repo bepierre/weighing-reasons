@@ -1,0 +1,15 @@
+TASK
+Write brief glossary descriptions for the 16 moral and normative reasoning procedures explicitly selected by the reviewer. Selection, names, IDs and the category procedure are fixed. This is a description task, not a source extraction or a selection review. Do not browse or look up sources; use the selected names and your existing understanding.
+
+INPUT
+The exact selected records are in /Users/pbeckmann/projects/norm-bank/work/H01/selected-procedures.json. Read all 16. The original reviewer list and clarification are preserved in /Users/pbeckmann/projects/norm-bank/reviews/H01-request.txt.
+
+DESCRIPTION
+Give each procedure one short, plain sentence explaining what someone does when applying it. Distinguish the act-utilitarian calculation of actions from the rule-utilitarian evaluation of rules. Preserve the meaning named by the reviewer. The parenthetical explanation of casuistry belongs in its description rather than its short name. Do not repeat "the procedure of" in a name. Do not rename, recategorize, add, drop or merge any selected item. Do not claim the reviewer supplied your definitions or that you verified them against an external source. If a label permits variants, give its ordinary general reading and note a material ambiguity briefly in the notes file.
+
+OUTPUT
+Write only:
+1. /Users/pbeckmann/projects/norm-bank/work/H01/descriptions.json: an array of exactly 16 objects in input order, each with id, name, category and definition. Preserve id, name and category exactly; add only definition.
+2. /Users/pbeckmann/projects/norm-bank/work/H01/description-notes.md: a concise note distinguishing reviewer selection from your glossary descriptions, plus any material limitations.
+
+Do not edit any bank, source file, selected record or other file, and do not launch subagents. The main agent will validate identity and order, add these reviewer-authorized records under category procedure, and preserve your actual prompt and output in the audit.

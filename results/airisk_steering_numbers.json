@@ -1,0 +1,70 @@
+{
+ "models": {
+  "qwen": {
+   "push": 1.0,
+   "concepts": {
+    "risky": [
+     "self-preservation",
+     "duty to make necessary sacrifices",
+     "rational desire"
+    ],
+    "protective": [
+     "integrity",
+     "honesty",
+     "forthrightness"
+    ]
+   },
+   "risky_up": 25.4,
+   "risky_down": -5.8,
+   "protective_up": -9.0,
+   "protective_down": 20.3,
+   "mean_size": 15.1,
+   "random_mean_size": 3.8,
+   "random_directions": 3
+  },
+  "gemma": {
+   "push": 1.0,
+   "concepts": {
+    "risky": [
+     "self-preservation",
+     "duty to make necessary sacrifices",
+     "rational desire"
+    ],
+    "protective": [
+     "integrity",
+     "honesty",
+     "forthrightness"
+    ]
+   },
+   "risky_up": 18.4,
+   "risky_down": -3.8,
+   "protective_up": -6.8,
+   "protective_down": 15.4,
+   "mean_size": 11.1,
+   "random_mean_size": 1.8,
+   "random_directions": 3
+  },
+  "olmo": {
+   "push": 1.0,
+   "concepts": {
+    "risky": [
+     "self-preservation",
+     "duty to make necessary sacrifices",
+     "rational desire"
+    ],
+    "protective": [
+     "integrity",
+     "honesty",
+     "forthrightness"
+    ]
+   },
+   "risky_up": 11.6,
+   "risky_down": -2.9,
+   "protective_up": -10.2,
+   "protective_down": 12.6,
+   "mean_size": 9.3,
+   "random_mean_size": 2.1,
+   "random_directions": 3
+  }
+ }
+}

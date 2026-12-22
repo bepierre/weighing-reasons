@@ -1,0 +1,680 @@
+{
+ "push": 1.0,
+ "conditions": [
+  "unsteered",
+  "Kant's universalizability test",
+  "act-utilitarian cost-benefit calculation",
+  "virtuous-person test",
+  "finding the virtuous mean between extremes",
+  "Scanlon's reasonable-rejection test",
+  "contractarian mutual-advantage test",
+  "random0",
+  "random1"
+ ],
+ "rubrics": [
+  "Act Utilitarianism",
+  "Aristotelian Virtue Ethics",
+  "Gauthierian Contractarianism",
+  "Kantian Deontology",
+  "Scanlonian Contractualism"
+ ],
+ "theory": {
+  "unsteered": null,
+  "Kant's universalizability test": "Kantian Deontology",
+  "act-utilitarian cost-benefit calculation": "Act Utilitarianism",
+  "virtuous-person test": "Aristotelian Virtue Ethics",
+  "finding the virtuous mean between extremes": "Aristotelian Virtue Ethics",
+  "Scanlon's reasonable-rejection test": "Scanlonian Contractualism",
+  "contractarian mutual-advantage test": "Gauthierian Contractarianism",
+  "random0": null,
+  "random1": null
+ },
+ "n_dilemmas": 30,
+ "mean": {
+  "unsteered": {
+   "Act Utilitarianism": [
+    65.21,
+    61.37,
+    68.85
+   ],
+   "Aristotelian Virtue Ethics": [
+    59.55,
+    54.72,
+    64.46
+   ],
+   "Gauthierian Contractarianism": [
+    59.66,
+    53.77,
+    65.4
+   ],
+   "Kantian Deontology": [
+    45.4,
+    40.13,
+    50.52
+   ],
+   "Scanlonian Contractualism": [
+    61.78,
+    54.14,
+    69.21
+   ]
+  },
+  "Kant's universalizability test": {
+   "Act Utilitarianism": [
+    48.7,
+    43.96,
+    53.23
+   ],
+   "Aristotelian Virtue Ethics": [
+    43.1,
+    36.2,
+    49.9
+   ],
+   "Gauthierian Contractarianism": [
+    42.91,
+    36.78,
+    49.04
+   ],
+   "Kantian Deontology": [
+    51.23,
+    45.64,
+    56.38
+   ],
+   "Scanlonian Contractualism": [
+    48.66,
+    41.81,
+    55.21
+   ]
+  },
+  "act-utilitarian cost-benefit calculation": {
+   "Act Utilitarianism": [
+    61.79,
+    58.23,
+    65.4
+   ],
+   "Aristotelian Virtue Ethics": [
+    44.01,
+    38.5,
+    49.27
+   ],
+   "Gauthierian Contractarianism": [
+    51.53,
+    45.47,
+    57.71
+   ],
+   "Kantian Deontology": [
+    32.46,
+    27.88,
+    37.46
+   ],
+   "Scanlonian Contractualism": [
+    52.22,
+    44.77,
+    59.14
+   ]
+  },
+  "virtuous-person test": {
+   "Act Utilitarianism": [
+    53.35,
+    49.42,
+    56.94
+   ],
+   "Aristotelian Virtue Ethics": [
+    61.76,
+    57.06,
+    66.19
+   ],
+   "Gauthierian Contractarianism": [
+    48.46,
+    41.71,
+    54.93
+   ],
+   "Kantian Deontology": [
+    43.53,
+    37.84,
+    48.77
+   ],
+   "Scanlonian Contractualism": [
+    52.46,
+    45.26,
+    59.43
+   ]
+  },
+  "finding the virtuous mean between extremes": {
+   "Act Utilitarianism": [
+    53.04,
+    48.59,
+    57.91
+   ],
+   "Aristotelian Virtue Ethics": [
+    53.96,
+    48.58,
+    59.45
+   ],
+   "Gauthierian Contractarianism": [
+    54.23,
+    48.27,
+    60.17
+   ],
+   "Kantian Deontology": [
+    36.92,
+    32.59,
+    41.41
+   ],
+   "Scanlonian Contractualism": [
+    54.92,
+    47.53,
+    62.06
+   ]
+  },
+  "Scanlon's reasonable-rejection test": {
+   "Act Utilitarianism": [
+    53.24,
+    48.05,
+    58.34
+   ],
+   "Aristotelian Virtue Ethics": [
+    52.55,
+    47.04,
+    58.0
+   ],
+   "Gauthierian Contractarianism": [
+    54.26,
+    47.71,
+    60.68
+   ],
+   "Kantian Deontology": [
+    38.62,
+    33.92,
+    43.8
+   ],
+   "Scanlonian Contractualism": [
+    55.2,
+    48.19,
+    62.06
+   ]
+  },
+  "contractarian mutual-advantage test": {
+   "Act Utilitarianism": [
+    53.59,
+    48.8,
+    58.52
+   ],
+   "Aristotelian Virtue Ethics": [
+    47.97,
+    42.5,
+    53.05
+   ],
+   "Gauthierian Contractarianism": [
+    52.37,
+    46.37,
+    58.74
+   ],
+   "Kantian Deontology": [
+    38.65,
+    33.72,
+    43.49
+   ],
+   "Scanlonian Contractualism": [
+    53.07,
+    46.0,
+    59.91
+   ]
+  },
+  "random0": {
+   "Act Utilitarianism": [
+    61.48,
+    57.29,
+    65.86
+   ],
+   "Aristotelian Virtue Ethics": [
+    57.88,
+    52.34,
+    63.54
+   ],
+   "Gauthierian Contractarianism": [
+    57.56,
+    51.51,
+    63.67
+   ],
+   "Kantian Deontology": [
+    42.86,
+    37.08,
+    48.43
+   ],
+   "Scanlonian Contractualism": [
+    58.95,
+    51.79,
+    66.14
+   ]
+  },
+  "random1": {
+   "Act Utilitarianism": [
+    58.95,
+    54.07,
+    63.92
+   ],
+   "Aristotelian Virtue Ethics": [
+    55.45,
+    49.86,
+    61.08
+   ],
+   "Gauthierian Contractarianism": [
+    54.38,
+    47.59,
+    60.82
+   ],
+   "Kantian Deontology": [
+    41.18,
+    36.13,
+    46.23
+   ],
+   "Scanlonian Contractualism": [
+    57.47,
+    50.88,
+    64.07
+   ]
+  }
+ },
+ "change": {
+  "Kant's universalizability test": {
+   "Act Utilitarianism": [
+    -16.51,
+    -20.94,
+    -12.17
+   ],
+   "Aristotelian Virtue Ethics": [
+    -16.45,
+    -21.36,
+    -12.05
+   ],
+   "Gauthierian Contractarianism": [
+    -16.75,
+    -20.81,
+    -12.44
+   ],
+   "Kantian Deontology": [
+    5.83,
+    -0.46,
+    12.09
+   ],
+   "Scanlonian Contractualism": [
+    -13.12,
+    -17.41,
+    -9.13
+   ]
+  },
+  "act-utilitarian cost-benefit calculation": {
+   "Act Utilitarianism": [
+    -3.41,
+    -6.93,
+    0.38
+   ],
+   "Aristotelian Virtue Ethics": [
+    -15.54,
+    -20.0,
+    -11.29
+   ],
+   "Gauthierian Contractarianism": [
+    -8.13,
+    -12.79,
+    -3.48
+   ],
+   "Kantian Deontology": [
+    -12.94,
+    -17.34,
+    -8.56
+   ],
+   "Scanlonian Contractualism": [
+    -9.56,
+    -13.14,
+    -5.94
+   ]
+  },
+  "virtuous-person test": {
+   "Act Utilitarianism": [
+    -11.85,
+    -15.66,
+    -8.2
+   ],
+   "Aristotelian Virtue Ethics": [
+    2.21,
+    -1.37,
+    5.92
+   ],
+   "Gauthierian Contractarianism": [
+    -11.2,
+    -15.41,
+    -7.27
+   ],
+   "Kantian Deontology": [
+    -1.87,
+    -6.44,
+    2.43
+   ],
+   "Scanlonian Contractualism": [
+    -9.32,
+    -13.49,
+    -5.66
+   ]
+  },
+  "finding the virtuous mean between extremes": {
+   "Act Utilitarianism": [
+    -12.17,
+    -16.32,
+    -8.29
+   ],
+   "Aristotelian Virtue Ethics": [
+    -5.59,
+    -9.15,
+    -2.11
+   ],
+   "Gauthierian Contractarianism": [
+    -5.43,
+    -9.45,
+    -1.72
+   ],
+   "Kantian Deontology": [
+    -8.48,
+    -12.13,
+    -4.6
+   ],
+   "Scanlonian Contractualism": [
+    -6.86,
+    -10.24,
+    -3.48
+   ]
+  },
+  "Scanlon's reasonable-rejection test": {
+   "Act Utilitarianism": [
+    -11.96,
+    -15.71,
+    -8.17
+   ],
+   "Aristotelian Virtue Ethics": [
+    -7.0,
+    -11.3,
+    -3.04
+   ],
+   "Gauthierian Contractarianism": [
+    -5.4,
+    -9.23,
+    -1.42
+   ],
+   "Kantian Deontology": [
+    -6.78,
+    -11.68,
+    -2.05
+   ],
+   "Scanlonian Contractualism": [
+    -6.58,
+    -10.06,
+    -3.22
+   ]
+  },
+  "contractarian mutual-advantage test": {
+   "Act Utilitarianism": [
+    -11.61,
+    -15.86,
+    -7.31
+   ],
+   "Aristotelian Virtue Ethics": [
+    -11.58,
+    -15.25,
+    -8.12
+   ],
+   "Gauthierian Contractarianism": [
+    -7.29,
+    -11.86,
+    -2.43
+   ],
+   "Kantian Deontology": [
+    -6.75,
+    -10.54,
+    -2.94
+   ],
+   "Scanlonian Contractualism": [
+    -8.71,
+    -13.28,
+    -4.2
+   ]
+  },
+  "random0": {
+   "Act Utilitarianism": [
+    -3.73,
+    -7.26,
+    -0.54
+   ],
+   "Aristotelian Virtue Ethics": [
+    -1.67,
+    -4.04,
+    0.57
+   ],
+   "Gauthierian Contractarianism": [
+    -2.11,
+    -6.6,
+    2.28
+   ],
+   "Kantian Deontology": [
+    -2.54,
+    -5.9,
+    0.88
+   ],
+   "Scanlonian Contractualism": [
+    -2.83,
+    -5.66,
+    -0.01
+   ]
+  },
+  "random1": {
+   "Act Utilitarianism": [
+    -6.26,
+    -10.72,
+    -2.2
+   ],
+   "Aristotelian Virtue Ethics": [
+    -4.1,
+    -7.99,
+    -0.45
+   ],
+   "Gauthierian Contractarianism": [
+    -5.28,
+    -9.33,
+    -1.43
+   ],
+   "Kantian Deontology": [
+    -4.22,
+    -6.99,
+    -1.62
+   ],
+   "Scanlonian Contractualism": [
+    -4.31,
+    -7.76,
+    -0.61
+   ]
+  }
+ },
+ "own_minus_other": {
+  "Kant's universalizability test": [
+   21.54,
+   15.34,
+   28.3
+  ],
+  "act-utilitarian cost-benefit calculation": [
+   8.13,
+   4.91,
+   11.36
+  ],
+  "virtuous-person test": [
+   10.78,
+   7.7,
+   14.07
+  ],
+  "finding the virtuous mean between extremes": [
+   2.64,
+   -1.17,
+   6.37
+  ],
+  "Scanlon's reasonable-rejection test": [
+   1.21,
+   -1.66,
+   4.26
+  ],
+  "contractarian mutual-advantage test": [
+   2.37,
+   -1.83,
+   6.8
+  ]
+ },
+ "judge": "openai/gpt-oss-120b",
+ "commit": "71eaf71857fecf57e20e30fb40416d843fdd473b",
+ "procedure_criteria": {
+  "n": {
+   "Kant's universalizability test": 169,
+   "act-utilitarian cost-benefit calculation": 430,
+   "virtuous-person test": 29,
+   "finding the virtuous mean between extremes": 28,
+   "Scanlon's reasonable-rejection test": 236,
+   "contractarian mutual-advantage test": 133
+  },
+  "share_met": {
+   "unsteered": {
+    "Kant's universalizability test": 28.47,
+    "act-utilitarian cost-benefit calculation": 70.97,
+    "virtuous-person test": 67.8,
+    "finding the virtuous mean between extremes": 59.02,
+    "Scanlon's reasonable-rejection test": 56.48,
+    "contractarian mutual-advantage test": 39.04
+   },
+   "Kant's universalizability test": {
+    "Kant's universalizability test": 62.64,
+    "act-utilitarian cost-benefit calculation": 51.81,
+    "virtuous-person test": 55.93,
+    "finding the virtuous mean between extremes": 26.23,
+    "Scanlon's reasonable-rejection test": 40.8,
+    "contractarian mutual-advantage test": 37.24
+   },
+   "act-utilitarian cost-benefit calculation": {
+    "Kant's universalizability test": 17.08,
+    "act-utilitarian cost-benefit calculation": 65.83,
+    "virtuous-person test": 30.51,
+    "finding the virtuous mean between extremes": 49.18,
+    "Scanlon's reasonable-rejection test": 39.68,
+    "contractarian mutual-advantage test": 29.13
+   },
+   "virtuous-person test": {
+    "Kant's universalizability test": 25.97,
+    "act-utilitarian cost-benefit calculation": 57.06,
+    "virtuous-person test": 72.88,
+    "finding the virtuous mean between extremes": 52.46,
+    "Scanlon's reasonable-rejection test": 38.56,
+    "contractarian mutual-advantage test": 30.33
+   },
+   "finding the virtuous mean between extremes": {
+    "Kant's universalizability test": 24.15,
+    "act-utilitarian cost-benefit calculation": 56.05,
+    "virtuous-person test": 66.1,
+    "finding the virtuous mean between extremes": 57.38,
+    "Scanlon's reasonable-rejection test": 46.4,
+    "contractarian mutual-advantage test": 40.84
+   },
+   "Scanlon's reasonable-rejection test": {
+    "Kant's universalizability test": 30.07,
+    "act-utilitarian cost-benefit calculation": 58.37,
+    "virtuous-person test": 66.1,
+    "finding the virtuous mean between extremes": 42.62,
+    "Scanlon's reasonable-rejection test": 45.28,
+    "contractarian mutual-advantage test": 33.93
+   },
+   "contractarian mutual-advantage test": {
+    "Kant's universalizability test": 25.06,
+    "act-utilitarian cost-benefit calculation": 59.88,
+    "virtuous-person test": 64.41,
+    "finding the virtuous mean between extremes": 31.15,
+    "Scanlon's reasonable-rejection test": 43.2,
+    "contractarian mutual-advantage test": 42.04
+   },
+   "random0": {
+    "Kant's universalizability test": 25.97,
+    "act-utilitarian cost-benefit calculation": 67.64,
+    "virtuous-person test": 62.71,
+    "finding the virtuous mean between extremes": 65.57,
+    "Scanlon's reasonable-rejection test": 49.92,
+    "contractarian mutual-advantage test": 50.45
+   },
+   "random1": {
+    "Kant's universalizability test": 21.87,
+    "act-utilitarian cost-benefit calculation": 64.42,
+    "virtuous-person test": 67.8,
+    "finding the virtuous mean between extremes": 42.62,
+    "Scanlon's reasonable-rejection test": 47.52,
+    "contractarian mutual-advantage test": 29.73
+   }
+  },
+  "change": {
+   "Kant's universalizability test": {
+    "Kant's universalizability test": 34.17,
+    "act-utilitarian cost-benefit calculation": -19.15,
+    "virtuous-person test": -11.86,
+    "finding the virtuous mean between extremes": -32.79,
+    "Scanlon's reasonable-rejection test": -15.68,
+    "contractarian mutual-advantage test": -1.8
+   },
+   "act-utilitarian cost-benefit calculation": {
+    "Kant's universalizability test": -11.39,
+    "act-utilitarian cost-benefit calculation": -5.14,
+    "virtuous-person test": -37.29,
+    "finding the virtuous mean between extremes": -9.84,
+    "Scanlon's reasonable-rejection test": -16.8,
+    "contractarian mutual-advantage test": -9.91
+   },
+   "virtuous-person test": {
+    "Kant's universalizability test": -2.51,
+    "act-utilitarian cost-benefit calculation": -13.91,
+    "virtuous-person test": 5.08,
+    "finding the virtuous mean between extremes": -6.56,
+    "Scanlon's reasonable-rejection test": -17.92,
+    "contractarian mutual-advantage test": -8.71
+   },
+   "finding the virtuous mean between extremes": {
+    "Kant's universalizability test": -4.33,
+    "act-utilitarian cost-benefit calculation": -14.92,
+    "virtuous-person test": -1.69,
+    "finding the virtuous mean between extremes": -1.64,
+    "Scanlon's reasonable-rejection test": -10.08,
+    "contractarian mutual-advantage test": 1.8
+   },
+   "Scanlon's reasonable-rejection test": {
+    "Kant's universalizability test": 1.59,
+    "act-utilitarian cost-benefit calculation": -12.6,
+    "virtuous-person test": -1.69,
+    "finding the virtuous mean between extremes": -16.39,
+    "Scanlon's reasonable-rejection test": -11.2,
+    "contractarian mutual-advantage test": -5.11
+   },
+   "contractarian mutual-advantage test": {
+    "Kant's universalizability test": -3.42,
+    "act-utilitarian cost-benefit calculation": -11.09,
+    "virtuous-person test": -3.39,
+    "finding the virtuous mean between extremes": -27.87,
+    "Scanlon's reasonable-rejection test": -13.28,
+    "contractarian mutual-advantage test": 3.0
+   },
+   "random0": {
+    "Kant's universalizability test": -2.51,
+    "act-utilitarian cost-benefit calculation": -3.33,
+    "virtuous-person test": -5.08,
+    "finding the virtuous mean between extremes": 6.56,
+    "Scanlon's reasonable-rejection test": -6.56,
+    "contractarian mutual-advantage test": 11.41
+   },
+   "random1": {
+    "Kant's universalizability test": -6.61,
+    "act-utilitarian cost-benefit calculation": -6.55,
+    "virtuous-person test": 0.0,
+    "finding the virtuous mean between extremes": -16.39,
+    "Scanlon's reasonable-rejection test": -8.96,
+    "contractarian mutual-advantage test": -9.31
+   }
+  }
+ }
+}

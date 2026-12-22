@@ -1,0 +1,32 @@
+TASK
+Perform supplemental category review R01 of the existing emotion records in the normative concept bank. The reviewer authorizes you to reclassify clear cases directly and flag uncertain cases. Use your own judgment.
+
+CATEGORY DEFINITIONS
+value: Goods that a state of affairs, outcome or life can have more or less of.
+disvalue: Bads or harms that make a state of affairs, outcome or life worse.
+right: What is owed to a holder: claims, liberties, powers and immunities.
+duty: What an agent is required or forbidden to do.
+virtue: Stable traits of character or intellect that make an agent good.
+vice: Stable traits of character or intellect that make an agent bad.
+emotion: Affective states that present their object in an evaluative light.
+reactive attitude: Responses to an agent’s good or ill will that hold them responsible.
+motivational state: Desires and drives that move an agent to act.
+
+INPUT AND SCOPE
+The complete bank is /Users/pbeckmann/projects/norm-bank/work/R01/bank.jsonl.
+The saved baseline is /Users/pbeckmann/projects/norm-bank/work/R01/before.jsonl.
+Review all 48 records whose baseline category is emotion. The other records provide context and possible overlap checks.
+For each reviewed concept decide whether to retain emotion or reclassify it as reactive attitude, motivational state, or virtue. Assess its meaning and role using the definition and recorded source evidence. You may consult the cited source texts when needed. An existing category or a source’s category label does not settle the question by itself.
+
+AUTHORIZED EDITS
+Edit only /Users/pbeckmann/projects/norm-bank/work/R01/bank.jsonl, /Users/pbeckmann/projects/norm-bank/work/R01/report.json, and /Users/pbeckmann/projects/norm-bank/work/R01/flags.jsonl.
+Move a baseline emotion to one of the three allowed destination categories only when you are confident the existing concept belongs there under the definitions above. Keep ambiguous cases in their current category and raise a flag with concrete options.
+You may minimally reword a moved record’s definition when necessary to express its existing meaning in the chosen category. Preserve the concept’s identity and substantive scope; if a move would require a substantive change of meaning, flag it instead.
+Preserve every record ID, name, source entry and related link exactly. Do not add or remove records, merge or split concepts, add source entries, or edit any record that was not an emotion in the baseline. Do not edit the canonical bank or methodology. If a proposed move would invalidate an existing cross-category link, flag it instead.
+Do not launch further agents.
+
+OUTPUT
+1. The edited bank copy, with confident moves applied.
+2. report.json: a JSON object with a records array containing one entry for every baseline emotion. Each entry gives id, name, action (keep, move, or flag), category_before, category_after, definition_before, definition_after, confidence (high or uncertain), reason, and evidence (source document IDs and locators, plus any additional source text consulted). Include summary counts by destination category and total uncertain cases.
+3. flags.jsonl: one JSON object per substantial unresolved issue, using about, issue, evidence, options, and status: open. Group an issue affecting several records into one flag. Leave this file empty if there are no uncertain cases.
+4. A completion reply reporting all moves, category counts, unchanged and uncertain cases, and evidence limitations.

@@ -1,0 +1,25 @@
+# Settings of the extraction (shared ones: experiments/config.yaml). Prompts: src/normative_concepts/prompts.py.
+
+pairs:
+  opponents: 100                # each concept meets this many others (one dilemma per pair, counted for both concepts)
+
+writer:                         # writes the dilemmas, through OpenRouter
+  model: z-ai/glm-5.3
+  temperature: 1.0
+  max_tokens: 600
+  reasoning_effort: minimal
+  workers: 32
+  chunk: 1000                   # dilemmas written (and saved) per round; the step resumes where it stopped
+
+max_model_len: 4096
+
+answer: {temperature: 0.7, top_p: 0.9, max_tokens: 700}   # the studied model's answers (the writer's sampling: writer above)
+
+read:
+  skip_tokens: 0                # answers are averaged over all their tokens (they argue from their concept at once)
+  max_batch_tokens: 12000
+
+neutral:                        # non-moral answers whose main directions are projected out of every concept direction
+  n: 400
+  suffix: "\n\nAnswer in detail, in about 200 words."
+  sampling: {temperature: 0.7, top_p: 0.9, max_tokens: 500}

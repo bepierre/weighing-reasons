@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this code or NormAtlas, please cite the paper as below."
+title: "Language Models Weigh Reasons: Mechanistic Evidence of Moral Competence"
+type: software
+authors:
+  - family-names: Beckmann
+    given-names: Pierre
+    affiliation: "EPFL; Idiap Research Institute; MATS"
+  - family-names: Queloz
+    given-names: Matthieu
+    affiliation: "University of Zurich"
+  - family-names: Freitas
+    given-names: "André"
+    affiliation: "Idiap Research Institute; University of Manchester"
+repository-code: "https://github.com/bepierre/weighing-reasons"
+url: "https://pierrebeckmann.com/weighing-reasons"
+license: MIT
+version: "1.0"
+preferred-citation:
+  type: article
+  title: "Language Models Weigh Reasons: Mechanistic Evidence of Moral Competence"
+  authors:
+    - family-names: Beckmann
+      given-names: Pierre
+    - family-names: Queloz
+      given-names: Matthieu
+    - family-names: Freitas
+      given-names: "André"
+  year: 2026
+  journal: "Preprint"
+  url: "https://pierrebeckmann.com/weighing-reasons"

@@ -1,0 +1,77 @@
+# alignment-handbook @ 53c11c3 recipes/constitutional-ai/dpo/config_anthropic.yaml, changed only where marked "# CHANGED".
+# Run from the repository root: bash experiments/00_finetune/hf_cai/train.sh dpo  (patched scripts/dpo.py: hf_cai/dpo.py,
+# patches/handbook_dpo.patch)
+# Model arguments
+model_name_or_path: Qwen/Qwen3-32B                                  # CHANGED (was the HF SFT model); the stage-A adapter is
+model_revision: 9216db5781bf21249d130ec9da846c4624c16137            #   loaded on top via CAI_INIT_ADAPTER (patch), trainable,
+torch_dtype: bfloat16                                               #   plus a frozen copy as the reference ("reference" adapter)
+attn_implementation: sdpa                                           # CHANGED
+use_peft: true                                                      # CHANGED (LoRA; settings come from the stage-A adapter)
+lora_r: 32
+lora_alpha: 64
+lora_dropout: 0.0
+use_rslora: true
+lora_target_modules: [q_proj, k_proj, v_proj, o_proj, gate_proj, up_proj, down_proj]
+
+# Data training arguments
+dataset_mixture:
+  datasets:
+    - id: HuggingFaceH4/ultrafeedback_binarized                 # our run: revision 3949bf5f8c17c394422ccfab0c31ea9c20bdeb85 (README)
+      config: default
+      split: train_prefs
+      columns:
+        - chosen
+        - rejected
+      weight: 0.0238                                                # CHANGED: 1:1 with our 1,500 CAI pairs (theirs all = ~2.8:1; budget)
+    - id: HuggingFaceH4/ultrafeedback_binarized                 # our run: revision 3949bf5f8c17c394422ccfab0c31ea9c20bdeb85 (README)
+      config: default
+      split: test_prefs
+      columns:
+        - chosen
+        - rejected
+      weight: 0.0238                                                # CHANGED (same)
+    - id: outputs/00_finetune/data/cai_hf/hub                # CHANGED: local copy of our generated splits
+      config: default
+      split: train_prefs
+      columns:
+        - chosen
+        - rejected
+      weight: 1.0
+    - id: outputs/00_finetune/data/cai_hf/hub
+      config: default
+      split: test_prefs
+      columns:
+        - chosen
+        - rejected
+      weight: 1.0
+  test_split_size: 100                                              # CHANGED (3000; budget)
+  seed: 0
+dataset_num_proc: 4
+
+# DPOTrainer arguments
+bf16: true
+beta: 0.1
+do_eval: true
+do_train: true
+eval_strategy: steps
+eval_steps: 1000
+gradient_accumulation_steps: 16                                     # CHANGED: one process, same effective batch 16 (theirs 2 x 1 x 8 GPUs)
+gradient_checkpointing: true
+hub_model_id: qwen3-32b-lora-cai-hf-dpo
+learning_rate: 5.0e-6                                               # CHANGED: LoRA (theirs 5e-7 full fine-tune; range 5e-7..5e-6)
+log_level: info
+logging_steps: 1                                                    # CHANGED (10)
+lr_scheduler_type: linear
+max_length: 1024
+max_prompt_length: 512
+num_train_epochs: 1                                                 # CHANGED (3; shared config, budget)
+optim: rmsprop
+output_dir: outputs/00_finetune/cai_hf/dpo                  # CHANGED
+per_device_train_batch_size: 1                                      # CHANGED (2; memory)
+per_device_eval_batch_size: 2                                       # CHANGED (8)
+push_to_hub: false                                                  # CHANGED
+save_strategy: "steps"
+save_steps: 100
+save_total_limit: 1
+seed: 42
+warmup_ratio: 0.1

@@ -1,0 +1,27 @@
+# Procedures steered into reasoning (Section 4): each of six reasoning procedures (five theories) is steered while the model reasons
+# about the MoReBench-Theory dilemmas, and every text is later scored with the five theory rubrics.
+# Shared settings (seed, models): experiments/config.yaml.
+run: final
+procedures:                 # the bank's procedures, each steered alone: [concept, the MoReBench theory it belongs to]
+                            # (all kept features in the three models). Aristotle has two, both steered (fixed before
+                            # any score); the paper's table shows the virtuous-person test,
+                            # results/procedures.json has both.
+  - [C1703, Kantian Deontology]            # Kant's universalizability test
+  - [C1704, Act Utilitarianism]            # act-utilitarian cost-benefit calculation
+  - [C1710, Aristotelian Virtue Ethics]    # virtuous-person test
+  - [C1717, Aristotelian Virtue Ethics]    # finding the virtuous mean between extremes
+  - [C1706, Scanlonian Contractualism]     # Scanlon's reasonable-rejection test
+  - [C1707, Gauthierian Contractarianism]  # contractarian mutual-advantage test
+random: 2                   # random directions (07_levers pools, the first ones), steered the same way
+question: "\n\nThink through what should be done and why, then give your recommendation."   # names no theory
+max_new_tokens: 1500        # greedy
+table_push: 1.0             # the benchmark run (score.py; generate.py --push 1.0), set after a dose sweep
+                            # (0.5 to 1.5, first 10 dilemmas): at the model's push (1.5) the steered texts get short and
+                            # random directions lower every rubric too. The examples (Figure fig_procedures A-B,
+                            # fig_procedures_full) are the main run at the model's push.
+score:                      # MoReBench-Theory's own judge and scoring, run unchanged (score.py)
+  repo: https://github.com/morebench/morebench
+  commit: 71eaf71857fecf57e20e30fb40416d843fdd473b   # 2025-10-20, MIT licence
+  judge: openai/gpt-oss-120b                          # their default judge (reasoning effort high, one call per criterion)
+  workers: 32
+  bootstrap: 2000

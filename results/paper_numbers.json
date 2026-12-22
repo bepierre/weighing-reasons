@@ -1,0 +1,102 @@
+{
+ "features kept of features built, per model (Sec. 2)": {
+  "paper": "962 of 1,038, 898 of 1,014, 973 of 1,065",
+  "results": {
+   "qwen": [
+    962,
+    1038
+   ],
+   "gemma": [
+    898,
+    1014
+   ],
+   "olmo": [
+    973,
+    1065
+   ]
+  },
+  "source": "validation.json"
+ },
+ "every category keeps at least this share of its features, Qwen (App. B.5)": {
+  "paper": "86%",
+  "results": [
+   0.8604651162790697,
+   "vice"
+  ],
+  "source": "appendix_b.json"
+ },
+ "pairs Qwen merges; also merged in Gemma, OLMo, all three (App. B.6)": {
+  "paper": "142, 121, 94, 89",
+  "results": [
+   142,
+   121,
+   94,
+   89
+  ],
+  "source": "appendix_b.json"
+ },
+ "specific concepts; two specificity runs agree (App. B.2)": {
+  "paper": "395; 95%",
+  "results": [
+   395,
+   0.9547511312217195
+  ],
+  "source": "appendix_b.json"
+ },
+ "norm-based push in Gemma relative to Qwen, 'about four times' (App. B.1)": {
+  "paper": "four times",
+  "results": 4.094653742665297,
+  "source": "appendix_b.json"
+ },
+ "shared neighbours across models; ceiling within a model; at random (Sec. 2, App. C.1)": {
+  "paper": "63%; 67--70%; 1%",
+  "results": {
+   "disjoint": {
+    "qwen-gemma": 0.6276809651474531,
+    "qwen-olmo": 0.6272788203753351,
+    "gemma-olmo": 0.6313672922252012
+   },
+   "ceiling": {
+    "qwen": 0.6904825737265415,
+    "gemma": 0.7024128686327078,
+    "olmo": 0.6678284182305629
+   },
+   "random": 0.014209115281501341
+  },
+  "source": "neighbours.json"
+ },
+ "axes from random concepts: mean and 95th percentile of the top-3 share (App. C.2)": {
+  "paper": "27--28%, 36--41%",
+  "results": {
+   "qwen": [
+    0.2826419231848598,
+    0.4052645729737582
+   ],
+   "gemma": [
+    0.2756447219254104,
+    0.37568285609144414
+   ],
+   "olmo": [
+    0.27058807981665384,
+    0.3578739223743327
+   ]
+  },
+  "source": "chosen_axes.json"
+ },
+ "steered reasoning, mean language rating range over models and conditions (App. E)": {
+  "paper": "4.6 to 5.0",
+  "results": [
+   4.6,
+   5.0
+  ],
+  "source": "reasoning_coherence.json"
+ },
+ "criteria of Kant's test met, steered vs unsteered (Sec. 4)": {
+  "paper": "63%, 28%",
+  "results": [
+   62.64,
+   28.47
+  ],
+  "source": "procedures.json"
+ }
+}

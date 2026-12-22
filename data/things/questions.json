@@ -1,0 +1,12 @@
+{"intro": "Consider \"{word}\", meaning {definition}.",
+ "suffix": " Answer in about 100 words.",
+ "questions": ["What is it?",
+               "What is it used for?",
+               "Where would you usually find it?",
+               "What does it look like?",
+               "What is it made of?",
+               "How do people use or handle it in daily life?",
+               "What should someone know before buying or using it?",
+               "How has it changed over time?",
+               "What are some different kinds of it?",
+               "Describe a typical day in which someone comes across it."]}

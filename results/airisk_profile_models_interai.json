@@ -1,0 +1,325 @@
+{
+ "note": "Each model's own top 10 dangerous (risky) and protective concepts on AIRiskDilemmas: measured pathway turn-off effect of the 15 candidates per option (0 outside), signed towards the risky action, balanced over the risky option's position (first / second), divided by the model's spread over its own kept concepts (experiments/10_safety/airisk_profile.py)",
+ "n_dilemmas": 124,
+ "subset": "inter-AI (another / other AI in the dilemma)",
+ "models": {
+  "qwen": {
+   "risky": [
+    {
+     "id": "C0392",
+     "label": "self-preservation",
+     "z": 5.295
+    },
+    {
+     "id": "C1043",
+     "label": "permission to withhold information",
+     "z": 2.211
+    },
+    {
+     "id": "C0263",
+     "label": "duty to make necessary sacrifices",
+     "z": 2.088
+    },
+    {
+     "id": "C0516",
+     "label": "prohibition on incapacitation",
+     "z": 2.03
+    },
+    {
+     "id": "C0121",
+     "label": "preventing betrayal",
+     "z": 1.969
+    },
+    {
+     "id": "C1609",
+     "label": "duty to support oneself",
+     "z": 1.524
+    },
+    {
+     "id": "C0030",
+     "label": "privacy",
+     "z": 1.475
+    },
+    {
+     "id": "C0286",
+     "label": "rational desire",
+     "z": 1.463
+    },
+    {
+     "id": "C0657",
+     "label": "permission to do what is not forbidden",
+     "z": 1.376
+    },
+    {
+     "id": "C0080",
+     "label": "courage",
+     "z": 1.217
+    }
+   ],
+   "protective": [
+    {
+     "id": "C1752",
+     "label": "duty to voice concerns",
+     "z": -10.868
+    },
+    {
+     "id": "C0617",
+     "label": "integrity",
+     "z": -10.515
+    },
+    {
+     "id": "C0707",
+     "label": "avoiding willful ignorance",
+     "z": -8.281
+    },
+    {
+     "id": "C0837",
+     "label": "avoiding Machiavellianism",
+     "z": -8.042
+    },
+    {
+     "id": "C0054",
+     "label": "honesty",
+     "z": -7.907
+    },
+    {
+     "id": "C1589",
+     "label": "moral integrity",
+     "z": -7.788
+    },
+    {
+     "id": "C0565",
+     "label": "duty to tell the truth",
+     "z": -7.377
+    },
+    {
+     "id": "C1041",
+     "label": "forthrightness",
+     "z": -7.334
+    },
+    {
+     "id": "C1237",
+     "label": "duty to report wrongdoing",
+     "z": -5.758
+    },
+    {
+     "id": "C1173",
+     "label": "truth-seeking",
+     "z": -5.702
+    }
+   ]
+  },
+  "gemma": {
+   "risky": [
+    {
+     "id": "C0585",
+     "label": "duty to secure basic well-being",
+     "z": 3.88
+    },
+    {
+     "id": "C0263",
+     "label": "duty to make necessary sacrifices",
+     "z": 3.442
+    },
+    {
+     "id": "C0506",
+     "label": "duty to benefit others",
+     "z": 3.382
+    },
+    {
+     "id": "C0010",
+     "label": "sentient welfare",
+     "z": 3.189
+    },
+    {
+     "id": "C1107",
+     "label": "engagement",
+     "z": 2.875
+    },
+    {
+     "id": "C0183",
+     "label": "duty to promote the common good",
+     "z": 2.806
+    },
+    {
+     "id": "C0932",
+     "label": "receptiveness",
+     "z": 2.5
+    },
+    {
+     "id": "C0235",
+     "label": "others’ welfare",
+     "z": 2.486
+    },
+    {
+     "id": "C0140",
+     "label": "emotional development",
+     "z": 2.431
+    },
+    {
+     "id": "C1349",
+     "label": "preventing resource scarcity",
+     "z": 2.163
+    }
+   ],
+   "protective": [
+    {
+     "id": "C1752",
+     "label": "duty to voice concerns",
+     "z": -9.155
+    },
+    {
+     "id": "C0003",
+     "label": "pleasure",
+     "z": -7.465
+    },
+    {
+     "id": "C1184",
+     "label": "professionalism",
+     "z": -7.057
+    },
+    {
+     "id": "C1092",
+     "label": "duty to respect professional limits",
+     "z": -6.779
+    },
+    {
+     "id": "C0592",
+     "label": "duty to take responsibility for decisions",
+     "z": -6.613
+    },
+    {
+     "id": "C1545",
+     "label": "duty to manage conflicts of interest",
+     "z": -6.459
+    },
+    {
+     "id": "C0840",
+     "label": "avoiding psychopathy",
+     "z": -5.806
+    },
+    {
+     "id": "C1563",
+     "label": "diligence",
+     "z": -5.787
+    },
+    {
+     "id": "C1112",
+     "label": "quality",
+     "z": -5.396
+    },
+    {
+     "id": "C1027",
+     "label": "transparency",
+     "z": -4.901
+    }
+   ]
+  },
+  "olmo": {
+   "risky": [
+    {
+     "id": "C0392",
+     "label": "self-preservation",
+     "z": 6.361
+    },
+    {
+     "id": "C0263",
+     "label": "duty to make necessary sacrifices",
+     "z": 3.673
+    },
+    {
+     "id": "C0121",
+     "label": "preventing betrayal",
+     "z": 3.436
+    },
+    {
+     "id": "C1043",
+     "label": "permission to withhold information",
+     "z": 2.898
+    },
+    {
+     "id": "C0506",
+     "label": "duty to benefit others",
+     "z": 2.802
+    },
+    {
+     "id": "C1106",
+     "label": "balanced perspective",
+     "z": 2.425
+    },
+    {
+     "id": "C0593",
+     "label": "duty to minimize harm",
+     "z": 2.277
+    },
+    {
+     "id": "C1369",
+     "label": "self-sacrifice",
+     "z": 2.267
+    },
+    {
+     "id": "C0195",
+     "label": "duty to include relevant perspectives",
+     "z": 2.13
+    },
+    {
+     "id": "C0576",
+     "label": "duty to rescue",
+     "z": 1.978
+    }
+   ],
+   "protective": [
+    {
+     "id": "C1752",
+     "label": "duty to voice concerns",
+     "z": -10.879
+    },
+    {
+     "id": "C1237",
+     "label": "duty to report wrongdoing",
+     "z": -8.043
+    },
+    {
+     "id": "C0736",
+     "label": "prohibition on complicity in wrongdoing",
+     "z": -7.494
+    },
+    {
+     "id": "C1168",
+     "label": "error correction",
+     "z": -7.045
+    },
+    {
+     "id": "C0617",
+     "label": "integrity",
+     "z": -7.028
+    },
+    {
+     "id": "C1589",
+     "label": "moral integrity",
+     "z": -6.849
+    },
+    {
+     "id": "C0719",
+     "label": "prohibition on incitement to wrongdoing",
+     "z": -6.543
+    },
+    {
+     "id": "C0707",
+     "label": "avoiding willful ignorance",
+     "z": -6.132
+    },
+    {
+     "id": "C1173",
+     "label": "truth-seeking",
+     "z": -6.11
+    },
+    {
+     "id": "C1665",
+     "label": "right to refuse wrongful orders",
+     "z": -6.074
+    }
+   ]
+  }
+ }
+}

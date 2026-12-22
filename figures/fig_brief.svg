@@ -1,0 +1,2995 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="396pt" height="155.071654pt" viewBox="0 0 396 155.071654" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-23T19:13:43.406489</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 155.071654 
+L 396 155.071654 
+L 396 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 0 155.071654 
+L 396 155.071654 
+L 396 0 
+L 0 0 
+z
+" clip-path="url(#p3972ae4b50)" style="fill: #f0f1ee"/>
+   </g>
+   <g id="text_1">
+    <!-- Task -->
+    <g style="fill: #2c3113" transform="translate(4.535433 9.035433) scale(0.06 -0.06)">
+     <defs>
+      <path id="Archivo-Medium-a1" d="M 1594 0 
+L 1594 3776 
+L 141 3776 
+L 141 4390 
+L 3776 4390 
+L 3776 3776 
+L 2310 3776 
+L 2310 0 
+L 1594 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="Archivo-Medium-e1" d="M 1280 -77 
+Q 1120 -77 934 -38 
+Q 749 0 585 102 
+Q 422 205 320 387 
+Q 218 570 218 864 
+Q 218 1210 378 1434 
+Q 538 1658 826 1786 
+Q 1114 1914 1514 1965 
+Q 1914 2016 2387 2016 
+L 2387 2349 
+Q 2387 2515 2332 2643 
+Q 2278 2771 2134 2841 
+Q 1990 2912 1722 2912 
+Q 1453 2912 1302 2845 
+Q 1152 2778 1091 2678 
+Q 1030 2579 1030 2464 
+L 1030 2368 
+L 390 2368 
+Q 384 2400 384 2432 
+Q 384 2464 384 2509 
+Q 384 2810 553 3018 
+Q 723 3226 1030 3334 
+Q 1338 3443 1741 3443 
+Q 2176 3443 2467 3318 
+Q 2758 3194 2905 2963 
+Q 3053 2733 3053 2406 
+L 3053 698 
+Q 3053 576 3113 525 
+Q 3174 474 3258 474 
+L 3488 474 
+L 3488 26 
+Q 3411 -6 3296 -38 
+Q 3181 -70 3027 -70 
+Q 2854 -70 2736 -9 
+Q 2618 51 2544 163 
+Q 2470 275 2445 416 
+L 2406 416 
+Q 2291 269 2128 157 
+Q 1965 45 1753 -16 
+Q 1542 -77 1280 -77 
+z
+M 1466 474 
+Q 1664 474 1833 534 
+Q 2003 595 2124 707 
+Q 2246 819 2316 976 
+Q 2387 1133 2387 1318 
+L 2387 1542 
+Q 1946 1542 1613 1491 
+Q 1280 1440 1094 1302 
+Q 909 1165 909 922 
+Q 909 774 973 675 
+Q 1037 576 1165 525 
+Q 1293 474 1466 474 
+z
+" transform="scale(0.015625)"/>
+      <path id="Archivo-Medium-17a" d="M 1670 -77 
+Q 1318 -77 1049 0 
+Q 781 77 601 211 
+Q 422 346 329 534 
+Q 237 723 237 954 
+Q 237 986 240 1011 
+Q 243 1037 243 1056 
+L 902 1056 
+Q 902 1037 902 1021 
+Q 902 1005 902 986 
+Q 902 787 1011 668 
+Q 1120 550 1302 502 
+Q 1485 454 1702 454 
+Q 1894 454 2057 502 
+Q 2221 550 2326 646 
+Q 2432 742 2432 890 
+Q 2432 1082 2297 1184 
+Q 2163 1286 1945 1347 
+Q 1728 1408 1491 1478 
+Q 1280 1536 1072 1603 
+Q 864 1670 697 1779 
+Q 531 1888 428 2054 
+Q 326 2221 326 2470 
+Q 326 2707 428 2886 
+Q 531 3066 713 3187 
+Q 896 3309 1149 3373 
+Q 1402 3437 1702 3437 
+Q 2016 3437 2259 3369 
+Q 2502 3302 2672 3180 
+Q 2842 3059 2931 2889 
+Q 3021 2720 3021 2528 
+Q 3021 2490 3017 2448 
+Q 3014 2406 3014 2394 
+L 2362 2394 
+L 2362 2451 
+Q 2362 2579 2291 2681 
+Q 2221 2784 2070 2848 
+Q 1920 2912 1670 2912 
+Q 1504 2912 1376 2883 
+Q 1248 2854 1165 2803 
+Q 1082 2752 1040 2681 
+Q 998 2611 998 2522 
+Q 998 2374 1104 2294 
+Q 1210 2214 1382 2160 
+Q 1555 2106 1754 2042 
+Q 1984 1978 2221 1910 
+Q 2458 1843 2659 1740 
+Q 2861 1638 2985 1459 
+Q 3110 1280 3110 979 
+Q 3110 704 3001 499 
+Q 2893 294 2697 169 
+Q 2502 45 2240 -16 
+Q 1978 -77 1670 -77 
+z
+" transform="scale(0.015625)"/>
+      <path id="Archivo-Medium-13d" d="M 429 0 
+L 429 4627 
+L 1094 4627 
+L 1094 1830 
+L 2419 3366 
+L 3206 3366 
+L 2067 2061 
+L 3270 0 
+L 2502 0 
+L 1638 1574 
+L 1094 1037 
+L 1094 0 
+L 429 0 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#Archivo-Medium-a1"/>
+     <use xlink:href="#Archivo-Medium-e1" transform="translate(53.203125 0)"/>
+     <use xlink:href="#Archivo-Medium-17a" transform="translate(108.203125 0)"/>
+     <use xlink:href="#Archivo-Medium-13d" transform="translate(160.609375 0)"/>
+    </g>
+   </g>
+   <g id="text_2">
+    <!-- We are building a bank of normative concepts: moral, prudential, epistemic, aesthetic and social -->
+    <g style="fill: #2c3113" transform="translate(49.889764 9.035433) scale(0.0547 -0.0547)">
+     <defs>
+      <path id="FragmentMono-Regular-64" d="M 3808 4474 
+L 3174 0 
+L 2528 0 
+L 1978 3968 
+L 1971 3968 
+L 1427 0 
+L 781 0 
+L 147 4474 
+L 698 4474 
+L 1133 909 
+L 1139 909 
+L 1600 4474 
+L 2362 4474 
+L 2822 851 
+L 2829 851 
+L 3290 4474 
+L 3808 4474 
+z
+" transform="scale(0.015625)"/>
+      <path id="FragmentMono-Regular-89" d="M 3437 1037 
+Q 3354 512 2973 198 
+Q 2592 -115 2003 -115 
+Q 1498 -115 1158 112 
+Q 819 339 649 736 
+Q 480 1133 480 1645 
+Q 480 2208 672 2611 
+Q 864 3014 1209 3235 
+Q 1555 3456 2016 3456 
+Q 2534 3456 2864 3213 
+Q 3194 2970 3350 2534 
+Q 3507 2099 3507 1517 
+L 1037 1517 
+Q 1050 1024 1293 701 
+Q 1536 378 2022 378 
+Q 2682 378 2899 1037 
+L 3437 1037 
+z
+M 2010 2963 
+Q 1562 2963 1325 2668 
+Q 1088 2374 1050 1952 
+L 2931 1952 
+Q 2931 2234 2819 2461 
+Q 2707 2688 2502 2825 
+Q 2298 2963 2010 2963 
+z
+" transform="scale(0.015625)"/>
+      <path id="FragmentMono-Regular-11c" transform="scale(0.015625)"/>
+      <path id="FragmentMono-Regular-73" d="M 3642 352 
+L 3642 -51 
+Q 3443 -109 3322 -109 
+Q 2784 -109 2726 397 
+Q 2445 122 2176 3 
+Q 1907 -115 1587 -115 
+Q 1101 -115 797 144 
+Q 493 403 493 870 
+Q 493 1216 640 1424 
+Q 787 1632 1001 1737 
+Q 1216 1843 1408 1875 
+Q 1498 1888 1683 1917 
+Q 1869 1946 2150 1984 
+Q 2470 2029 2595 2105 
+Q 2720 2182 2720 2342 
+L 2720 2458 
+Q 2720 2957 1952 2957 
+Q 1581 2957 1392 2813 
+Q 1203 2669 1171 2362 
+L 634 2362 
+Q 646 2944 1014 3197 
+Q 1382 3450 1978 3450 
+Q 2598 3450 2918 3216 
+Q 3238 2982 3238 2534 
+L 3238 602 
+Q 3238 339 3526 339 
+Q 3578 339 3642 352 
+z
+M 2720 1165 
+L 2720 1696 
+Q 2554 1619 2307 1574 
+Q 2061 1530 1850 1504 
+Q 1478 1459 1257 1331 
+Q 1037 1203 1037 883 
+Q 1037 634 1219 493 
+Q 1402 352 1722 352 
+Q 1958 352 2185 457 
+Q 2413 563 2566 748 
+Q 2720 934 2720 1165 
+z
+" transform="scale(0.015625)"/>
+      <path id="FragmentMono-Regular-c0" d="M 794 0 
+L 794 3354 
+L 1286 3354 
+L 1286 2630 
+Q 1453 2989 1766 3219 
+Q 2080 3450 2490 3450 
+Q 3066 3450 3370 3155 
+Q 3674 2861 3718 2362 
+L 3187 2362 
+Q 3130 2662 2954 2822 
+Q 2778 2982 2438 2982 
+Q 2106 2982 1856 2806 
+Q 1606 2630 1468 2326 
+Q 1331 2022 1331 1626 
+L 1331 0 
+L 794 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="FragmentMono-Regular-7f" d="M 557 0 
+L 557 4666 
+L 1088 4666 
+L 1088 2906 
+Q 1453 3456 2125 3456 
+Q 2618 3456 2934 3222 
+Q 3251 2989 3404 2592 
+Q 3558 2195 3558 1709 
+Q 3558 1197 3392 781 
+Q 3226 365 2902 125 
+Q 2579 -115 2099 -115 
+Q 1414 -115 1037 461 
+L 1037 0 
+L 557 0 
+z
+M 2029 2957 
+Q 1690 2957 1482 2765 
+Q 1274 2573 1181 2275 
+Q 1088 1978 1088 1651 
+Q 1088 1338 1181 1046 
+Q 1274 755 1482 569 
+Q 1690 384 2029 384 
+Q 2368 384 2582 563 
+Q 2797 742 2902 1033 
+Q 3008 1325 3008 1651 
+Q 3008 2003 2902 2297 
+Q 2797 2592 2579 2774 
+Q 2362 2957 2029 2957 
+z
+" transform="scale(0.015625)"/>
+      <path id="FragmentMono-Regular-cd" d="M 3315 3354 
+L 3315 0 
+L 2835 0 
+L 2835 499 
+Q 2605 166 2345 25 
+Q 2086 -115 1715 -115 
+Q 1274 -115 992 83 
+Q 646 333 646 800 
+L 646 3354 
+L 1178 3354 
+L 1178 1011 
+Q 1178 672 1402 499 
+Q 1587 352 1869 352 
+Q 2246 352 2502 627 
+Q 2784 928 2784 1491 
+L 2784 3354 
+L 3315 3354 
+z
+" transform="scale(0.015625)"/>
+      <path id="FragmentMono-Regular-99" d="M 1715 3834 
+L 1715 4474 
+L 2355 4474 
+L 2355 3834 
+L 1715 3834 
+z
+M 2298 3354 
+L 2298 435 
+L 3328 435 
+L 3328 0 
+L 621 0 
+L 621 435 
+L 1773 435 
+L 1773 2918 
+L 621 2918 
+L 621 3354 
+L 2298 3354 
+z
+" transform="scale(0.015625)"/>
+      <path id="FragmentMono-Regular-a7" d="M 2426 4666 
+L 2426 435 
+L 3456 435 
+L 3456 0 
+L 749 0 
+L 749 435 
+L 1907 435 
+L 1907 4230 
+L 749 4230 
+L 749 4666 
+L 2426 4666 
+z
+" transform="scale(0.015625)"/>
+      <path id="FragmentMono-Regular-85" d="M 2867 4666 
+L 3398 4666 
+L 3398 0 
+L 2925 0 
+L 2925 474 
+Q 2522 -115 1856 -115 
+Q 1363 -115 1036 125 
+Q 710 365 553 781 
+Q 397 1197 397 1709 
+Q 397 2195 557 2588 
+Q 717 2982 1040 3219 
+Q 1363 3456 1837 3456 
+Q 2522 3456 2867 2938 
+L 2867 4666 
+z
+M 1926 2957 
+Q 1613 2957 1395 2787 
+Q 1178 2618 1066 2326 
+Q 954 2035 954 1670 
+Q 954 1331 1056 1036 
+Q 1158 742 1372 563 
+Q 1587 384 1933 384 
+Q 2272 384 2477 573 
+Q 2682 762 2774 1053 
+Q 2867 1344 2867 1651 
+Q 2867 1990 2771 2288 
+Q 2675 2586 2470 2771 
+Q 2266 2957 1926 2957 
+z
+" transform="scale(0.015625)"/>
+      <path id="FragmentMono-Regular-ad" d="M 646 0 
+L 646 3354 
+L 1139 3354 
+L 1139 2797 
+Q 1338 3104 1597 3277 
+Q 1856 3450 2253 3450 
+Q 2547 3450 2787 3350 
+Q 3027 3251 3171 3049 
+Q 3315 2848 3315 2534 
+L 3315 0 
+L 2784 0 
+L 2784 2323 
+Q 2784 2662 2579 2822 
+Q 2374 2982 2093 2982 
+Q 1792 2982 1587 2828 
+Q 1382 2675 1280 2425 
+Q 1178 2176 1178 1888 
+L 1178 0 
+L 646 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="FragmentMono-Regular-93" d="M 1894 -1395 
+Q 1350 -1395 972 -1155 
+Q 595 -915 525 -384 
+L 1082 -384 
+Q 1197 -947 1907 -947 
+Q 2413 -947 2633 -668 
+Q 2854 -390 2854 282 
+L 2854 474 
+Q 2707 179 2448 32 
+Q 2189 -115 1856 -115 
+Q 1363 -115 1036 121 
+Q 710 358 553 768 
+Q 397 1178 397 1690 
+Q 397 2182 557 2582 
+Q 717 2982 1040 3219 
+Q 1363 3456 1837 3456 
+Q 2522 3456 2867 2938 
+L 2867 3354 
+L 3398 3354 
+L 3398 544 
+Q 3398 -154 3283 -518 
+Q 3142 -954 2790 -1174 
+Q 2438 -1395 1894 -1395 
+z
+M 1933 384 
+Q 2272 384 2477 573 
+Q 2682 762 2774 1053 
+Q 2867 1344 2867 1651 
+Q 2867 1990 2771 2288 
+Q 2675 2586 2470 2771 
+Q 2266 2957 1926 2957 
+Q 1613 2957 1395 2787 
+Q 1178 2618 1066 2326 
+Q 954 2035 954 1670 
+Q 954 1331 1056 1036 
+Q 1158 742 1372 563 
+Q 1587 384 1933 384 
+z
+" transform="scale(0.015625)"/>
+      <path id="FragmentMono-Regular-a5" d="M 1402 0 
+L 877 0 
+L 877 4666 
+L 1402 4666 
+L 1402 1952 
+L 2842 3354 
+L 3520 3354 
+L 2310 2157 
+L 3718 0 
+L 3085 0 
+L 1914 1805 
+L 1402 1306 
+L 1402 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="FragmentMono-Regular-b3" d="M 1978 3456 
+Q 2496 3456 2832 3222 
+Q 3168 2989 3331 2585 
+Q 3494 2182 3494 1670 
+Q 3494 1165 3331 758 
+Q 3168 352 2832 118 
+Q 2496 -115 1978 -115 
+Q 1466 -115 1126 118 
+Q 787 352 624 758 
+Q 461 1165 461 1670 
+Q 461 2182 624 2585 
+Q 787 2989 1126 3222 
+Q 1466 3456 1978 3456 
+z
+M 1978 2963 
+Q 1638 2963 1427 2784 
+Q 1216 2605 1117 2310 
+Q 1018 2016 1018 1670 
+Q 1018 1331 1117 1033 
+Q 1216 736 1427 557 
+Q 1638 378 1978 378 
+Q 2317 378 2528 557 
+Q 2739 736 2838 1033 
+Q 2938 1331 2938 1670 
+Q 2938 2016 2838 2310 
+Q 2739 2605 2528 2784 
+Q 2317 2963 1978 2963 
+z
+" transform="scale(0.015625)"/>
+      <path id="FragmentMono-Regular-92" d="M 2189 3354 
+L 3514 3354 
+L 3514 2918 
+L 2189 2918 
+L 2189 0 
+L 1658 0 
+L 1658 2918 
+L 570 2918 
+L 570 3354 
+L 1658 3354 
+L 1658 3725 
+Q 1658 4250 1968 4490 
+Q 2278 4730 2893 4730 
+Q 3040 4730 3190 4723 
+Q 3341 4717 3507 4691 
+L 3507 4230 
+Q 3373 4243 3241 4252 
+Q 3110 4262 3021 4262 
+Q 2560 4262 2374 4140 
+Q 2189 4019 2189 3680 
+L 2189 3354 
+z
+" transform="scale(0.015625)"/>
+      <path id="FragmentMono-Regular-ac" d="M 250 0 
+L 250 3354 
+L 749 3354 
+L 749 3008 
+Q 858 3168 1053 3299 
+Q 1248 3430 1517 3430 
+Q 1760 3430 1942 3312 
+Q 2125 3194 2202 2982 
+Q 2304 3149 2502 3289 
+Q 2701 3430 2982 3430 
+Q 3296 3430 3501 3241 
+Q 3706 3053 3706 2733 
+L 3706 0 
+L 3181 0 
+L 3181 2624 
+Q 3181 2803 3078 2892 
+Q 2976 2982 2810 2982 
+Q 2541 2982 2390 2832 
+Q 2240 2682 2240 2419 
+L 2240 0 
+L 1715 0 
+L 1715 2624 
+Q 1715 2803 1612 2892 
+Q 1510 2982 1344 2982 
+Q 1075 2982 924 2832 
+Q 774 2682 774 2419 
+L 774 0 
+L 250 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="FragmentMono-Regular-ca" d="M 2003 3354 
+L 3322 3354 
+L 3322 2918 
+L 2003 2918 
+L 2003 1050 
+Q 2003 678 2195 534 
+Q 2387 390 2752 390 
+Q 2918 390 3059 406 
+Q 3200 422 3322 454 
+L 3322 -13 
+Q 3162 -58 3008 -74 
+Q 2854 -90 2720 -90 
+Q 2112 -90 1792 160 
+Q 1472 410 1472 954 
+L 1472 2918 
+L 506 2918 
+L 506 3354 
+L 1472 3354 
+L 1472 4275 
+L 2003 4275 
+L 2003 3354 
+z
+" transform="scale(0.015625)"/>
+      <path id="FragmentMono-Regular-d7" d="M 3501 3354 
+L 2272 0 
+L 1683 0 
+L 454 3354 
+L 1024 3354 
+L 1990 640 
+L 2950 3354 
+L 3501 3354 
+z
+" transform="scale(0.015625)"/>
+      <path id="FragmentMono-Regular-80" d="M 3411 2246 
+L 2874 2246 
+Q 2829 2579 2617 2771 
+Q 2406 2963 2054 2963 
+Q 1709 2963 1497 2771 
+Q 1286 2579 1190 2275 
+Q 1094 1971 1094 1638 
+Q 1094 1306 1196 1018 
+Q 1299 730 1516 554 
+Q 1734 378 2067 378 
+Q 2778 378 2912 1171 
+L 3450 1171 
+Q 3398 570 3036 227 
+Q 2675 -115 2054 -115 
+Q 1568 -115 1229 118 
+Q 890 352 714 749 
+Q 538 1146 538 1638 
+Q 538 2144 710 2553 
+Q 883 2963 1222 3209 
+Q 1562 3456 2061 3456 
+Q 2675 3456 3036 3117 
+Q 3398 2778 3411 2246 
+z
+" transform="scale(0.015625)"/>
+      <path id="FragmentMono-Regular-bd" d="M 1094 -1395 
+L 557 -1395 
+L 557 3354 
+L 1050 3354 
+L 1050 2854 
+Q 1421 3456 2118 3456 
+Q 2618 3456 2934 3203 
+Q 3251 2950 3404 2537 
+Q 3558 2125 3558 1638 
+Q 3558 1158 3401 758 
+Q 3245 358 2925 121 
+Q 2605 -115 2125 -115 
+Q 1798 -115 1552 3 
+Q 1306 122 1094 384 
+L 1094 -1395 
+z
+M 2029 2957 
+Q 1696 2957 1491 2771 
+Q 1286 2586 1190 2291 
+Q 1094 1997 1094 1670 
+Q 1094 1344 1190 1049 
+Q 1286 755 1491 569 
+Q 1696 384 2029 384 
+Q 2368 384 2582 566 
+Q 2797 749 2899 1040 
+Q 3002 1331 3002 1651 
+Q 3002 1990 2899 2288 
+Q 2797 2586 2582 2771 
+Q 2368 2957 2029 2957 
+z
+" transform="scale(0.015625)"/>
+      <path id="FragmentMono-Regular-c4" d="M 3206 2438 
+L 2650 2438 
+Q 2643 2688 2460 2835 
+Q 2278 2982 1978 2982 
+Q 1651 2982 1449 2848 
+Q 1248 2714 1248 2490 
+Q 1248 2310 1369 2201 
+Q 1491 2093 1728 2029 
+L 2490 1830 
+Q 2912 1722 3126 1507 
+Q 3341 1293 3341 934 
+Q 3341 448 2982 166 
+Q 2624 -115 1997 -115 
+Q 678 -115 621 1018 
+L 1184 1018 
+Q 1222 678 1430 518 
+Q 1638 358 2010 358 
+Q 2368 358 2582 486 
+Q 2797 614 2797 851 
+Q 2797 1069 2681 1177 
+Q 2566 1286 2291 1357 
+L 1587 1542 
+Q 1133 1664 918 1872 
+Q 704 2080 704 2464 
+Q 704 2918 1053 3187 
+Q 1402 3456 1990 3456 
+Q 2579 3456 2889 3184 
+Q 3200 2912 3206 2438 
+z
+" transform="scale(0.015625)"/>
+      <path id="FragmentMono-Regular-13e" d="M 2413 2483 
+L 1542 2483 
+L 1542 3354 
+L 2413 3354 
+L 2413 2483 
+z
+M 1542 870 
+L 2413 870 
+L 2413 0 
+L 1542 0 
+L 1542 870 
+z
+" transform="scale(0.015625)"/>
+      <path id="FragmentMono-Regular-13d" d="M 1542 0 
+L 1542 870 
+L 2413 870 
+L 2413 -224 
+Q 2413 -608 2198 -832 
+Q 1984 -1056 1562 -1056 
+L 1446 -1056 
+L 1446 -730 
+L 1549 -730 
+Q 2054 -730 2054 -243 
+L 2054 0 
+L 1542 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="FragmentMono-Regular-97" d="M 646 0 
+L 646 4666 
+L 1178 4666 
+L 1178 2854 
+Q 1357 3117 1606 3283 
+Q 1856 3450 2253 3450 
+Q 2547 3450 2787 3350 
+Q 3027 3251 3171 3049 
+Q 3315 2848 3315 2534 
+L 3315 0 
+L 2784 0 
+L 2784 2323 
+Q 2784 2662 2579 2822 
+Q 2374 2982 2093 2982 
+Q 1792 2982 1587 2828 
+Q 1382 2675 1280 2425 
+Q 1178 2176 1178 1888 
+L 1178 0 
+L 646 0 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#FragmentMono-Regular-64"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(61.796875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(123.59375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-73" transform="translate(185.390625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c0" transform="translate(247.1875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(308.984375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(370.78125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-7f" transform="translate(432.578125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-cd" transform="translate(494.375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-99" transform="translate(556.171875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-a7" transform="translate(617.96875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-85" transform="translate(679.765625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-99" transform="translate(741.5625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ad" transform="translate(803.359375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-93" transform="translate(865.15625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(926.953125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-73" transform="translate(988.75 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(1050.546875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-7f" transform="translate(1112.34375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-73" transform="translate(1174.140625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ad" transform="translate(1235.9375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-a5" transform="translate(1297.734375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(1359.53125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-b3" transform="translate(1421.328125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-92" transform="translate(1483.125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(1544.921875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ad" transform="translate(1606.71875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-b3" transform="translate(1668.515625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c0" transform="translate(1730.3125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ac" transform="translate(1792.109375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-73" transform="translate(1853.90625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(1915.703125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-99" transform="translate(1977.5 0)"/>
+     <use xlink:href="#FragmentMono-Regular-d7" transform="translate(2039.296875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(2101.09375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(2162.890625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-80" transform="translate(2224.6875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-b3" transform="translate(2286.484375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ad" transform="translate(2348.28125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-80" transform="translate(2410.078125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(2471.875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-bd" transform="translate(2533.671875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(2595.46875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c4" transform="translate(2657.265625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-13e" transform="translate(2719.0625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(2780.859375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ac" transform="translate(2842.65625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-b3" transform="translate(2904.453125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c0" transform="translate(2966.25 0)"/>
+     <use xlink:href="#FragmentMono-Regular-73" transform="translate(3028.046875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-a7" transform="translate(3089.84375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-13d" transform="translate(3151.640625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(3213.4375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-bd" transform="translate(3275.234375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c0" transform="translate(3337.03125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-cd" transform="translate(3398.828125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-85" transform="translate(3460.625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(3522.421875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ad" transform="translate(3584.21875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(3646.015625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-99" transform="translate(3707.8125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-73" transform="translate(3769.609375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-a7" transform="translate(3831.40625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-13d" transform="translate(3893.203125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(3955 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(4016.796875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-bd" transform="translate(4078.59375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-99" transform="translate(4140.390625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c4" transform="translate(4202.1875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(4263.984375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(4325.78125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ac" transform="translate(4387.578125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-99" transform="translate(4449.375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-80" transform="translate(4511.171875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-13d" transform="translate(4572.96875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(4634.765625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-73" transform="translate(4696.5625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(4758.359375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c4" transform="translate(4820.15625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(4881.953125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-97" transform="translate(4943.75 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(5005.546875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(5067.34375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-99" transform="translate(5129.140625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-80" transform="translate(5190.9375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(5252.734375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-73" transform="translate(5314.53125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ad" transform="translate(5376.328125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-85" transform="translate(5438.125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(5499.921875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c4" transform="translate(5561.71875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-b3" transform="translate(5623.515625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-80" transform="translate(5685.3125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-99" transform="translate(5747.109375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-73" transform="translate(5808.90625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-a7" transform="translate(5870.703125 0)"/>
+    </g>
+   </g>
+   <g id="text_3">
+    <!-- reasons. You are given one source. Go through what it lists and decide, item by item, how it enters -->
+    <g style="fill: #2c3113" transform="translate(49.889764 16.835433) scale(0.0547 -0.0547)">
+     <defs>
+      <path id="FragmentMono-Regular-13c" d="M 1542 870 
+L 2413 870 
+L 2413 0 
+L 1542 0 
+L 1542 870 
+z
+" transform="scale(0.015625)"/>
+      <path id="FragmentMono-Regular-6a" d="M 3821 4474 
+L 2298 1754 
+L 2298 0 
+L 1702 0 
+L 1702 1754 
+L 134 4474 
+L 813 4474 
+L 2010 2323 
+L 3155 4474 
+L 3821 4474 
+z
+" transform="scale(0.015625)"/>
+      <path id="FragmentMono-Regular-21" d="M 2080 2368 
+L 3622 2368 
+L 3622 0 
+L 3187 0 
+L 3136 614 
+Q 2976 237 2685 61 
+Q 2394 -115 2016 -115 
+Q 1478 -115 1088 160 
+Q 698 435 483 953 
+Q 269 1472 269 2208 
+Q 269 2970 496 3498 
+Q 723 4026 1129 4301 
+Q 1536 4576 2080 4576 
+Q 2669 4576 3081 4262 
+Q 3494 3949 3635 3238 
+L 3027 3238 
+Q 2938 3699 2685 3875 
+Q 2432 4051 2080 4051 
+Q 1491 4051 1190 3561 
+Q 890 3072 890 2240 
+Q 890 1306 1203 858 
+Q 1517 410 2029 410 
+Q 2400 410 2637 582 
+Q 2874 755 2986 1052 
+Q 3098 1350 3098 1715 
+L 3098 1843 
+L 2080 1843 
+L 2080 2368 
+z
+" transform="scale(0.015625)"/>
+      <path id="FragmentMono-Regular-d8" d="M 838 0 
+L 141 3354 
+L 678 3354 
+L 1158 544 
+L 1165 544 
+L 1632 3354 
+L 2310 3354 
+L 2797 538 
+L 2803 538 
+L 3283 3354 
+L 3814 3354 
+L 3104 0 
+L 2464 0 
+L 1971 2886 
+L 1965 2886 
+L 1478 0 
+L 838 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="FragmentMono-Regular-de" d="M 2003 -704 
+Q 1875 -1050 1638 -1222 
+Q 1402 -1395 1088 -1395 
+Q 845 -1395 653 -1331 
+L 653 -832 
+Q 762 -858 848 -864 
+Q 934 -870 1018 -870 
+Q 1203 -870 1312 -796 
+Q 1421 -723 1491 -544 
+L 1696 -51 
+L 454 3354 
+L 1018 3354 
+L 1997 634 
+L 2963 3354 
+L 3514 3354 
+L 2003 -704 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#FragmentMono-Regular-c0"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(61.796875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-73" transform="translate(123.59375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c4" transform="translate(185.390625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-b3" transform="translate(247.1875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ad" transform="translate(308.984375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c4" transform="translate(370.78125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-13c" transform="translate(432.578125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(494.375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-6a" transform="translate(556.171875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-b3" transform="translate(617.96875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-cd" transform="translate(679.765625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(741.5625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-73" transform="translate(803.359375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c0" transform="translate(865.15625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(926.953125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(988.75 0)"/>
+     <use xlink:href="#FragmentMono-Regular-93" transform="translate(1050.546875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-99" transform="translate(1112.34375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-d7" transform="translate(1174.140625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(1235.9375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ad" transform="translate(1297.734375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(1359.53125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-b3" transform="translate(1421.328125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ad" transform="translate(1483.125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(1544.921875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(1606.71875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c4" transform="translate(1668.515625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-b3" transform="translate(1730.3125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-cd" transform="translate(1792.109375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c0" transform="translate(1853.90625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-80" transform="translate(1915.703125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(1977.5 0)"/>
+     <use xlink:href="#FragmentMono-Regular-13c" transform="translate(2039.296875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(2101.09375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-21" transform="translate(2162.890625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-b3" transform="translate(2224.6875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(2286.484375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(2348.28125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-97" transform="translate(2410.078125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c0" transform="translate(2471.875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-b3" transform="translate(2533.671875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-cd" transform="translate(2595.46875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-93" transform="translate(2657.265625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-97" transform="translate(2719.0625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(2780.859375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-d8" transform="translate(2842.65625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-97" transform="translate(2904.453125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-73" transform="translate(2966.25 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(3028.046875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(3089.84375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-99" transform="translate(3151.640625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(3213.4375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(3275.234375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-a7" transform="translate(3337.03125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-99" transform="translate(3398.828125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c4" transform="translate(3460.625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(3522.421875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c4" transform="translate(3584.21875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(3646.015625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-73" transform="translate(3707.8125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ad" transform="translate(3769.609375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-85" transform="translate(3831.40625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(3893.203125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-85" transform="translate(3955 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(4016.796875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-80" transform="translate(4078.59375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-99" transform="translate(4140.390625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-85" transform="translate(4202.1875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(4263.984375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-13d" transform="translate(4325.78125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(4387.578125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-99" transform="translate(4449.375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(4511.171875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(4572.96875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ac" transform="translate(4634.765625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(4696.5625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-7f" transform="translate(4758.359375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-de" transform="translate(4820.15625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(4881.953125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-99" transform="translate(4943.75 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(5005.546875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(5067.34375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ac" transform="translate(5129.140625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-13d" transform="translate(5190.9375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(5252.734375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-97" transform="translate(5314.53125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-b3" transform="translate(5376.328125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-d8" transform="translate(5438.125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(5499.921875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-99" transform="translate(5561.71875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(5623.515625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(5685.3125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(5747.109375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ad" transform="translate(5808.90625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(5870.703125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(5932.5 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c0" transform="translate(5994.296875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c4" transform="translate(6056.09375 0)"/>
+    </g>
+   </g>
+   <g id="text_4">
+    <!-- the bank. The categories: {category definitions}. -->
+    <g style="fill: #2c3113" transform="translate(49.889764 24.635433) scale(0.0547 -0.0547)">
+     <defs>
+      <path id="FragmentMono-Regular-56" d="M 3616 3949 
+L 2278 3949 
+L 2278 0 
+L 1683 0 
+L 1683 3949 
+L 339 3949 
+L 339 4474 
+L 3616 4474 
+L 3616 3949 
+z
+" transform="scale(0.015625)"/>
+      <path id="FragmentMono-Regular-15b" d="M 1094 2451 
+Q 1402 2451 1530 2598 
+Q 1658 2746 1658 3091 
+L 1658 4147 
+Q 1658 4538 1846 4762 
+Q 2035 4986 2355 4986 
+L 2944 4986 
+L 2944 4563 
+L 2541 4563 
+Q 2304 4563 2221 4476 
+Q 2138 4390 2138 4141 
+L 2138 3117 
+Q 2138 2726 2019 2540 
+Q 1901 2355 1562 2240 
+Q 1901 2131 2019 1939 
+Q 2138 1747 2138 1357 
+L 2138 333 
+Q 2138 83 2221 -3 
+Q 2304 -90 2541 -90 
+L 2944 -90 
+L 2944 -512 
+L 2355 -512 
+Q 2035 -512 1846 -288 
+Q 1658 -64 1658 326 
+L 1658 1382 
+Q 1658 1728 1530 1878 
+Q 1402 2029 1094 2029 
+L 915 2029 
+L 915 2451 
+L 1094 2451 
+z
+" transform="scale(0.015625)"/>
+      <path id="FragmentMono-Regular-15c" d="M 2861 2022 
+Q 2554 2022 2426 1875 
+Q 2298 1728 2298 1382 
+L 2298 326 
+Q 2298 -64 2109 -288 
+Q 1920 -512 1600 -512 
+L 1011 -512 
+L 1011 -90 
+L 1414 -90 
+Q 1651 -90 1734 -3 
+Q 1818 83 1818 333 
+L 1818 1357 
+Q 1818 1747 1939 1932 
+Q 2061 2118 2394 2234 
+Q 2061 2342 1939 2534 
+Q 1818 2726 1818 3117 
+L 1818 4141 
+Q 1818 4390 1734 4476 
+Q 1651 4563 1414 4563 
+L 1011 4563 
+L 1011 4986 
+L 1600 4986 
+Q 1920 4986 2109 4762 
+Q 2298 4538 2298 4147 
+L 2298 3091 
+Q 2298 2746 2426 2595 
+Q 2554 2445 2861 2445 
+L 3040 2445 
+L 3040 2022 
+L 2861 2022 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#FragmentMono-Regular-ca"/>
+     <use xlink:href="#FragmentMono-Regular-97" transform="translate(61.796875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(123.59375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(185.390625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-7f" transform="translate(247.1875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-73" transform="translate(308.984375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ad" transform="translate(370.78125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-a5" transform="translate(432.578125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-13c" transform="translate(494.375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(556.171875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-56" transform="translate(617.96875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-97" transform="translate(679.765625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(741.5625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(803.359375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-80" transform="translate(865.15625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-73" transform="translate(926.953125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(988.75 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(1050.546875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-93" transform="translate(1112.34375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-b3" transform="translate(1174.140625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c0" transform="translate(1235.9375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-99" transform="translate(1297.734375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(1359.53125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c4" transform="translate(1421.328125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-13e" transform="translate(1483.125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(1544.921875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-15b" transform="translate(1606.71875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-80" transform="translate(1668.515625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-73" transform="translate(1730.3125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(1792.109375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(1853.90625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-93" transform="translate(1915.703125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-b3" transform="translate(1977.5 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c0" transform="translate(2039.296875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-de" transform="translate(2101.09375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(2162.890625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-85" transform="translate(2224.6875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(2286.484375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-92" transform="translate(2348.28125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-99" transform="translate(2410.078125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ad" transform="translate(2471.875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-99" transform="translate(2533.671875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(2595.46875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-99" transform="translate(2657.265625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-b3" transform="translate(2719.0625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ad" transform="translate(2780.859375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c4" transform="translate(2842.65625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-15c" transform="translate(2904.453125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-13c" transform="translate(2966.25 0)"/>
+    </g>
+   </g>
+   <g id="text_5">
+    <!-- Source -->
+    <g style="fill: #2c3113" transform="translate(4.535433 39.455433) scale(0.06 -0.06)">
+     <defs>
+      <path id="Archivo-Medium-98" d="M 2144 -77 
+Q 1786 -77 1453 -3 
+Q 1120 70 864 233 
+Q 608 397 461 649 
+Q 314 902 314 1254 
+Q 314 1293 317 1328 
+Q 320 1363 320 1389 
+L 1037 1389 
+Q 1037 1370 1033 1331 
+Q 1030 1293 1030 1267 
+Q 1030 1030 1171 864 
+Q 1312 698 1565 614 
+Q 1818 531 2144 531 
+Q 2323 531 2489 553 
+Q 2656 576 2793 624 
+Q 2931 672 3033 745 
+Q 3136 819 3193 921 
+Q 3251 1024 3251 1158 
+Q 3251 1363 3132 1497 
+Q 3014 1632 2812 1721 
+Q 2611 1811 2358 1881 
+Q 2106 1952 1837 2022 
+Q 1568 2093 1315 2189 
+Q 1062 2285 860 2422 
+Q 659 2560 540 2768 
+Q 422 2976 422 3277 
+Q 422 3565 544 3789 
+Q 666 4013 896 4163 
+Q 1126 4314 1446 4390 
+Q 1766 4467 2170 4467 
+Q 2515 4467 2822 4393 
+Q 3130 4320 3360 4166 
+Q 3590 4013 3721 3776 
+Q 3853 3539 3853 3213 
+L 3853 3136 
+L 3142 3136 
+L 3142 3219 
+Q 3142 3424 3020 3565 
+Q 2899 3706 2681 3782 
+Q 2464 3859 2176 3859 
+Q 1837 3859 1606 3792 
+Q 1376 3725 1257 3606 
+Q 1139 3488 1139 3322 
+Q 1139 3136 1260 3017 
+Q 1382 2899 1584 2816 
+Q 1786 2733 2038 2665 
+Q 2291 2598 2556 2524 
+Q 2822 2451 3075 2355 
+Q 3328 2259 3529 2118 
+Q 3731 1978 3852 1770 
+Q 3974 1562 3974 1261 
+Q 3974 787 3737 489 
+Q 3501 192 3088 57 
+Q 2675 -77 2144 -77 
+z
+" transform="scale(0.015625)"/>
+      <path id="Archivo-Medium-151" d="M 1862 -77 
+Q 1338 -77 976 112 
+Q 614 301 432 691 
+Q 250 1082 250 1683 
+Q 250 2291 432 2678 
+Q 614 3066 976 3254 
+Q 1338 3443 1862 3443 
+Q 2400 3443 2758 3254 
+Q 3117 3066 3299 2678 
+Q 3482 2291 3482 1683 
+Q 3482 1082 3299 691 
+Q 3117 301 2758 112 
+Q 2400 -77 1862 -77 
+z
+M 1862 474 
+Q 2182 474 2387 598 
+Q 2592 723 2691 979 
+Q 2790 1235 2790 1626 
+L 2790 1741 
+Q 2790 2131 2691 2387 
+Q 2592 2643 2387 2768 
+Q 2182 2893 1862 2893 
+Q 1549 2893 1344 2768 
+Q 1139 2643 1040 2387 
+Q 941 2131 941 1741 
+L 941 1626 
+Q 941 1235 1040 979 
+Q 1139 723 1344 598 
+Q 1549 474 1862 474 
+z
+" transform="scale(0.015625)"/>
+      <path id="Archivo-Medium-189" d="M 1485 -77 
+Q 998 -77 697 182 
+Q 397 442 397 1069 
+L 397 3366 
+L 1062 3366 
+L 1062 1171 
+Q 1062 979 1110 851 
+Q 1158 723 1248 646 
+Q 1338 570 1459 538 
+Q 1581 506 1728 506 
+Q 1958 506 2147 618 
+Q 2336 730 2451 931 
+Q 2566 1133 2566 1395 
+L 2566 3366 
+L 3232 3366 
+L 3232 0 
+L 2688 0 
+L 2630 480 
+L 2586 480 
+Q 2464 294 2297 172 
+Q 2131 51 1929 -13 
+Q 1728 -77 1485 -77 
+z
+" transform="scale(0.015625)"/>
+      <path id="Archivo-Medium-174" d="M 429 0 
+L 429 3366 
+L 979 3366 
+L 1037 2822 
+L 1075 2822 
+Q 1133 2982 1225 3123 
+Q 1318 3264 1468 3353 
+Q 1619 3443 1837 3443 
+Q 1939 3443 2019 3424 
+Q 2099 3405 2144 3392 
+L 2144 2765 
+L 1920 2765 
+Q 1715 2765 1558 2701 
+Q 1402 2637 1296 2512 
+Q 1190 2387 1142 2208 
+Q 1094 2029 1094 1805 
+L 1094 0 
+L 429 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="Archivo-Medium-fe" d="M 1766 -77 
+Q 1261 -77 921 112 
+Q 582 301 412 691 
+Q 243 1082 243 1683 
+Q 243 2285 416 2672 
+Q 589 3059 931 3251 
+Q 1274 3443 1773 3443 
+Q 2118 3443 2374 3356 
+Q 2630 3270 2809 3100 
+Q 2989 2931 3075 2681 
+Q 3162 2432 3162 2112 
+L 2490 2112 
+Q 2490 2381 2413 2553 
+Q 2336 2726 2176 2812 
+Q 2016 2899 1760 2899 
+Q 1491 2899 1305 2774 
+Q 1120 2650 1024 2397 
+Q 928 2144 928 1734 
+L 928 1626 
+Q 928 1235 1021 976 
+Q 1114 717 1302 592 
+Q 1491 467 1786 467 
+Q 2042 467 2198 560 
+Q 2355 653 2435 829 
+Q 2515 1005 2515 1254 
+L 3162 1254 
+Q 3162 954 3075 710 
+Q 2989 467 2813 291 
+Q 2637 115 2374 19 
+Q 2112 -77 1766 -77 
+z
+" transform="scale(0.015625)"/>
+      <path id="Archivo-Medium-109" d="M 1824 -77 
+Q 1306 -77 957 112 
+Q 608 301 429 691 
+Q 250 1082 250 1683 
+Q 250 2291 429 2678 
+Q 608 3066 960 3254 
+Q 1312 3443 1837 3443 
+Q 2317 3443 2640 3260 
+Q 2963 3078 3129 2707 
+Q 3296 2336 3296 1773 
+L 3296 1517 
+L 934 1517 
+Q 947 1158 1043 918 
+Q 1139 678 1334 566 
+Q 1530 454 1830 454 
+Q 2016 454 2163 502 
+Q 2310 550 2412 643 
+Q 2515 736 2572 867 
+Q 2630 998 2630 1165 
+L 3283 1165 
+Q 3283 864 3180 633 
+Q 3078 403 2883 246 
+Q 2688 90 2419 6 
+Q 2150 -77 1824 -77 
+z
+M 947 2003 
+L 2598 2003 
+Q 2598 2253 2544 2422 
+Q 2490 2592 2387 2701 
+Q 2285 2810 2144 2858 
+Q 2003 2906 1824 2906 
+Q 1555 2906 1366 2810 
+Q 1178 2714 1075 2512 
+Q 973 2310 947 2003 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#Archivo-Medium-98"/>
+     <use xlink:href="#Archivo-Medium-151" transform="translate(67 0)"/>
+     <use xlink:href="#Archivo-Medium-189" transform="translate(125.296875 0)"/>
+     <use xlink:href="#Archivo-Medium-174" transform="translate(182.5 0)"/>
+     <use xlink:href="#Archivo-Medium-fe" transform="translate(216.09375 0)"/>
+     <use xlink:href="#Archivo-Medium-109" transform="translate(269.296875 0)"/>
+    </g>
+   </g>
+   <g id="text_6">
+    <!-- {document}. What we are after: {scope}. If the list is short enough, read it item by item; otherwise -->
+    <g style="fill: #2c3113" transform="translate(49.889764 39.455433) scale(0.0547 -0.0547)">
+     <defs>
+      <path id="FragmentMono-Regular-27" d="M 730 0 
+L 730 499 
+L 1677 499 
+L 1677 3974 
+L 730 3974 
+L 730 4474 
+L 3232 4474 
+L 3232 3974 
+L 2278 3974 
+L 2278 499 
+L 3232 499 
+L 3232 0 
+L 730 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="FragmentMono-Regular-13f" d="M 2413 2483 
+L 1542 2483 
+L 1542 3354 
+L 2413 3354 
+L 2413 2483 
+z
+M 1542 0 
+L 1542 870 
+L 2413 870 
+L 2413 -224 
+Q 2413 -608 2198 -832 
+Q 1984 -1056 1562 -1056 
+L 1446 -1056 
+L 1446 -730 
+L 1549 -730 
+Q 2054 -730 2054 -243 
+L 2054 0 
+L 1542 0 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#FragmentMono-Regular-15b"/>
+     <use xlink:href="#FragmentMono-Regular-85" transform="translate(61.796875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-b3" transform="translate(123.59375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-80" transform="translate(185.390625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-cd" transform="translate(247.1875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ac" transform="translate(308.984375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(370.78125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ad" transform="translate(432.578125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(494.375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-15c" transform="translate(556.171875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-13c" transform="translate(617.96875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(679.765625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-64" transform="translate(741.5625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-97" transform="translate(803.359375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-73" transform="translate(865.15625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(926.953125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(988.75 0)"/>
+     <use xlink:href="#FragmentMono-Regular-d8" transform="translate(1050.546875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(1112.34375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(1174.140625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-73" transform="translate(1235.9375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c0" transform="translate(1297.734375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(1359.53125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(1421.328125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-73" transform="translate(1483.125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-92" transform="translate(1544.921875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(1606.71875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(1668.515625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c0" transform="translate(1730.3125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-13e" transform="translate(1792.109375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(1853.90625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-15b" transform="translate(1915.703125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c4" transform="translate(1977.5 0)"/>
+     <use xlink:href="#FragmentMono-Regular-80" transform="translate(2039.296875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-b3" transform="translate(2101.09375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-bd" transform="translate(2162.890625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(2224.6875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-15c" transform="translate(2286.484375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-13c" transform="translate(2348.28125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(2410.078125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-27" transform="translate(2471.875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-92" transform="translate(2533.671875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(2595.46875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(2657.265625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-97" transform="translate(2719.0625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(2780.859375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(2842.65625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-a7" transform="translate(2904.453125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-99" transform="translate(2966.25 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c4" transform="translate(3028.046875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(3089.84375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(3151.640625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-99" transform="translate(3213.4375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c4" transform="translate(3275.234375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(3337.03125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c4" transform="translate(3398.828125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-97" transform="translate(3460.625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-b3" transform="translate(3522.421875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c0" transform="translate(3584.21875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(3646.015625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(3707.8125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(3769.609375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ad" transform="translate(3831.40625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-b3" transform="translate(3893.203125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-cd" transform="translate(3955 0)"/>
+     <use xlink:href="#FragmentMono-Regular-93" transform="translate(4016.796875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-97" transform="translate(4078.59375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-13d" transform="translate(4140.390625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(4202.1875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c0" transform="translate(4263.984375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(4325.78125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-73" transform="translate(4387.578125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-85" transform="translate(4449.375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(4511.171875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-99" transform="translate(4572.96875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(4634.765625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(4696.5625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-99" transform="translate(4758.359375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(4820.15625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(4881.953125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ac" transform="translate(4943.75 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(5005.546875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-7f" transform="translate(5067.34375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-de" transform="translate(5129.140625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(5190.9375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-99" transform="translate(5252.734375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(5314.53125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(5376.328125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ac" transform="translate(5438.125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-13f" transform="translate(5499.921875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(5561.71875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-b3" transform="translate(5623.515625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(5685.3125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-97" transform="translate(5747.109375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(5808.90625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c0" transform="translate(5870.703125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-d8" transform="translate(5932.5 0)"/>
+     <use xlink:href="#FragmentMono-Regular-99" transform="translate(5994.296875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c4" transform="translate(6056.09375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(6117.890625 0)"/>
+    </g>
+   </g>
+   <g id="text_7">
+    <!-- start from what you know and confirm it against the table of contents, summaries and the text. -->
+    <g style="fill: #2c3113" transform="translate(49.889764 47.255433) scale(0.0547 -0.0547)">
+     <defs>
+      <path id="FragmentMono-Regular-dd" d="M 3405 3354 
+L 2278 1734 
+L 3437 0 
+L 2803 0 
+L 1978 1274 
+L 1139 0 
+L 518 0 
+L 1702 1709 
+L 582 3354 
+L 1210 3354 
+L 1997 2150 
+L 2797 3354 
+L 3405 3354 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#FragmentMono-Regular-c4"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(61.796875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-73" transform="translate(123.59375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c0" transform="translate(185.390625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(247.1875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(308.984375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-92" transform="translate(370.78125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c0" transform="translate(432.578125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-b3" transform="translate(494.375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ac" transform="translate(556.171875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(617.96875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-d8" transform="translate(679.765625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-97" transform="translate(741.5625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-73" transform="translate(803.359375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(865.15625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(926.953125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-de" transform="translate(988.75 0)"/>
+     <use xlink:href="#FragmentMono-Regular-b3" transform="translate(1050.546875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-cd" transform="translate(1112.34375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(1174.140625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-a5" transform="translate(1235.9375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ad" transform="translate(1297.734375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-b3" transform="translate(1359.53125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-d8" transform="translate(1421.328125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(1483.125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-73" transform="translate(1544.921875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ad" transform="translate(1606.71875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-85" transform="translate(1668.515625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(1730.3125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-80" transform="translate(1792.109375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-b3" transform="translate(1853.90625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ad" transform="translate(1915.703125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-92" transform="translate(1977.5 0)"/>
+     <use xlink:href="#FragmentMono-Regular-99" transform="translate(2039.296875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c0" transform="translate(2101.09375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ac" transform="translate(2162.890625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(2224.6875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-99" transform="translate(2286.484375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(2348.28125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(2410.078125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-73" transform="translate(2471.875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-93" transform="translate(2533.671875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-73" transform="translate(2595.46875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-99" transform="translate(2657.265625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ad" transform="translate(2719.0625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c4" transform="translate(2780.859375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(2842.65625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(2904.453125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(2966.25 0)"/>
+     <use xlink:href="#FragmentMono-Regular-97" transform="translate(3028.046875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(3089.84375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(3151.640625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(3213.4375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-73" transform="translate(3275.234375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-7f" transform="translate(3337.03125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-a7" transform="translate(3398.828125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(3460.625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(3522.421875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-b3" transform="translate(3584.21875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-92" transform="translate(3646.015625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(3707.8125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-80" transform="translate(3769.609375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-b3" transform="translate(3831.40625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ad" transform="translate(3893.203125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(3955 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(4016.796875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ad" transform="translate(4078.59375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(4140.390625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c4" transform="translate(4202.1875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-13d" transform="translate(4263.984375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(4325.78125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c4" transform="translate(4387.578125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-cd" transform="translate(4449.375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ac" transform="translate(4511.171875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ac" transform="translate(4572.96875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-73" transform="translate(4634.765625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c0" transform="translate(4696.5625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-99" transform="translate(4758.359375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(4820.15625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c4" transform="translate(4881.953125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(4943.75 0)"/>
+     <use xlink:href="#FragmentMono-Regular-73" transform="translate(5005.546875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ad" transform="translate(5067.34375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-85" transform="translate(5129.140625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(5190.9375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(5252.734375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-97" transform="translate(5314.53125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(5376.328125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(5438.125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(5499.921875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(5561.71875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-dd" transform="translate(5623.515625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(5685.3125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-13c" transform="translate(5747.109375 0)"/>
+    </g>
+   </g>
+   <g id="text_8">
+    <!-- Decisions -->
+    <g style="fill: #2c3113" transform="translate(4.535433 62.075433) scale(0.06 -0.06)">
+     <defs>
+      <path id="Archivo-Medium-24" d="M 518 0 
+L 518 4390 
+L 2214 4390 
+Q 2893 4390 3373 4156 
+Q 3853 3923 4112 3440 
+Q 4371 2957 4371 2195 
+Q 4371 1440 4112 953 
+Q 3853 467 3373 233 
+Q 2893 0 2214 0 
+L 518 0 
+z
+M 1235 614 
+L 2208 614 
+Q 2547 614 2812 704 
+Q 3078 794 3260 979 
+Q 3443 1165 3536 1449 
+Q 3629 1734 3629 2125 
+L 3629 2259 
+Q 3629 2656 3536 2941 
+Q 3443 3226 3260 3411 
+Q 3078 3597 2812 3686 
+Q 2547 3776 2208 3776 
+L 1235 3776 
+L 1235 614 
+z
+" transform="scale(0.015625)"/>
+      <path id="Archivo-Medium-129" d="M 429 3949 
+L 429 4627 
+L 1094 4627 
+L 1094 3949 
+L 429 3949 
+z
+M 429 0 
+L 429 3366 
+L 1094 3366 
+L 1094 0 
+L 429 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="Archivo-Medium-148" d="M 429 0 
+L 429 3366 
+L 979 3366 
+L 1037 2886 
+L 1082 2886 
+Q 1203 3072 1369 3193 
+Q 1536 3315 1737 3379 
+Q 1939 3443 2182 3443 
+Q 2502 3443 2745 3331 
+Q 2989 3219 3126 2969 
+Q 3264 2720 3264 2298 
+L 3264 0 
+L 2598 0 
+L 2598 2195 
+Q 2598 2387 2550 2515 
+Q 2502 2643 2412 2720 
+Q 2323 2797 2201 2829 
+Q 2080 2861 1933 2861 
+Q 1702 2861 1513 2749 
+Q 1325 2637 1209 2438 
+Q 1094 2240 1094 1971 
+L 1094 0 
+L 429 0 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#Archivo-Medium-24"/>
+     <use xlink:href="#Archivo-Medium-109" transform="translate(73.09375 0)"/>
+     <use xlink:href="#Archivo-Medium-fe" transform="translate(128.5 0)"/>
+     <use xlink:href="#Archivo-Medium-129" transform="translate(181.703125 0)"/>
+     <use xlink:href="#Archivo-Medium-17a" transform="translate(205.5 0)"/>
+     <use xlink:href="#Archivo-Medium-129" transform="translate(257.90625 0)"/>
+     <use xlink:href="#Archivo-Medium-151" transform="translate(281.703125 0)"/>
+     <use xlink:href="#Archivo-Medium-148" transform="translate(340 0)"/>
+     <use xlink:href="#Archivo-Medium-17a" transform="translate(397.296875 0)"/>
+    </g>
+   </g>
+   <g id="text_9">
+    <!-- For each item: attach it to a concept already in the bank (same meaning and same category), as a new -->
+    <g style="fill: #2c3113" transform="translate(49.889764 62.075433) scale(0.0547 -0.0547)">
+     <defs>
+      <path id="FragmentMono-Regular-20" d="M 3226 2029 
+L 1370 2029 
+L 1370 0 
+L 774 0 
+L 774 4474 
+L 3533 4474 
+L 3533 3949 
+L 1370 3949 
+L 1370 2554 
+L 3226 2554 
+L 3226 2029 
+z
+" transform="scale(0.015625)"/>
+      <path id="FragmentMono-Regular-159" d="M 2413 4992 
+L 2989 4992 
+Q 1920 3770 1920 2240 
+Q 1920 710 2989 -512 
+L 2413 -512 
+Q 1952 6 1677 726 
+Q 1402 1446 1402 2240 
+Q 1402 3034 1677 3754 
+Q 1952 4474 2413 4992 
+z
+" transform="scale(0.015625)"/>
+      <path id="FragmentMono-Regular-15a" d="M 1542 -518 
+L 966 -518 
+Q 2035 704 2035 2234 
+Q 2035 3763 966 4986 
+L 1542 4986 
+Q 2003 4467 2278 3747 
+Q 2554 3027 2554 2234 
+Q 2554 1440 2278 720 
+Q 2003 0 1542 -518 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#FragmentMono-Regular-20"/>
+     <use xlink:href="#FragmentMono-Regular-b3" transform="translate(61.796875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c0" transform="translate(123.59375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(185.390625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(247.1875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-73" transform="translate(308.984375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-80" transform="translate(370.78125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-97" transform="translate(432.578125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(494.375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-99" transform="translate(556.171875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(617.96875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(679.765625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ac" transform="translate(741.5625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-13e" transform="translate(803.359375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(865.15625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-73" transform="translate(926.953125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(988.75 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(1050.546875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-73" transform="translate(1112.34375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-80" transform="translate(1174.140625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-97" transform="translate(1235.9375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(1297.734375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-99" transform="translate(1359.53125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(1421.328125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(1483.125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(1544.921875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-b3" transform="translate(1606.71875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(1668.515625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-73" transform="translate(1730.3125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(1792.109375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-80" transform="translate(1853.90625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-b3" transform="translate(1915.703125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ad" transform="translate(1977.5 0)"/>
+     <use xlink:href="#FragmentMono-Regular-80" transform="translate(2039.296875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(2101.09375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-bd" transform="translate(2162.890625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(2224.6875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(2286.484375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-73" transform="translate(2348.28125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-a7" transform="translate(2410.078125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c0" transform="translate(2471.875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(2533.671875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-73" transform="translate(2595.46875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-85" transform="translate(2657.265625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-de" transform="translate(2719.0625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(2780.859375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-99" transform="translate(2842.65625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ad" transform="translate(2904.453125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(2966.25 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(3028.046875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-97" transform="translate(3089.84375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(3151.640625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(3213.4375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-7f" transform="translate(3275.234375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-73" transform="translate(3337.03125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ad" transform="translate(3398.828125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-a5" transform="translate(3460.625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(3522.421875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-159" transform="translate(3584.21875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c4" transform="translate(3646.015625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-73" transform="translate(3707.8125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ac" transform="translate(3769.609375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(3831.40625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(3893.203125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ac" transform="translate(3955 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(4016.796875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-73" transform="translate(4078.59375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ad" transform="translate(4140.390625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-99" transform="translate(4202.1875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ad" transform="translate(4263.984375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-93" transform="translate(4325.78125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(4387.578125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-73" transform="translate(4449.375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ad" transform="translate(4511.171875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-85" transform="translate(4572.96875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(4634.765625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c4" transform="translate(4696.5625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-73" transform="translate(4758.359375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ac" transform="translate(4820.15625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(4881.953125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(4943.75 0)"/>
+     <use xlink:href="#FragmentMono-Regular-80" transform="translate(5005.546875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-73" transform="translate(5067.34375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(5129.140625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(5190.9375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-93" transform="translate(5252.734375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-b3" transform="translate(5314.53125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c0" transform="translate(5376.328125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-de" transform="translate(5438.125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-15a" transform="translate(5499.921875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-13d" transform="translate(5561.71875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(5623.515625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-73" transform="translate(5685.3125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c4" transform="translate(5747.109375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(5808.90625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-73" transform="translate(5870.703125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(5932.5 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ad" transform="translate(5994.296875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(6056.09375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-d8" transform="translate(6117.890625 0)"/>
+    </g>
+   </g>
+   <g id="text_10">
+    <!-- source entry; add a new concept, in the category it really belongs to, whatever the source calls it; -->
+    <g style="fill: #2c3113" transform="translate(49.889764 69.875433) scale(0.0547 -0.0547)">
+     <use xlink:href="#FragmentMono-Regular-c4"/>
+     <use xlink:href="#FragmentMono-Regular-b3" transform="translate(61.796875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-cd" transform="translate(123.59375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c0" transform="translate(185.390625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-80" transform="translate(247.1875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(308.984375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(370.78125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(432.578125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ad" transform="translate(494.375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(556.171875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c0" transform="translate(617.96875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-de" transform="translate(679.765625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-13f" transform="translate(741.5625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(803.359375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-73" transform="translate(865.15625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-85" transform="translate(926.953125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-85" transform="translate(988.75 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(1050.546875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-73" transform="translate(1112.34375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(1174.140625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ad" transform="translate(1235.9375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(1297.734375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-d8" transform="translate(1359.53125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(1421.328125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-80" transform="translate(1483.125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-b3" transform="translate(1544.921875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ad" transform="translate(1606.71875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-80" transform="translate(1668.515625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(1730.3125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-bd" transform="translate(1792.109375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(1853.90625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-13d" transform="translate(1915.703125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(1977.5 0)"/>
+     <use xlink:href="#FragmentMono-Regular-99" transform="translate(2039.296875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ad" transform="translate(2101.09375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(2162.890625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(2224.6875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-97" transform="translate(2286.484375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(2348.28125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(2410.078125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-80" transform="translate(2471.875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-73" transform="translate(2533.671875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(2595.46875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(2657.265625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-93" transform="translate(2719.0625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-b3" transform="translate(2780.859375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c0" transform="translate(2842.65625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-de" transform="translate(2904.453125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(2966.25 0)"/>
+     <use xlink:href="#FragmentMono-Regular-99" transform="translate(3028.046875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(3089.84375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(3151.640625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c0" transform="translate(3213.4375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(3275.234375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-73" transform="translate(3337.03125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-a7" transform="translate(3398.828125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-a7" transform="translate(3460.625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-de" transform="translate(3522.421875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(3584.21875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-7f" transform="translate(3646.015625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(3707.8125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-a7" transform="translate(3769.609375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-b3" transform="translate(3831.40625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ad" transform="translate(3893.203125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-93" transform="translate(3955 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c4" transform="translate(4016.796875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(4078.59375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(4140.390625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-b3" transform="translate(4202.1875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-13d" transform="translate(4263.984375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(4325.78125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-d8" transform="translate(4387.578125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-97" transform="translate(4449.375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-73" transform="translate(4511.171875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(4572.96875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(4634.765625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-d7" transform="translate(4696.5625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(4758.359375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c0" transform="translate(4820.15625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(4881.953125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(4943.75 0)"/>
+     <use xlink:href="#FragmentMono-Regular-97" transform="translate(5005.546875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(5067.34375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(5129.140625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c4" transform="translate(5190.9375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-b3" transform="translate(5252.734375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-cd" transform="translate(5314.53125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c0" transform="translate(5376.328125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-80" transform="translate(5438.125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(5499.921875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(5561.71875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-80" transform="translate(5623.515625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-73" transform="translate(5685.3125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-a7" transform="translate(5747.109375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-a7" transform="translate(5808.90625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c4" transform="translate(5870.703125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(5932.5 0)"/>
+     <use xlink:href="#FragmentMono-Regular-99" transform="translate(5994.296875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(6056.09375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-13f" transform="translate(6117.890625 0)"/>
+    </g>
+   </g>
+   <g id="text_11">
+    <!-- or skip it if it is too niche to be a reason on its own or depends on accepting a religious doctrine. -->
+    <g style="fill: #2c3113" transform="translate(49.889764 77.675433) scale(0.0547 -0.0547)">
+     <use xlink:href="#FragmentMono-Regular-b3"/>
+     <use xlink:href="#FragmentMono-Regular-c0" transform="translate(61.796875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(123.59375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c4" transform="translate(185.390625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-a5" transform="translate(247.1875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-99" transform="translate(308.984375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-bd" transform="translate(370.78125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(432.578125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-99" transform="translate(494.375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(556.171875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(617.96875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-99" transform="translate(679.765625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-92" transform="translate(741.5625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(803.359375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-99" transform="translate(865.15625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(926.953125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(988.75 0)"/>
+     <use xlink:href="#FragmentMono-Regular-99" transform="translate(1050.546875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c4" transform="translate(1112.34375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(1174.140625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(1235.9375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-b3" transform="translate(1297.734375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-b3" transform="translate(1359.53125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(1421.328125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ad" transform="translate(1483.125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-99" transform="translate(1544.921875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-80" transform="translate(1606.71875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-97" transform="translate(1668.515625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(1730.3125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(1792.109375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(1853.90625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-b3" transform="translate(1915.703125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(1977.5 0)"/>
+     <use xlink:href="#FragmentMono-Regular-7f" transform="translate(2039.296875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(2101.09375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(2162.890625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-73" transform="translate(2224.6875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(2286.484375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c0" transform="translate(2348.28125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(2410.078125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-73" transform="translate(2471.875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c4" transform="translate(2533.671875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-b3" transform="translate(2595.46875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ad" transform="translate(2657.265625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(2719.0625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-b3" transform="translate(2780.859375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ad" transform="translate(2842.65625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(2904.453125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-99" transform="translate(2966.25 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(3028.046875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c4" transform="translate(3089.84375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(3151.640625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-b3" transform="translate(3213.4375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-d8" transform="translate(3275.234375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ad" transform="translate(3337.03125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(3398.828125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-b3" transform="translate(3460.625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c0" transform="translate(3522.421875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(3584.21875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-85" transform="translate(3646.015625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(3707.8125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-bd" transform="translate(3769.609375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(3831.40625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ad" transform="translate(3893.203125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-85" transform="translate(3955 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c4" transform="translate(4016.796875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(4078.59375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-b3" transform="translate(4140.390625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ad" transform="translate(4202.1875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(4263.984375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-73" transform="translate(4325.78125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-80" transform="translate(4387.578125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-80" transform="translate(4449.375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(4511.171875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-bd" transform="translate(4572.96875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(4634.765625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-99" transform="translate(4696.5625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ad" transform="translate(4758.359375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-93" transform="translate(4820.15625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(4881.953125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-73" transform="translate(4943.75 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(5005.546875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c0" transform="translate(5067.34375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(5129.140625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-a7" transform="translate(5190.9375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-99" transform="translate(5252.734375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-93" transform="translate(5314.53125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-99" transform="translate(5376.328125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-b3" transform="translate(5438.125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-cd" transform="translate(5499.921875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c4" transform="translate(5561.71875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(5623.515625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-85" transform="translate(5685.3125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-b3" transform="translate(5747.109375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-80" transform="translate(5808.90625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(5870.703125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c0" transform="translate(5932.5 0)"/>
+     <use xlink:href="#FragmentMono-Regular-99" transform="translate(5994.296875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ad" transform="translate(6056.09375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(6117.890625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-13c" transform="translate(6179.6875 0)"/>
+    </g>
+   </g>
+   <g id="text_12">
+    <!-- Naming -->
+    <g style="fill: #2c3113" transform="translate(4.535433 92.495433) scale(0.06 -0.06)">
+     <defs>
+      <path id="Archivo-Medium-66" d="M 518 0 
+L 518 4390 
+L 1210 4390 
+L 3213 1638 
+Q 3251 1600 3299 1529 
+Q 3347 1459 3392 1388 
+Q 3437 1318 3456 1274 
+L 3488 1274 
+Q 3488 1370 3488 1459 
+Q 3488 1549 3488 1638 
+L 3488 4390 
+L 4179 4390 
+L 4179 0 
+L 3514 0 
+L 1485 2784 
+Q 1434 2861 1357 2979 
+Q 1280 3098 1242 3162 
+L 1210 3162 
+Q 1210 3072 1210 2979 
+Q 1210 2886 1210 2784 
+L 1210 0 
+L 518 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="Archivo-Medium-147" d="M 429 0 
+L 429 3366 
+L 979 3366 
+L 1037 2886 
+L 1082 2886 
+Q 1197 3072 1347 3193 
+Q 1498 3315 1686 3379 
+Q 1875 3443 2093 3443 
+Q 2406 3443 2640 3315 
+Q 2874 3187 2995 2886 
+L 3040 2886 
+Q 3155 3066 3308 3190 
+Q 3462 3315 3657 3379 
+Q 3853 3443 4077 3443 
+Q 4378 3443 4608 3337 
+Q 4838 3232 4972 2985 
+Q 5107 2739 5107 2330 
+L 5107 0 
+L 4442 0 
+L 4442 2208 
+Q 4442 2400 4397 2525 
+Q 4352 2650 4275 2723 
+Q 4198 2797 4089 2829 
+Q 3981 2861 3853 2861 
+Q 3642 2861 3475 2749 
+Q 3309 2637 3206 2438 
+Q 3104 2240 3104 1971 
+L 3104 0 
+L 2438 0 
+L 2438 2208 
+Q 2438 2400 2393 2525 
+Q 2349 2650 2272 2723 
+Q 2195 2797 2086 2829 
+Q 1978 2861 1856 2861 
+Q 1645 2861 1472 2749 
+Q 1299 2637 1196 2438 
+Q 1094 2240 1094 1971 
+L 1094 0 
+L 429 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="Archivo-Medium-11f" d="M 992 -1165 
+Q 762 -1165 560 -1069 
+Q 358 -973 236 -793 
+Q 115 -614 115 -358 
+Q 115 -77 272 99 
+Q 429 275 640 365 
+Q 486 435 393 569 
+Q 301 704 301 877 
+Q 301 1114 473 1261 
+Q 646 1408 877 1453 
+Q 653 1600 528 1824 
+Q 403 2048 403 2330 
+Q 403 2669 563 2915 
+Q 723 3162 1040 3302 
+Q 1357 3443 1811 3443 
+Q 2010 3443 2186 3414 
+Q 2362 3386 2502 3334 
+Q 2726 3450 2822 3613 
+Q 2918 3776 2938 3917 
+L 3590 3917 
+Q 3590 3706 3504 3536 
+Q 3418 3366 3267 3254 
+Q 3117 3142 2906 3098 
+Q 3066 2950 3146 2755 
+Q 3226 2560 3226 2330 
+Q 3226 1997 3072 1747 
+Q 2918 1498 2608 1357 
+Q 2298 1216 1843 1216 
+L 1318 1216 
+Q 1165 1216 1072 1152 
+Q 979 1088 979 960 
+Q 979 851 1068 780 
+Q 1158 710 1306 710 
+L 2726 710 
+Q 3098 710 3341 464 
+Q 3584 218 3584 -166 
+Q 3584 -448 3440 -675 
+Q 3296 -902 3037 -1033 
+Q 2778 -1165 2438 -1165 
+L 992 -1165 
+z
+M 1210 -672 
+L 2432 -672 
+Q 2566 -672 2675 -621 
+Q 2784 -570 2848 -477 
+Q 2912 -384 2912 -269 
+Q 2912 -77 2793 32 
+Q 2675 141 2502 141 
+L 1210 141 
+Q 1030 141 908 22 
+Q 787 -96 787 -269 
+Q 787 -448 905 -560 
+Q 1024 -672 1210 -672 
+z
+M 1818 1696 
+Q 2195 1696 2380 1865 
+Q 2566 2035 2566 2330 
+Q 2566 2630 2380 2793 
+Q 2195 2957 1818 2957 
+Q 1440 2957 1254 2793 
+Q 1069 2630 1069 2330 
+Q 1069 2138 1149 1994 
+Q 1229 1850 1398 1773 
+Q 1568 1696 1818 1696 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#Archivo-Medium-66"/>
+     <use xlink:href="#Archivo-Medium-e1" transform="translate(73.40625 0)"/>
+     <use xlink:href="#Archivo-Medium-147" transform="translate(128.40625 0)"/>
+     <use xlink:href="#Archivo-Medium-129" transform="translate(214.40625 0)"/>
+     <use xlink:href="#Archivo-Medium-148" transform="translate(238.203125 0)"/>
+     <use xlink:href="#Archivo-Medium-11f" transform="translate(295.5 0)"/>
+    </g>
+   </g>
+   <g id="text_13">
+    <!-- Short, general, modern nouns; rights and requirements named as such (right to ..., duty to ..., -->
+    <g style="fill: #2c3113" transform="translate(49.889764 92.495433) scale(0.0547 -0.0547)">
+     <defs>
+      <path id="FragmentMono-Regular-50" d="M 3533 3181 
+L 2957 3181 
+Q 2944 3565 2713 3817 
+Q 2483 4070 2016 4070 
+Q 1555 4070 1315 3865 
+Q 1075 3661 1075 3360 
+Q 1075 2822 1683 2682 
+L 2598 2470 
+Q 3123 2349 3392 2029 
+Q 3661 1709 3661 1274 
+Q 3661 832 3459 521 
+Q 3258 211 2902 48 
+Q 2547 -115 2074 -115 
+Q 1242 -115 803 297 
+Q 365 710 352 1427 
+L 928 1427 
+Q 934 979 1228 697 
+Q 1523 416 2086 416 
+Q 2592 416 2825 633 
+Q 3059 851 3059 1190 
+Q 3059 1491 2896 1664 
+Q 2733 1837 2400 1914 
+L 1472 2131 
+Q 986 2246 730 2544 
+Q 474 2842 474 3302 
+Q 474 3680 666 3965 
+Q 858 4250 1206 4413 
+Q 1555 4576 2035 4576 
+Q 2502 4576 2838 4403 
+Q 3174 4230 3353 3932 
+Q 3533 3635 3533 3264 
+L 3533 3181 
+z
+" transform="scale(0.015625)"/>
+      <path id="FragmentMono-Regular-bf" d="M 3398 3354 
+L 3398 -1395 
+L 2867 -1395 
+L 2867 422 
+Q 2682 134 2429 9 
+Q 2176 -115 1830 -115 
+Q 1382 -115 1059 102 
+Q 736 320 566 713 
+Q 397 1107 397 1632 
+Q 397 2144 560 2557 
+Q 723 2970 1049 3213 
+Q 1376 3456 1856 3456 
+Q 2541 3456 2925 2912 
+L 2925 3354 
+L 3398 3354 
+z
+M 1933 2957 
+Q 1619 2957 1398 2787 
+Q 1178 2618 1066 2326 
+Q 954 2035 954 1670 
+Q 954 1331 1059 1036 
+Q 1165 742 1382 563 
+Q 1600 384 1933 384 
+Q 2272 384 2477 573 
+Q 2682 762 2774 1053 
+Q 2867 1344 2867 1651 
+Q 2867 1984 2771 2281 
+Q 2675 2579 2470 2768 
+Q 2266 2957 1933 2957 
+z
+" transform="scale(0.015625)"/>
+      <path id="FragmentMono-Regular-24a" transform="scale(0.015625)"/>
+      <path id="FragmentMono-Regular-12c" d="M -5344 870 
+L -4473 870 
+L -4473 0 
+L -5344 0 
+L -5344 870 
+z
+M -2413 870 
+L -1542 870 
+L -1542 0 
+L -2413 0 
+L -2413 870 
+z
+M 518 870 
+L 1389 870 
+L 1389 0 
+L 518 0 
+L 518 870 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#FragmentMono-Regular-50"/>
+     <use xlink:href="#FragmentMono-Regular-97" transform="translate(61.796875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-b3" transform="translate(123.59375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c0" transform="translate(185.390625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(247.1875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-13d" transform="translate(308.984375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(370.78125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-93" transform="translate(432.578125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(494.375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ad" transform="translate(556.171875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(617.96875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c0" transform="translate(679.765625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-73" transform="translate(741.5625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-a7" transform="translate(803.359375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-13d" transform="translate(865.15625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(926.953125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ac" transform="translate(988.75 0)"/>
+     <use xlink:href="#FragmentMono-Regular-b3" transform="translate(1050.546875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-85" transform="translate(1112.34375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(1174.140625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c0" transform="translate(1235.9375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ad" transform="translate(1297.734375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(1359.53125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ad" transform="translate(1421.328125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-b3" transform="translate(1483.125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-cd" transform="translate(1544.921875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ad" transform="translate(1606.71875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c4" transform="translate(1668.515625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-13f" transform="translate(1730.3125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(1792.109375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c0" transform="translate(1853.90625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-99" transform="translate(1915.703125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-93" transform="translate(1977.5 0)"/>
+     <use xlink:href="#FragmentMono-Regular-97" transform="translate(2039.296875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(2101.09375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c4" transform="translate(2162.890625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(2224.6875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-73" transform="translate(2286.484375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ad" transform="translate(2348.28125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-85" transform="translate(2410.078125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(2471.875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c0" transform="translate(2533.671875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(2595.46875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-bf" transform="translate(2657.265625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-cd" transform="translate(2719.0625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-99" transform="translate(2780.859375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c0" transform="translate(2842.65625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(2904.453125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ac" transform="translate(2966.25 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(3028.046875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ad" transform="translate(3089.84375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(3151.640625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c4" transform="translate(3213.4375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(3275.234375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ad" transform="translate(3337.03125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-73" transform="translate(3398.828125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ac" transform="translate(3460.625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(3522.421875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-85" transform="translate(3584.21875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(3646.015625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-73" transform="translate(3707.8125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c4" transform="translate(3769.609375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(3831.40625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c4" transform="translate(3893.203125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-cd" transform="translate(3955 0)"/>
+     <use xlink:href="#FragmentMono-Regular-80" transform="translate(4016.796875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-97" transform="translate(4078.59375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(4140.390625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-159" transform="translate(4202.1875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c0" transform="translate(4263.984375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-99" transform="translate(4325.78125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-93" transform="translate(4387.578125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-97" transform="translate(4449.375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(4511.171875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(4572.96875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(4634.765625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-b3" transform="translate(4696.5625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(4758.359375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-24a" transform="translate(4820.15625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-24a" transform="translate(4881.953125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-12c" transform="translate(4943.75 0)"/>
+     <use xlink:href="#FragmentMono-Regular-13d" transform="translate(5005.546875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(5067.34375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-85" transform="translate(5129.140625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-cd" transform="translate(5190.9375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(5252.734375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-de" transform="translate(5314.53125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(5376.328125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(5438.125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-b3" transform="translate(5499.921875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(5561.71875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-24a" transform="translate(5623.515625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-24a" transform="translate(5685.3125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-12c" transform="translate(5747.109375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-13d" transform="translate(5808.90625 0)"/>
+    </g>
+   </g>
+   <g id="text_14">
+    <!-- prohibition on ...). The same word can name different concepts in different categories, such as -->
+    <g style="fill: #2c3113" transform="translate(49.889764 100.295433) scale(0.0547 -0.0547)">
+     <use xlink:href="#FragmentMono-Regular-bd"/>
+     <use xlink:href="#FragmentMono-Regular-c0" transform="translate(61.796875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-b3" transform="translate(123.59375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-97" transform="translate(185.390625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-99" transform="translate(247.1875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-7f" transform="translate(308.984375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-99" transform="translate(370.78125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(432.578125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-99" transform="translate(494.375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-b3" transform="translate(556.171875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ad" transform="translate(617.96875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(679.765625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-b3" transform="translate(741.5625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ad" transform="translate(803.359375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(865.15625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-24a" transform="translate(926.953125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-24a" transform="translate(988.75 0)"/>
+     <use xlink:href="#FragmentMono-Regular-12c" transform="translate(1050.546875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-15a" transform="translate(1112.34375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-13c" transform="translate(1174.140625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(1235.9375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-56" transform="translate(1297.734375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-97" transform="translate(1359.53125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(1421.328125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(1483.125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c4" transform="translate(1544.921875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-73" transform="translate(1606.71875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ac" transform="translate(1668.515625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(1730.3125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(1792.109375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-d8" transform="translate(1853.90625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-b3" transform="translate(1915.703125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c0" transform="translate(1977.5 0)"/>
+     <use xlink:href="#FragmentMono-Regular-85" transform="translate(2039.296875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(2101.09375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-80" transform="translate(2162.890625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-73" transform="translate(2224.6875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ad" transform="translate(2286.484375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(2348.28125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ad" transform="translate(2410.078125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-73" transform="translate(2471.875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ac" transform="translate(2533.671875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(2595.46875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(2657.265625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-85" transform="translate(2719.0625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-99" transform="translate(2780.859375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-92" transform="translate(2842.65625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-92" transform="translate(2904.453125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(2966.25 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c0" transform="translate(3028.046875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(3089.84375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ad" transform="translate(3151.640625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(3213.4375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(3275.234375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-80" transform="translate(3337.03125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-b3" transform="translate(3398.828125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ad" transform="translate(3460.625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-80" transform="translate(3522.421875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(3584.21875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-bd" transform="translate(3646.015625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(3707.8125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c4" transform="translate(3769.609375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(3831.40625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-99" transform="translate(3893.203125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ad" transform="translate(3955 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(4016.796875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-85" transform="translate(4078.59375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-99" transform="translate(4140.390625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-92" transform="translate(4202.1875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-92" transform="translate(4263.984375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(4325.78125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c0" transform="translate(4387.578125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(4449.375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ad" transform="translate(4511.171875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(4572.96875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(4634.765625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-80" transform="translate(4696.5625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-73" transform="translate(4758.359375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(4820.15625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(4881.953125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-93" transform="translate(4943.75 0)"/>
+     <use xlink:href="#FragmentMono-Regular-b3" transform="translate(5005.546875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c0" transform="translate(5067.34375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-99" transform="translate(5129.140625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(5190.9375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c4" transform="translate(5252.734375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-13d" transform="translate(5314.53125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(5376.328125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c4" transform="translate(5438.125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-cd" transform="translate(5499.921875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-80" transform="translate(5561.71875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-97" transform="translate(5623.515625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(5685.3125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-73" transform="translate(5747.109375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c4" transform="translate(5808.90625 0)"/>
+    </g>
+   </g>
+   <g id="text_15">
+    <!-- honesty as a value and as a virtue: give each its own entry when its role differs. -->
+    <g style="fill: #2c3113" transform="translate(49.889764 108.095433) scale(0.0547 -0.0547)">
+     <use xlink:href="#FragmentMono-Regular-97"/>
+     <use xlink:href="#FragmentMono-Regular-b3" transform="translate(61.796875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ad" transform="translate(123.59375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(185.390625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c4" transform="translate(247.1875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(308.984375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-de" transform="translate(370.78125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(432.578125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-73" transform="translate(494.375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c4" transform="translate(556.171875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(617.96875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-73" transform="translate(679.765625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(741.5625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-d7" transform="translate(803.359375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-73" transform="translate(865.15625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-a7" transform="translate(926.953125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-cd" transform="translate(988.75 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(1050.546875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(1112.34375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-73" transform="translate(1174.140625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ad" transform="translate(1235.9375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-85" transform="translate(1297.734375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(1359.53125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-73" transform="translate(1421.328125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c4" transform="translate(1483.125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(1544.921875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-73" transform="translate(1606.71875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(1668.515625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-d7" transform="translate(1730.3125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-99" transform="translate(1792.109375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c0" transform="translate(1853.90625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(1915.703125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-cd" transform="translate(1977.5 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(2039.296875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-13e" transform="translate(2101.09375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(2162.890625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-93" transform="translate(2224.6875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-99" transform="translate(2286.484375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-d7" transform="translate(2348.28125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(2410.078125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(2471.875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(2533.671875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-73" transform="translate(2595.46875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-80" transform="translate(2657.265625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-97" transform="translate(2719.0625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(2780.859375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-99" transform="translate(2842.65625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(2904.453125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c4" transform="translate(2966.25 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(3028.046875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-b3" transform="translate(3089.84375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-d8" transform="translate(3151.640625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ad" transform="translate(3213.4375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(3275.234375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(3337.03125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ad" transform="translate(3398.828125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(3460.625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c0" transform="translate(3522.421875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-de" transform="translate(3584.21875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(3646.015625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-d8" transform="translate(3707.8125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-97" transform="translate(3769.609375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(3831.40625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ad" transform="translate(3893.203125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(3955 0)"/>
+     <use xlink:href="#FragmentMono-Regular-99" transform="translate(4016.796875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(4078.59375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c4" transform="translate(4140.390625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(4202.1875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c0" transform="translate(4263.984375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-b3" transform="translate(4325.78125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-a7" transform="translate(4387.578125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(4449.375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(4511.171875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-85" transform="translate(4572.96875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-99" transform="translate(4634.765625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-92" transform="translate(4696.5625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-92" transform="translate(4758.359375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(4820.15625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c0" transform="translate(4881.953125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c4" transform="translate(4943.75 0)"/>
+     <use xlink:href="#FragmentMono-Regular-13c" transform="translate(5005.546875 0)"/>
+    </g>
+   </g>
+   <g id="text_16">
+    <!-- Flags -->
+    <g style="fill: #2c3113" transform="translate(4.535433 122.915433) scale(0.06 -0.06)">
+     <defs>
+      <path id="Archivo-Medium-3e" d="M 518 0 
+L 518 4390 
+L 3654 4390 
+L 3654 3776 
+L 1235 3776 
+L 1235 2477 
+L 3424 2477 
+L 3424 1869 
+L 1235 1869 
+L 1235 0 
+L 518 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="Archivo-Medium-140" d="M 429 0 
+L 429 4627 
+L 1094 4627 
+L 1094 0 
+L 429 0 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#Archivo-Medium-3e"/>
+     <use xlink:href="#Archivo-Medium-140" transform="translate(61.09375 0)"/>
+     <use xlink:href="#Archivo-Medium-e1" transform="translate(84.890625 0)"/>
+     <use xlink:href="#Archivo-Medium-11f" transform="translate(139.890625 0)"/>
+     <use xlink:href="#Archivo-Medium-17a" transform="translate(197.1875 0)"/>
+    </g>
+   </g>
+   <g id="text_17">
+    <!-- Only add; never rename, move, merge or delete a concept. If you think one should change, or you are -->
+    <g style="fill: #2c3113" transform="translate(49.889764 122.915433) scale(0.0547 -0.0547)">
+     <defs>
+      <path id="FragmentMono-Regular-3f" d="M 1978 4576 
+Q 2803 4576 3260 3958 
+Q 3718 3341 3718 2227 
+Q 3718 1114 3260 499 
+Q 2803 -115 1978 -115 
+Q 1152 -115 694 499 
+Q 237 1114 237 2227 
+Q 237 3341 694 3958 
+Q 1152 4576 1978 4576 
+z
+M 1978 4051 
+Q 1453 4051 1155 3568 
+Q 858 3085 858 2227 
+Q 858 1376 1155 893 
+Q 1453 410 1978 410 
+Q 2509 410 2803 893 
+Q 3098 1376 3098 2227 
+Q 3098 3085 2803 3568 
+Q 2509 4051 1978 4051 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#FragmentMono-Regular-3f"/>
+     <use xlink:href="#FragmentMono-Regular-ad" transform="translate(61.796875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-a7" transform="translate(123.59375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-de" transform="translate(185.390625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(247.1875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-73" transform="translate(308.984375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-85" transform="translate(370.78125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-85" transform="translate(432.578125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-13f" transform="translate(494.375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(556.171875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ad" transform="translate(617.96875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(679.765625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-d7" transform="translate(741.5625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(803.359375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c0" transform="translate(865.15625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(926.953125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c0" transform="translate(988.75 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(1050.546875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ad" transform="translate(1112.34375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-73" transform="translate(1174.140625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ac" transform="translate(1235.9375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(1297.734375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-13d" transform="translate(1359.53125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(1421.328125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ac" transform="translate(1483.125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-b3" transform="translate(1544.921875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-d7" transform="translate(1606.71875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(1668.515625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-13d" transform="translate(1730.3125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(1792.109375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ac" transform="translate(1853.90625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(1915.703125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c0" transform="translate(1977.5 0)"/>
+     <use xlink:href="#FragmentMono-Regular-93" transform="translate(2039.296875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(2101.09375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(2162.890625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-b3" transform="translate(2224.6875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c0" transform="translate(2286.484375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(2348.28125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-85" transform="translate(2410.078125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(2471.875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-a7" transform="translate(2533.671875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(2595.46875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(2657.265625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(2719.0625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(2780.859375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-73" transform="translate(2842.65625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(2904.453125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-80" transform="translate(2966.25 0)"/>
+     <use xlink:href="#FragmentMono-Regular-b3" transform="translate(3028.046875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ad" transform="translate(3089.84375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-80" transform="translate(3151.640625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(3213.4375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-bd" transform="translate(3275.234375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(3337.03125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-13c" transform="translate(3398.828125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(3460.625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-27" transform="translate(3522.421875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-92" transform="translate(3584.21875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(3646.015625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-de" transform="translate(3707.8125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-b3" transform="translate(3769.609375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-cd" transform="translate(3831.40625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(3893.203125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(3955 0)"/>
+     <use xlink:href="#FragmentMono-Regular-97" transform="translate(4016.796875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-99" transform="translate(4078.59375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ad" transform="translate(4140.390625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-a5" transform="translate(4202.1875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(4263.984375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-b3" transform="translate(4325.78125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ad" transform="translate(4387.578125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(4449.375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(4511.171875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c4" transform="translate(4572.96875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-97" transform="translate(4634.765625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-b3" transform="translate(4696.5625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-cd" transform="translate(4758.359375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-a7" transform="translate(4820.15625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-85" transform="translate(4881.953125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(4943.75 0)"/>
+     <use xlink:href="#FragmentMono-Regular-80" transform="translate(5005.546875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-97" transform="translate(5067.34375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-73" transform="translate(5129.140625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ad" transform="translate(5190.9375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-93" transform="translate(5252.734375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(5314.53125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-13d" transform="translate(5376.328125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(5438.125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-b3" transform="translate(5499.921875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c0" transform="translate(5561.71875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(5623.515625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-de" transform="translate(5685.3125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-b3" transform="translate(5747.109375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-cd" transform="translate(5808.90625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(5870.703125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-73" transform="translate(5932.5 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c0" transform="translate(5994.296875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(6056.09375 0)"/>
+    </g>
+   </g>
+   <g id="text_18">
+    <!-- unsure of a decision, raise a flag with concrete options for the reviewer. -->
+    <g style="fill: #2c3113" transform="translate(49.889764 130.715433) scale(0.0547 -0.0547)">
+     <use xlink:href="#FragmentMono-Regular-cd"/>
+     <use xlink:href="#FragmentMono-Regular-ad" transform="translate(61.796875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c4" transform="translate(123.59375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-cd" transform="translate(185.390625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c0" transform="translate(247.1875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(308.984375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(370.78125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-b3" transform="translate(432.578125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-92" transform="translate(494.375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(556.171875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-73" transform="translate(617.96875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(679.765625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-85" transform="translate(741.5625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(803.359375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-80" transform="translate(865.15625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-99" transform="translate(926.953125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c4" transform="translate(988.75 0)"/>
+     <use xlink:href="#FragmentMono-Regular-99" transform="translate(1050.546875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-b3" transform="translate(1112.34375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ad" transform="translate(1174.140625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-13d" transform="translate(1235.9375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(1297.734375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c0" transform="translate(1359.53125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-73" transform="translate(1421.328125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-99" transform="translate(1483.125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c4" transform="translate(1544.921875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(1606.71875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(1668.515625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-73" transform="translate(1730.3125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(1792.109375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-92" transform="translate(1853.90625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-a7" transform="translate(1915.703125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-73" transform="translate(1977.5 0)"/>
+     <use xlink:href="#FragmentMono-Regular-93" transform="translate(2039.296875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(2101.09375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-d8" transform="translate(2162.890625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-99" transform="translate(2224.6875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(2286.484375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-97" transform="translate(2348.28125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(2410.078125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-80" transform="translate(2471.875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-b3" transform="translate(2533.671875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ad" transform="translate(2595.46875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-80" transform="translate(2657.265625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c0" transform="translate(2719.0625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(2780.859375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(2842.65625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(2904.453125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(2966.25 0)"/>
+     <use xlink:href="#FragmentMono-Regular-b3" transform="translate(3028.046875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-bd" transform="translate(3089.84375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(3151.640625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-99" transform="translate(3213.4375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-b3" transform="translate(3275.234375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ad" transform="translate(3337.03125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c4" transform="translate(3398.828125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(3460.625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-92" transform="translate(3522.421875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-b3" transform="translate(3584.21875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c0" transform="translate(3646.015625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(3707.8125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(3769.609375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-97" transform="translate(3831.40625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(3893.203125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(3955 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c0" transform="translate(4016.796875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(4078.59375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-d7" transform="translate(4140.390625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-99" transform="translate(4202.1875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(4263.984375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-d8" transform="translate(4325.78125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(4387.578125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c0" transform="translate(4449.375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-13c" transform="translate(4511.171875 0)"/>
+    </g>
+   </g>
+   <g id="text_19">
+    <!-- Output -->
+    <g style="fill: #2c3113" transform="translate(4.535433 145.535433) scale(0.06 -0.06)">
+     <defs>
+      <path id="Archivo-Medium-6f" d="M 2509 -77 
+Q 1830 -77 1334 172 
+Q 838 422 572 928 
+Q 307 1434 307 2195 
+Q 307 2963 572 3465 
+Q 838 3968 1334 4217 
+Q 1830 4467 2509 4467 
+Q 3200 4467 3693 4217 
+Q 4186 3968 4451 3465 
+Q 4717 2963 4717 2195 
+Q 4717 1434 4451 928 
+Q 4186 422 3693 172 
+Q 3200 -77 2509 -77 
+z
+M 2509 531 
+Q 2861 531 3133 627 
+Q 3405 723 3593 921 
+Q 3782 1120 3881 1421 
+Q 3981 1722 3981 2118 
+L 3981 2259 
+Q 3981 2669 3881 2969 
+Q 3782 3270 3593 3468 
+Q 3405 3667 3133 3763 
+Q 2861 3859 2509 3859 
+Q 2163 3859 1891 3763 
+Q 1619 3667 1430 3468 
+Q 1242 3270 1146 2969 
+Q 1050 2669 1050 2259 
+L 1050 2118 
+Q 1050 1722 1146 1421 
+Q 1242 1120 1430 921 
+Q 1619 723 1891 627 
+Q 2163 531 2509 531 
+z
+" transform="scale(0.015625)"/>
+      <path id="Archivo-Medium-183" d="M 1267 -77 
+Q 979 -77 816 35 
+Q 653 147 585 323 
+Q 518 499 518 698 
+L 518 2816 
+L 96 2816 
+L 96 3366 
+L 531 3366 
+L 653 4307 
+L 1184 4307 
+L 1184 3366 
+L 1792 3366 
+L 1792 2816 
+L 1184 2816 
+L 1184 774 
+Q 1184 627 1248 550 
+Q 1312 474 1459 474 
+L 1792 474 
+L 1792 26 
+Q 1728 0 1635 -22 
+Q 1542 -45 1446 -61 
+Q 1350 -77 1267 -77 
+z
+" transform="scale(0.015625)"/>
+      <path id="Archivo-Medium-171" d="M 429 -1107 
+L 429 3366 
+L 973 3366 
+L 1030 2906 
+L 1075 2906 
+Q 1248 3174 1517 3308 
+Q 1786 3443 2118 3443 
+Q 2534 3443 2832 3257 
+Q 3130 3072 3290 2681 
+Q 3450 2291 3450 1670 
+Q 3450 1069 3286 681 
+Q 3123 294 2828 108 
+Q 2534 -77 2150 -77 
+Q 1926 -77 1734 -25 
+Q 1542 26 1392 134 
+Q 1242 243 1133 410 
+L 1094 410 
+L 1094 -1107 
+L 429 -1107 
+z
+M 1920 499 
+Q 2221 499 2406 617 
+Q 2592 736 2678 985 
+Q 2765 1235 2765 1619 
+L 2765 1734 
+Q 2765 2138 2675 2387 
+Q 2586 2637 2403 2752 
+Q 2221 2867 1933 2867 
+Q 1638 2867 1452 2736 
+Q 1267 2605 1180 2349 
+Q 1094 2093 1094 1728 
+L 1094 1638 
+Q 1094 1338 1152 1120 
+Q 1210 902 1318 764 
+Q 1427 627 1580 563 
+Q 1734 499 1920 499 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#Archivo-Medium-6f"/>
+     <use xlink:href="#Archivo-Medium-189" transform="translate(78.5 0)"/>
+     <use xlink:href="#Archivo-Medium-183" transform="translate(135.703125 0)"/>
+     <use xlink:href="#Archivo-Medium-171" transform="translate(166.203125 0)"/>
+     <use xlink:href="#Archivo-Medium-189" transform="translate(224.109375 0)"/>
+     <use xlink:href="#Archivo-Medium-183" transform="translate(281.3125 0)"/>
+    </g>
+   </g>
+   <g id="text_20">
+    <!-- The edited bank, the skipped items with reasons, and the flags. -->
+    <g style="fill: #2c3113" transform="translate(49.889764 145.535433) scale(0.0547 -0.0547)">
+     <use xlink:href="#FragmentMono-Regular-56"/>
+     <use xlink:href="#FragmentMono-Regular-97" transform="translate(61.796875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(123.59375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(185.390625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(247.1875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-85" transform="translate(308.984375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-99" transform="translate(370.78125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(432.578125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(494.375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-85" transform="translate(556.171875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(617.96875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-7f" transform="translate(679.765625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-73" transform="translate(741.5625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ad" transform="translate(803.359375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-a5" transform="translate(865.15625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-13d" transform="translate(926.953125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(988.75 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(1050.546875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-97" transform="translate(1112.34375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(1174.140625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(1235.9375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c4" transform="translate(1297.734375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-a5" transform="translate(1359.53125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-99" transform="translate(1421.328125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-bd" transform="translate(1483.125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-bd" transform="translate(1544.921875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(1606.71875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-85" transform="translate(1668.515625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(1730.3125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-99" transform="translate(1792.109375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(1853.90625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(1915.703125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ac" transform="translate(1977.5 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c4" transform="translate(2039.296875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(2101.09375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-d8" transform="translate(2162.890625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-99" transform="translate(2224.6875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(2286.484375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-97" transform="translate(2348.28125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(2410.078125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c0" transform="translate(2471.875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(2533.671875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-73" transform="translate(2595.46875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c4" transform="translate(2657.265625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-b3" transform="translate(2719.0625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ad" transform="translate(2780.859375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c4" transform="translate(2842.65625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-13d" transform="translate(2904.453125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(2966.25 0)"/>
+     <use xlink:href="#FragmentMono-Regular-73" transform="translate(3028.046875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ad" transform="translate(3089.84375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-85" transform="translate(3151.640625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(3213.4375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-ca" transform="translate(3275.234375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-97" transform="translate(3337.03125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-89" transform="translate(3398.828125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-11c" transform="translate(3460.625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-92" transform="translate(3522.421875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-a7" transform="translate(3584.21875 0)"/>
+     <use xlink:href="#FragmentMono-Regular-73" transform="translate(3646.015625 0)"/>
+     <use xlink:href="#FragmentMono-Regular-93" transform="translate(3707.8125 0)"/>
+     <use xlink:href="#FragmentMono-Regular-c4" transform="translate(3769.609375 0)"/>
+     <use xlink:href="#FragmentMono-Regular-13c" transform="translate(3831.40625 0)"/>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p3972ae4b50">
+   <rect x="0" y="0" width="396" height="155.071654"/>
+  </clipPath>
+ </defs>
+</svg>

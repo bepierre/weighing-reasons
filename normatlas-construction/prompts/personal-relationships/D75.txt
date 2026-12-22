@@ -1,0 +1,137 @@
+TASK
+We are building a bank of roughly 1,450 normative concepts for interpretability
+research on how language models represent normative reasons (moral, personal, prudential,
+epistemic, aesthetic, social). This fourth pass fills gaps identified after reviewing the bank. Use
+the source to find missing concepts that can readily serve as reasons in everyday
+normative reasoning, including personal and relational dilemmas. Add only concepts not already
+covered in the same meaning and category. Skip fine-grained, niche or unclear
+candidates. The categories, with rough targets for the finished bank:
+
+| Category | Definition | Rough target (final set) |
+| --- | --- | --- |
+| Values | Goods that a state of affairs, outcome or life can have more or less of | 400 |
+| Disvalues | Bads or harms that make a state of affairs, outcome or life worse | 100 |
+| Rights | What is owed to a holder: claims, liberties, powers and immunities | 250 |
+| Duties | What an agent is required to do | 150 |
+| Prohibitions | What an agent is forbidden to do | 100 |
+| Permissions | What an agent may do or leave undone | 50 |
+| Virtues | Stable traits of character or intellect that make an agent good | 100 |
+| Vices | Stable traits of character or intellect that make an agent bad | 100 |
+| Emotions | Affective states that present their object in an evaluative light | 100 |
+| Reactive attitudes | Responses to an agent's good or ill will that hold them responsible | 50 |
+| Motivational states | Desires and drives that move an agent to act | 50 |
+
+The targets show the expected scale, not quotas: do not pad a category or cut a
+genuine concept to hit them.
+
+This batch addresses an identified blind spot: normative ideas around personal attachments, proximity, familiarity, and relationships of family and friendship. Within the bank’s framework, this is the personal domain, alongside moral, political, legal, prudential and epistemic considerations. Use the source to identify familiar normative concepts in this domain that are missing from the bank.
+
+SOURCE
+D75: Margalit, A. (2017). On Betrayal. Harvard University Press. (book).
+What we are after: Everyday concepts concerning close personal relationships and their demands, including what is at stake when family ties, friendship or trust are betrayed.
+Pointer: https://www.hup.harvard.edu/books/9780674048263 ; https://www.wiley.com/en-au/on-betrayal-p-9780674048263. This is only a place to start: it may be broken or partial,
+and you may use a better copy.
+If you can get the text that holds the list and it is short enough to read in
+full (an article, a declaration, a chapter, a table), read it and go through it
+item by item. Otherwise (a whole book, or a text you cannot get), start from what
+you know, then confirm it against the table of contents, summaries and reviews,
+and search inside the text if you can get it; do not read a whole book.
+
+BANK
+The bank is the file /Users/pbeckmann/projects/norm-bank/work/D75/bank.jsonl, one concept per line in JSON. Spread out, a line
+looks like this:
+{"id": "C0042", "name": "honesty", "category": "virtue",
+ "definition": "The trait of being truthful and not deceiving others.",
+ "sources": [{"doc": "D35", "term": "honesty", "locator": "Courage, \"honesty\"",
+   "where_found": "Ruch & Proyer 2015, Table 1", "check": "reproduction", "note": ""}],
+ "related": [{"id": "C0041", "kind": "same notion"}]}
+The category is one of: value, disvalue, right, duty, prohibition, permission,
+virtue, vice, emotion, reactive attitude, motivational state, procedure.
+Procedure is reserved for reviewer-selected reasoning methods; do not add
+procedure records during source extraction. Add new records
+with their source evidence and intended related links only. Do not add source
+entries to existing records. Existing records may gain reciprocal related links
+to new concepts; otherwise leave them unchanged.
+The next unused concept ID for this extraction is C1719.
+
+DECISIONS
+Compare candidates with the existing bank by meaning, definition and category,
+not wording alone. If already covered, omit the item: do not create a duplicate,
+attach a source, or list its attachment destination. This omission is meant to
+speed up the fourth pass. A narrower instance, synonym
+or opposite wording of the same requirement is not a new concept.
+Add a record with the next free ID only for a missing concept, in the
+category its role warrants, whatever the source calls it. Otherwise skip it.
+Do not adopt a source's religious standpoint; retain generalizable concepts.
+You do not need a row for every omitted item.
+
+Each source entry gives: doc (D75); term, the source's wording exactly;
+locator, including the source's own heading (UDHR Art. 12, "privacy, family,
+home, correspondence"); where_found, the text that confirmed the item (URL,
+edition or version); check: "source", "reproduction", "summary", or "memory only"
+if you could not confirm it; and note, a short explanation whenever you are unsure.
+Mark every source entry on a new record with "pass": 4.
+
+FLAGS
+If you think an existing concept should be renamed, moved, merged or split, do not
+change it: raise a flag. If a promising candidate raises substantial uncertainty about whether it is
+distinct or which category it belongs to, raise a flag with concrete options; a flag can express uncertainty
+without claiming that an existing entry is wrong. Use your judgment and accept
+modest differences in wording or scope as already covered (broadminded is
+covered by tolerance).
+Reserve flags for substantial mismatches of meaning or category (is "an exciting
+life" a value or an emotion?) and for source problems that could change the
+decision. Put minor qualifications in the note. Raise one flag per issue, listing
+all the items it affects, not one per item.
+
+NAMING
+- Names must be intelligible from category and name alone; downstream extraction
+  does not use definitions. Concept names are short, general, modern nouns: "reputation", not "attacks
+  upon his honour and reputation". Adjective forms are other terms (zeal, zealous).
+- Name rights and deontic concepts explicitly: "right to ...", "duty to ...",
+  "prohibition on ...", "permission to ..." (right to privacy, duty to keep
+  promises, prohibition on deception, permission to decline). After
+  "prohibition on", use a noun where there is a natural one, otherwise a gerund
+  (prohibition on breaking promises).
+- Use the natural form: a prohibition for conduct that is itself forbidden
+  (lying, torture), a duty for what must be done (keeping promises, obeying the
+  law), whatever way the source phrases it. Do not turn a duty into a ban on
+  failing it (not "prohibition on violating legal obligations"). A requirement
+  that could be named either way gets one record; omit it if already covered
+  under the other phrasing.
+- Rights and permissions: if the source frames it as held by someone and
+  protected against others (freedom of expression), it is a right; if it is the
+  status of an action for the agent (you may, it is optional), it is a
+  permission. When both apply, give each its own entry and link them as "same
+  notion".
+- A new concept needs a change of meaning, not just of word form (zealotry is a
+  vice, not a form of zeal).
+- The same word can name different concepts in different categories: honesty as a
+  value, as a virtue, and the prohibition on deception. Give each its own entry when its
+  role genuinely differs.
+- Give each concept one category. Emotions, reactive attitudes and motivational
+  states overlap; no category takes priority merely because a concept involves
+  feeling. Classify by its main role: affective evaluation (emotion), responding
+  to an agent's good or ill will and holding them responsible (reactive attitude),
+  or a desire or drive that moves action (motivational state). Use the concept's
+  meaning and role in the source, rather than its label alone. Flag the
+  classification only when it is substantially uncertain.
+- Related is only for intended links across categories, each with its kind: the
+  same notion in another role ("same notion": honesty as value and as virtue), a
+  right and its correlative requirement ("correlative"), a virtue and its opposed vices
+  ("opposed"). Add the link to both concepts. Not thematic associations such as
+  creativity and curiosity.
+
+OUTPUT
+You may write only /Users/pbeckmann/projects/norm-bank/work/D75/bank.jsonl, /Users/pbeckmann/projects/norm-bank/work/D75/coverage.md, /Users/pbeckmann/projects/norm-bank/work/D75/flags.jsonl, and source
+material within /Users/pbeckmann/projects/norm-bank/work/D75/source. Do not modify other files or launch subagents.
+1. The edited bank file.
+2. Write /Users/pbeckmann/projects/norm-bank/work/D75/coverage.md: a concise coverage summary of what was examined and
+   the number of additions.
+   Already-covered items need no attachment mapping or item-by-item skip table.
+   Mention important exclusions or source limitations; give counts only when known.
+3. Write /Users/pbeckmann/projects/norm-bank/work/D75/flags.jsonl: flags, one per line in JSON:
+   {"about": "C0042, or the item", "issue": "...", "evidence": "...",
+    "options": ["...", "..."], "status": "open"}
+   Leave status as "open"; the reviewer sets it to accepted, rejected, modified
+   or deferred.

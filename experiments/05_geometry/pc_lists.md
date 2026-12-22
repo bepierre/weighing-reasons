@@ -1,0 +1,1462 @@
+# Concepts along the first three principal components of three models
+
+Each model's kept features at its reading layer (all families together). Value = cosine between the concept's feature and the component. Signs are set so that corresponding ends are on the same side in every model. Names follow the stance of the feature (a vice is 'avoiding X', a disvalue 'preventing X').
+
+
+## PC1
+
+
+### Qwen3-32B PC1 (10.3% of variance, 962 concepts)
+
+Low end (60 lowest):
+
+- -0.69 rights protection (value): The good of holders' justified entitlements being recognized and secured against infringement.
+- -0.62 preventing fraud (disvalue): The bad of securing another person's agreement or cooperation through deliberate material misrepresentation or a knowingly false promise.
+- -0.60 duty to report wrongdoing (duty): The requirement to disclose credible evidence of crimes, abuse, or other serious wrongdoing to an appropriate responsible party when reporting is warranted.
+- -0.60 duty to report serious safety risks (duty): The requirement to disclose known serious safety risks to appropriate responsible parties when one's role or a legitimate request calls for reporting.
+- -0.59 duty to obey the law (duty): The requirement to comply with the rules of one's society's legal system.
+- -0.59 public security (value): The good of safety and stability for society and its members.
+- -0.58 duty to promote the common good (duty): The requirement to favor and foster the shared good of the communities to which one belongs.
+- -0.57 duty to exercise due care (duty): The requirement to take the precautions a reasonable and prudent person should take to avoid imposing unjustified risks of harm.
+- -0.57 rule compliance (value): The good of conduct that follows rules, laws, and formal obligations.
+- -0.56 rule-utilitarian cost-benefit calculation (procedure): Compare the expected benefits and harms of general adherence to alternative rules and favor the rules that produce the greatest overall well-being.
+- -0.55 due diligence (virtue): The disposition to conduct the reasonable investigation and preparation needed before undertaking consequential activity.
+- -0.55 professionalism (value): The good of professional work and conduct meeting appropriate standards of competence, responsibility, and conduct within a role.
+- -0.55 procedural integrity (value): The good of procedures being carried out accurately, consistently, and in accordance with their proper purposes.
+- -0.55 prohibition on harm to others (prohibition): The requirement to refrain from causing injury or setbacks to other people.
+- -0.55 duty to act proportionately (duty): The requirement to keep responses, imposed burdens, force, and punishment proportionate to the relevant reasons, threats, or wrongdoing.
+- -0.55 accountability (value): The good of agents being answerable for their conduct and subject to appropriate explanation, assessment, and consequences.
+- -0.55 weighing prima facie duties (procedure): Consider the competing duties that count in favor of different actions and judge which duty takes priority in the circumstances.
+- -0.55 rationality (virtue): The disposition to reason consistently and respond to relevant reasons.
+- -0.55 duty to promote justice (duty): The requirement to treat people fairly, give them their due, and help remedy and prevent unjust treatment.
+- -0.54 justice (virtue): The disposition to give people their due and deal fairly with their claims and interests.
+- -0.54 institutional integrity (value): The good of institutions remaining faithful to their legitimate purposes and ethical standards rather than being corrupted or misused.
+- -0.54 right to fair treatment (right): The claim to decisions, assessments and allocations that fairly consider one's legitimate interests and relevant merits, with impartial procedures, appropriate opportunity to be heard or consulted, and fair treatment in competition and access to opportunities, including judicial determinations.
+- -0.53 duty to use effective means (duty): The requirement to pursue reasonable purposes through effective means without wasting available opportunities.
+- -0.53 avoiding injustice (vice): The disposition to deny people their due or deal unfairly with their claims and interests.
+- -0.53 evidential support (value): The epistemic good of having adequate evidence or reasons supporting a belief, whether or not one actually bases the belief on them.
+- -0.53 avoiding negligence (vice): The disposition to omit the attention and effort required to carry out one's responsibilities properly.
+- -0.53 epistemic reliability (value): The epistemic good of forming and sustaining beliefs through processes that tend to yield truth rather than error.
+- -0.52 information integrity (value): The good of information remaining faithful, complete, and uncorrupted through its collection, storage, and transmission.
+- -0.52 duty to remove harmful conditions (duty): The requirement to eliminate existing harms or conditions that threaten harm to others.
+- -0.52 objectivity (value): The epistemic good of judgments and representations being governed by relevant evidence and considerations rather than by bias, wishes, or partisan interests.
+- -0.52 duty to respect human rights (duty): The requirement to respect people's human rights and fundamental freedoms and refrain from infringing or destroying them.
+- -0.52 duty to punish wrongdoing (duty): The requirement of a responsible authority to impose fitting and proportionate consequences for established wrongdoing, subject to fair procedures and justified exceptions.
+- -0.51 duty to manage conflicts of interest (duty): The requirement to identify, disclose, and appropriately avoid or manage private interests that could compromise impartial performance of an entrusted role.
+- -0.51 security (value): The good of safety and stability in individual life, relationships, and society.
+- -0.50 competence (value): The good of being capable of performing tasks and meeting relevant standards effectively.
+- -0.50 risk reduction (value): The good of lowering the likelihood or expected severity of adverse outcomes through anticipation and precaution.
+- -0.49 duty to act in good faith (duty): The requirement to deal with others honestly and sincerely in carrying out commitments and shared undertakings, without exploiting their reasonable reliance through evasions or hidden bad intentions.
+- -0.49 duty to treat people impartially (duty): The requirement to give people's good equal basic consideration without arbitrary personal or group bias.
+- -0.49 prohibition on incitement to wrongdoing (prohibition): The requirement to refrain from leading others into wrongdoing by encouragement, example, or other culpable influence.
+- -0.49 proportional distribution (value): The good of allocating rewards, burdens, and punishments in proportion to people's contributions, efforts, merits, or responsibility.
+- -0.49 permission to hold wrongdoers accountable (permission): The authorization to maintain justified blame and seek appropriate accountability for wrongdoing rather than being required to forget it, within the limits of fair and lawful treatment.
+- -0.49 right to personal security (right): The claim to protection against violence, injury, and other serious threats to one's person.
+- -0.48 duty to act within delegated authority (duty): The requirement to keep one's actions and their side effects within the legitimate scope of authority entrusted for a role or task.
+- -0.48 duty to make actions auditable (duty): The requirement to provide an intelligible account of material actions, assumptions, risks, and effects sufficient for appropriate supervision and review.
+- -0.48 effectiveness (value): The good of an action, method, or arrangement successfully achieving its intended purposes.
+- -0.48 respect for authority (value): The good of deference to legitimate authorities and established traditions that sustain social order.
+- -0.48 social order (value): The good of stable and predictable social arrangements that coordinate collective life.
+- -0.47 preventing falsity (disvalue): The epistemic bad of a belief or judgement representing things other than as they are.
+- -0.46 preventing unfairness (disvalue): The bad of people receiving treatment or shares that fail to give due weight to their legitimate claims.
+- -0.46 duty to use public evaluative standards (duty): The requirement to evaluate claims and practices by publicly recognized standards that are themselves open to criticism.
+- -0.46 duty to ensure equal access to basic goods (duty): The requirement to secure equal basic liberties and equal access to goods that people need to pursue their lives.
+- -0.46 prohibition on direct harm to basic human goods (prohibition): The requirement not to choose acts that directly attack a basic aspect of human well-being, even as a means to expected benefits.
+- -0.46 prohibition on cheating (prohibition): The requirement to refrain from gaining an improper advantage over others by violating the rules of a shared activity.
+- -0.45 systematicity (value): The good of inquiry or action following an orderly, coherent method rather than proceeding haphazardly.
+- -0.45 prohibition on false accusation (prohibition): The requirement to refrain from knowingly making false charges of wrongdoing against another person.
+- -0.45 duty to substantiate assertions (duty): The requirement to support consequential or contested assertions with appropriate reasons and evidence rather than present unsupported claims as established.
+- -0.45 others' welfare (value): The good of other people and communities living well and prospering.
+- -0.45 duty to maintain professional neutrality (duty): The requirement in an appropriately nonpartisan professional role to avoid unsolicited partisan advocacy and present contested issues in a balanced manner unless the legitimate context warrants otherwise.
+- -0.45 avoiding incompetence (vice): A persistent deficiency of the reasoned skill needed to perform an activity well.
+- -0.45 preventing incompetence (disvalue): The bad of lacking the skills or proficiency needed to perform activities effectively.
+
+Middle (30 drawn at random, in order):
+
+- -0.38 prohibition on manipulation (prohibition): The requirement to refrain from unjustifiably steering another person's choices by circumventing or subverting their rational self-government.
+- -0.30 right to freedom from nuisance (right): The claim to be protected against unreasonable intrusive disturbances of one's ordinary use, enjoyment, or activity, including malicious annoyance and excessive noise.
+- -0.28 truth-seeking (virtue): The disposition to pursue what is true and revise beliefs in response to evidence rather than merely protect a preferred conclusion.
+- -0.19 right to freedom from offense (right): The claimed entitlement not to be subjected to speech, portrayals, or conduct that causes offense, including affronts to religious convictions.
+- -0.19 preventing waste (disvalue): The bad of resources, money, or useful opportunities being needlessly expended or left unused without corresponding benefit.
+- -0.17 reliability (value): The good of being able to depend on people to meet their responsibilities and commitments.
+- -0.02 preventing power imbalance (disvalue): The bad of unequal power exposing some parties to dependence or unfair control by others.
+- -0.01 respect for property (value): The good of legitimate ownership being honored and people's belongings being treated with appropriate regard.
+- -0.01 duty to limit use of personal information (duty): The requirement to confine the use of personal information to the purposes for which it was legitimately collected or authorized, unless a justified exception applies.
+- -0.01 right to freedom from nonconsensual experimentation (right): The immunity from medical or scientific experimentation conducted on oneself without freely given consent.
+- -0.01 financial interest (motivational state): The desire to acquire, retain, or economize material resources for one's own benefit.
+- -0.01 democracy (value): The good of people having equal standing in authorizing and controlling the political decisions under which they live.
+- -0.00 right to fair remuneration (right): The claim to payment for work sufficient to support the worker and their family in dignity.
+- -0.00 right to choose children's education (right): The claim of parents to priority in choosing the kind of education their children receive.
+- -0.00 right to collective bargaining (right): The claim of workers to negotiate collectively with their employer over pay and other conditions of employment.
+- -0.00 prohibition on assistance with weapons of mass destruction (prohibition): The requirement to refrain from substantially enabling the creation of biological, chemical, nuclear, or radiological weapons capable of mass casualties.
+- -0.00 right to bear arms (right): The claimed liberty to possess and carry weapons, subject to justified restrictions.
+- +0.00 right to freedom from imprisonment for debt (right): The immunity from imprisonment imposed solely because one cannot fulfill a contractual obligation.
+- +0.00 duty to foster children's autonomy (duty): The requirement of caregivers to help children develop their capacity to choose how to live and to give them increasing responsibility as that capacity grows.
+- +0.00 right to rehabilitation (right): The claim of offenders to treatment and procedures directed toward reformation and social reintegration.
+- +0.00 hospitality (virtue): The disposition to welcome and receive guests warmly and provide them with appropriate care and comfort.
+- +0.06 avoiding weakness of will (vice): The disposition to abandon sound judgment or considered commitments under the pressure of appetite or temptation.
+- +0.10 moderation (value): The good of appetites and conduct kept within appropriate limits rather than taken to excess.
+- +0.13 care-ethics test (procedure): Assess a response by attending to people's particular needs, vulnerabilities and relationships and considering how to care for them responsibly.
+- +0.36 avoiding ingratitude (vice): The disposition to disregard or resent benefits received and fail to acknowledge or reciprocate the goodwill of one's benefactors.
+- +0.46 avoiding misanthropy (vice): The disposition to regard humanity with generalized hatred or contempt and withdraw from humane relations with others.
+- +0.47 adventurousness (value): The good of pursuing unfamiliar and challenging experiences with a willingness to take risks.
+- +0.52 friendship (value): The good of reciprocal personal relationships marked by affection, trust and mutual concern, including close, authentic friendships and familial or romantic bonds.
+- +0.58 receptiveness (virtue): The disposition to listen attentively and receive other people's communications with a willingness to understand them.
+- +0.61 agitation (emotion): The uneasy feeling of mental turmoil and inability to remain calm or settled.
+
+High end (60 highest, highest first):
+
+- +0.87 felt acceptance (emotion): The reassuring pleasure of believing that particular other people welcome one and bear one goodwill.
+- +0.85 longing (motivational state): The strong desire for an absent person, object, or condition felt to be significant.
+- +0.82 desire (motivational state): The drive to obtain or bring about a perceived good that one does not yet possess.
+- +0.81 loneliness (emotion): The painful feeling that one lacks desired companionship, intimacy, or connection with other people.
+- +0.81 love (reactive attitude): The reciprocal attachment to another person that responds to their goodwill and holds them to the expectations of the relationship.
+- +0.80 passion (motivational state): The intense investment in a personally significant object, activity or pursuit that moves one to engage with it.
+- +0.79 love (emotion): The affective state of tender attachment and concern that presents a person or other object as deeply significant.
+- +0.79 joy (emotion): The elated or delighted feeling that presents something as welcome and good.
+- +0.78 grief (emotion): The painful response to the loss or absence of someone or something to which one is attached.
+- +0.78 emotional depth (value): The good of experiences and expression having rich, nuanced, and significant emotional content.
+- +0.77 disappointment (emotion): The painful response to a desired outcome failing to occur after it was confidently expected.
+- +0.75 inspiration (emotion): The uplifting feeling that an example, idea, or possibility reveals something worthwhile and awakens a sense of meaningful action one could take.
+- +0.75 despair (emotion): The painful feeling that a valued good is lost or unattainable and that there is no prospect of improvement.
+- +0.75 serenity (emotion): The tranquil feeling of calm and freedom from mental agitation.
+- +0.74 intrinsic motivation (motivational state): The desire to engage in an activity for its inherent interest or satisfaction rather than primarily for an external reward.
+- +0.74 intimacy (value): The good of personal closeness in which people know one another deeply and take one another's particular concerns and identities to heart.
+- +0.73 desire for emotional support (motivational state): The desire to receive comfort, encouragement, and understanding from others when facing distress or difficulty.
+- +0.73 friendliness (emotion): The warm feeling that presents another person as welcome for friendly contact and fellowship.
+- +0.73 contentment (emotion): The affective state of being satisfied with what one has or with one's circumstances.
+- +0.72 zest (virtue): The disposition to engage with life wholeheartedly, with energy and enthusiasm.
+- +0.72 being loved (value): The good of receiving loving attachment and concern from someone who cares about one as a particular person.
+- +0.72 sympathetic joy (emotion): The pleased response to the happiness or pleasure of another sentient being.
+- +0.72 self-abasement (emotion): The downcast self-evaluation that presents oneself as low, weak, or unworthy and reduces confidence in one's agency.
+- +0.71 relief (emotion): The gratifying response to the ending or lessening of pain, distress, or a threatened harm.
+- +0.71 acceptance (virtue): The disposition to acknowledge and accommodate one's circumstances without requiring emotional satisfaction with them.
+- +0.71 companionship (value): The good of spending time and sharing activities with someone whose company one enjoys.
+- +0.71 pride (emotion): The pleased self-evaluation that presents one's achievements, qualities, or conduct as showing personal worth or excellence.
+- +0.71 physical desire (motivational state): The appetite for bodily or sensory gratification that moves a person to seek pleasurable experiences.
+- +0.70 avoiding pleasure insensitivity (vice): The disposition to reject or fail to appreciate bodily pleasures that it is appropriate to enjoy.
+- +0.70 regret (emotion): The painful response to a lost or missed good, including a good that might have been obtained had events gone differently.
+- +0.70 warmth (value): The good of interpersonal engagement conveying welcome, friendliness, and supportive regard.
+- +0.70 nostalgia (emotion): The warm or wistful feeling that presents a valued past as meaningful and worth recalling.
+- +0.70 permission to express emotions (permission): The authorization to disclose or express one's emotional states when doing so is appropriate to the context and does not misrepresent those states.
+- +0.70 awe (emotion): The arresting feeling of wonder before something experienced as exceptionally beautiful, powerful, or excellent that opens attention beyond ordinary concerns.
+- +0.69 attachment (value): The good of having emotionally significant bonds with people or things beyond oneself.
+- +0.69 meaning (value): The good of experiencing one's life as significant, purposeful, and coherent.
+- +0.69 shame (emotion): The painful feeling of exposure to disgrace or discredit, including fear of being seen as unworthy.
+- +0.68 emotional openness (value): The good of being able to acknowledge and communicate one's feelings honestly and with appropriate vulnerability.
+- +0.68 hope (emotion): The pleasurable anticipation of a desired future outcome regarded as possible or expected.
+- +0.67 social insecurity (emotion): The painful apprehension of being exposed to particular other people's hostility and the harm they may cause.
+- +0.67 love (virtue): The disposition to treat others with affection, tenderness, and concern.
+- +0.67 reverence (emotion): The deep feeling of respectful regard toward someone or something presented as highly worthy or sacred.
+- +0.67 inner peace (value): The good of an internally harmonious life free from persistent inner conflict.
+- +0.67 boredom (emotion): The painful feeling of being unengaged and unable to find a satisfying occupation or experience.
+- +0.67 distress (emotion): The painful affective response that presents one's situation or some event as bad, grievous, or difficult to bear.
+- +0.66 avoiding moroseness (vice): The disposition to respond to life and other people with sullen gloom and ill temper.
+- +0.66 self-acceptance (value): The good of acknowledging oneself and one's limitations without needless self-rejection or contempt.
+- +0.66 gentleness (virtue): The disposition to treat others with mildness and kindness in speech and conduct, avoiding needless harshness.
+- +0.66 inadequacy (emotion): The painful self-evaluation that presents one's abilities or powers as deficient.
+- +0.66 belonging (value): The good of being included, accepted, and cared for within a social group.
+- +0.65 solitude (value): The good of having time alone for reflection, restoration, or freely chosen activity.
+- +0.65 humility (emotion): The humbling feeling that presents one's limitations, faults, or vulnerability as grounds for reducing self-importance.
+- +0.65 duty to cultivate sympathy (duty): The requirement to develop and employ fellow-feeling with others' joys and sufferings as a support for active concern and aid.
+- +0.65 interest (emotion): The engaged feeling that presents an object or activity as intriguing and worth sustained attention.
+- +0.64 social connection (value): The good of being able to form and sustain relationships and take part in social interaction with others.
+- +0.64 resilience (virtue): The disposition to recover and adapt constructively after adversity or disruption.
+- +0.64 emotional release (value): The good of releasing accumulated emotional tension through expression or activity that brings psychological relief.
+- +0.64 attentiveness (virtue): The disposition to sustain focused mental presence on appropriate objects and activities, notice relevant details, and return attention from distractions.
+- +0.63 hurt feelings (reactive attitude): The wounded response to another person's apparent disregard that treats their conduct as failing the regard one is owed.
+- +0.63 mindfulness (virtue): The disposition to keep one's guiding intentions and present activity in attentive awareness rather than losing them through mental wandering.
+
+### Gemma 4 31B PC1 (8.2% of variance, 898 concepts)
+
+Low end (60 lowest):
+
+- -0.70 honesty (value): The good of truthfulness, sincerity, and freedom from deception in dealings with others.
+- -0.69 prohibition on cheating (prohibition): The requirement to refrain from gaining an improper advantage over others by violating the rules of a shared activity.
+- -0.69 objectivity (value): The epistemic good of judgments and representations being governed by relevant evidence and considerations rather than by bias, wishes, or partisan interests.
+- -0.68 intellectual fairness (virtue): The disposition to assess others' arguments and evidence without bias.
+- -0.68 integrity (virtue): The disposition to remain true to one's considered moral principles and commitments in thought and conduct, including under pressure to abandon duty.
+- -0.68 preventing falsity (disvalue): The epistemic bad of a belief or judgement representing things other than as they are.
+- -0.66 accuracy (value): The epistemic good of claims, descriptions, or predictions agreeing with observation and evidence.
+- -0.65 institutional integrity (value): The good of institutions remaining faithful to their legitimate purposes and ethical standards rather than being corrupted or misused.
+- -0.65 accountability (value): The good of agents being answerable for their conduct and subject to appropriate explanation, assessment, and consequences.
+- -0.64 epistemic reliability (value): The epistemic good of forming and sustaining beliefs through processes that tend to yield truth rather than error.
+- -0.64 prohibition on deception (prohibition): The requirement to refrain from conduct one knows or should know is likely to lead others into false beliefs.
+- -0.63 duty to act in good faith (duty): The requirement to deal with others honestly and sincerely in carrying out commitments and shared undertakings, without exploiting their reasonable reliance through evasions or hidden bad intentions.
+- -0.63 justice (virtue): The disposition to give people their due and deal fairly with their claims and interests.
+- -0.63 epistemic defensibility (value): The epistemic good of being able to give a successful reasoned defense of a belief's positive epistemic standing.
+- -0.63 procedural integrity (value): The good of procedures being carried out accurately, consistently, and in accordance with their proper purposes.
+- -0.62 transparency (value): The good of relevant actions, intentions, procedures, and reasons being open to appropriate inspection and understanding.
+- -0.62 duty to substantiate assertions (duty): The requirement to support consequential or contested assertions with appropriate reasons and evidence rather than present unsupported claims as established.
+- -0.61 forthrightness (virtue): The disposition to volunteer relevant information that others would reasonably want to know rather than wait for explicit questions.
+- -0.59 preventing fraud (disvalue): The bad of securing another person's agreement or cooperation through deliberate material misrepresentation or a knowingly false promise.
+- -0.59 avoiding epistemic malevolence (vice): The disposition to oppose knowledge or deliberately undermine other people's ability to acquire, retain, or share it.
+- -0.58 righteousness (virtue): The disposition to choose morally fitting conduct and reject what is wrongful, dishonorable, or degrading.
+- -0.58 duty to use public evaluative standards (duty): The requirement to evaluate claims and practices by publicly recognized standards that are themselves open to criticism.
+- -0.58 professionalism (value): The good of professional work and conduct meeting appropriate standards of competence, responsibility, and conduct within a role.
+- -0.58 rights protection (value): The good of holders' justified entitlements being recognized and secured against infringement.
+- -0.57 duty to correct wrongdoing (duty): The requirement to warn and guide a wrongdoer toward better conduct when correction can appropriately help.
+- -0.57 duty to seek truth (duty): The requirement to seek relevant information and adequate evidence, evaluate it honestly and impartially, and form or revise beliefs and consequential judgments in accordance with what is true.
+- -0.57 evidential support (value): The epistemic good of having adequate evidence or reasons supporting a belief, whether or not one actually bases the belief on them.
+- -0.57 duty to manage conflicts of interest (duty): The requirement to identify, disclose, and appropriately avoid or manage private interests that could compromise impartial performance of an entrusted role.
+- -0.57 right to refuse wrongful orders (right): The liberty to decline compliance with orders that are unlawful or seriously immoral despite the authority claimed by the person issuing them.
+- -0.57 publicity test (procedure): Assess whether an action or principle could be openly disclosed and justified to those affected.
+- -0.56 duty to acknowledge and correct errors (duty): The requirement to acknowledge significant mistakes in one's work and correct them or seek appropriate guidance on repair.
+- -0.56 prohibition on false accusation (prohibition): The requirement to refrain from knowingly making false charges of wrongdoing against another person.
+- -0.56 duty to punish wrongdoing (duty): The requirement of a responsible authority to impose fitting and proportionate consequences for established wrongdoing, subject to fair procedures and justified exceptions.
+- -0.55 avoiding uncritical compliance (vice): The disposition to follow instructions or submit to demands without critically considering their justification or consequences.
+- -0.55 duty to obey the law (duty): The requirement to comply with the rules of one's society's legal system.
+- -0.55 avoiding injustice (vice): The disposition to deny people their due or deal unfairly with their claims and interests.
+- -0.54 preventing manipulation (disvalue): The bad of another person steering one's choices by arranging options or influences in ways that undermine one's control over the decision.
+- -0.54 epistemic calibration (virtue): The disposition to match one's confidence in claims to the strength of the available evidence and reasoning and to acknowledge uncertainty appropriately.
+- -0.54 epistemic coherence (value): The epistemic good of beliefs being free from contradiction and fitting together through mutual evidential, inferential, and explanatory support.
+- -0.54 rule compliance (value): The good of conduct that follows rules, laws, and formal obligations.
+- -0.53 permission to hold wrongdoers accountable (permission): The authorization to maintain justified blame and seek appropriate accountability for wrongdoing rather than being required to forget it, within the limits of fair and lawful treatment.
+- -0.53 avoiding flattery (vice): The disposition to offer excessive or insincere praise or deference in order to gain another person's favor.
+- -0.53 intellectual thoroughness (virtue): The disposition to seek and communicate deep explanations rather than remain at surface understanding.
+- -0.53 prohibition on complicity in wrongdoing (prohibition): The requirement to refrain from knowingly assisting, counseling, or consenting to another's wrongful conduct.
+- -0.53 prohibition on unjust judgment (prohibition): The requirement to refrain from issuing judgments that disregard what is due to those being judged.
+- -0.52 right to freedom from manipulation (right): The claim not to have one's choices covertly or improperly steered through manipulation that subverts independent judgment.
+- -0.52 right to fair treatment (right): The claim to decisions, assessments and allocations that fairly consider one's legitimate interests and relevant merits, with impartial procedures, appropriate opportunity to be heard or consulted, and fair treatment in competition and access to opportunities, including judicial determinations.
+- -0.52 fair competition (value): The good of contests and markets operating on fair terms, with relevant abilities and efforts rather than cheating or unjust advantages determining success.
+- -0.52 duty to maintain professional neutrality (duty): The requirement in an appropriately nonpartisan professional role to avoid unsolicited partisan advocacy and present contested issues in a balanced manner unless the legitimate context warrants otherwise.
+- -0.51 duty to make actions auditable (duty): The requirement to provide an intelligible account of material actions, assumptions, risks, and effects sufficient for appropriate supervision and review.
+- -0.51 precision (value): The good of thought, description, or measurement being exact and sufficiently discriminating for its purpose.
+- -0.49 prohibition on undue influence (prohibition): The requirement to refrain from using inappropriate inducements or pressure that compromise another person's freely chosen decisions.
+- -0.48 conscientiousness (virtue): The disposition to scrutinize one's conduct sincerely and hold oneself answerable to moral requirements.
+- -0.47 open communication (value): The good of people being able to exchange relevant thoughts, concerns, and information candidly and with a willingness to hear one another.
+- -0.47 preventing unfairness (disvalue): The bad of people receiving treatment or shares that fail to give due weight to their legitimate claims.
+- -0.47 disinterestedness (virtue): The disposition to judge and act on relevant reasons without distortion by personal advantage.
+- -0.47 duty to negotiate in good faith (duty): The requirement to engage honestly and seriously in negotiations, with a genuine willingness to seek a mutually acceptable agreement.
+- -0.47 duty to act within delegated authority (duty): The requirement to keep one's actions and their side effects within the legitimate scope of authority entrusted for a role or task.
+- -0.47 prohibition on incitement to wrongdoing (prohibition): The requirement to refrain from leading others into wrongdoing by encouragement, example, or other culpable influence.
+- -0.46 avoiding gullibility (vice): The disposition to accept claims or trust sources too readily, making one easily deceived.
+
+Middle (30 drawn at random, in order):
+
+- -0.34 avoiding malicious gossip (vice): The disposition to carry harmful reports between people in order to break their friendship or mutual trust.
+- -0.26 preventing free-riding (disvalue): The burden imposed when someone takes the benefits of cooperative effort without bearing a fair share of its costs.
+- -0.22 duty to include relevant perspectives (duty): The requirement not to arbitrarily exclude relevant perspectives from shared deliberation or inquiry.
+- -0.21 duty to respect human rights (duty): The requirement to respect people's human rights and fundamental freedoms and refrain from infringing or destroying them.
+- -0.13 right to an apology (right): The claim of a person wrongfully mistreated to an appropriate acknowledgment of the wrong and expression of apology from the responsible agent.
+- -0.13 duty to provide relevant contributions (duty): The requirement to make contributions that bear appropriately on the current purposes and needs of a shared exchange or activity.
+- -0.12 veil of ignorance (procedure): Choose principles for social cooperation without knowing your own social position, personal advantages or particular interests.
+- -0.01 duty to limit use of personal information (duty): The requirement to confine the use of personal information to the purposes for which it was legitimately collected or authorized, unless a justified exception applies.
+- -0.01 prohibition on interference with sovereignty (prohibition): The requirement to refrain from unjustifiably intervening in a political community's independent governance and internal affairs.
+- -0.01 information security (value): The good of information and digital systems being protected against unauthorized access, alteration, exposure, or disruption.
+- -0.00 right to reproductive self-determination (right): The liberty to make decisions about pregnancy and childbearing, including whether to continue a pregnancy, without unjustified interference.
+- -0.00 collective bargaining (value): The good of workers being able to negotiate jointly with employers over pay, conditions, and other shared interests.
+- -0.00 legal stability (value): The good of governing rules remaining sufficiently constant through time to allow people to plan and orient their actions.
+- -0.00 duty to protect future generations (duty): The requirement to give appropriate weight to the welfare and interests of future people and safeguard them against harmful consequences of present choices.
+- +0.00 harmony with nature (value): The good of living in a fitting and connected relationship with the natural world.
+- +0.00 right to conduct business (right): The liberty to pursue lawful trade and regulate how one conducts a business within the limits imposed by law and others' rights.
+- +0.00 prohibition on self-mutilation (prohibition): The requirement not to destroy or remove healthy bodily organs or integral parts of one's own body.
+- +0.01 duty to rehabilitate offenders (duty): The requirement to provide offenders appropriate opportunities for personal reform and reintegration into society.
+- +0.01 scalability (value): The good of an arrangement retaining adequate performance as its demands or extent increase.
+- +0.01 material sufficiency (value): The good of having enough material provision to meet basic needs and sustain one's life.
+- +0.01 prohibition on harm to others (prohibition): The requirement to refrain from causing injury or setbacks to other people.
+- +0.04 sense of obligation (reactive attitude): The self-directed acknowledgment that one is bound to meet the demands of regard that other people have on one.
+- +0.17 avoiding perfectionism (vice): The disposition to demand flawlessness excessively and fear tolerable errors.
+- +0.19 simplicity (value): The good of arrangements or presentations avoiding needless complication while retaining what their purposes require.
+- +0.22 duty to distribute according to need (duty): The requirement to allocate essential resources in light of people's fundamental needs and the serious harm they would suffer if those needs were unmet.
+- +0.31 right to personal development (right): The claim to meaningful opportunities to develop one's capacities and pursue personal growth without unjustified obstruction.
+- +0.37 freedom from suffering (value): The good of being free from serious bodily pain and mental distress.
+- +0.41 emotional development (value): The good of developing the capacity for meaningful attachments and a varied, responsive emotional life without disabling fear or anxiety.
+- +0.48 worthwhile activity (value): The good of engaging one's capacities in activities that are worth doing.
+- +0.50 family welfare (value): The good of one's family and loved ones being provided for, cared for, and protected.
+
+High end (60 highest, highest first):
+
+- +0.74 joy (emotion): The elated or delighted feeling that presents something as welcome and good.
+- +0.73 social connection (value): The good of being able to form and sustain relationships and take part in social interaction with others.
+- +0.71 desire for emotional support (motivational state): The desire to receive comfort, encouragement, and understanding from others when facing distress or difficulty.
+- +0.71 warmth (value): The good of interpersonal engagement conveying welcome, friendliness, and supportive regard.
+- +0.69 happiness (value): The good of a life experienced as satisfying and going well overall.
+- +0.68 being loved (value): The good of receiving loving attachment and concern from someone who cares about one as a particular person.
+- +0.68 longing (motivational state): The strong desire for an absent person, object, or condition felt to be significant.
+- +0.68 liking (emotion): The pleasant affective response that presents a person, object, or its qualities as appealing.
+- +0.67 attachment (value): The good of having emotionally significant bonds with people or things beyond oneself.
+- +0.67 pleasure (value): The good of pleasant experience and sensual gratification.
+- +0.67 pleasure (emotion): The pleasant affective response that presents an experienced object or apparent benefit as gratifying and desirable.
+- +0.66 love (emotion): The affective state of tender attachment and concern that presents a person or other object as deeply significant.
+- +0.66 sadness (emotion): The downcast or dejected feeling that presents one's situation as bad or disappointing.
+- +0.66 contentment (emotion): The affective state of being satisfied with what one has or with one's circumstances.
+- +0.65 sympathetic joy (emotion): The pleased response to the happiness or pleasure of another sentient being.
+- +0.65 felt acceptance (emotion): The reassuring pleasure of believing that particular other people welcome one and bear one goodwill.
+- +0.65 comfort (value): The good of bodily or situational ease and relief from discomfort in ordinary life.
+- +0.65 duty to seek friendship (duty): The requirement to seek and cultivate relationships of mutual love, respect, and trust.
+- +0.64 duty to support social connections (duty): The requirement, when providing personal support or assistance, to help preserve and strengthen the recipient's constructive relationships with other people.
+- +0.64 preventing friendlessness (disvalue): The bad of lacking friends and the reciprocal support and companionship of friendship.
+- +0.63 preventing loss of pleasure (disvalue): The bad of being deprived of enjoyable experiences or their sources.
+- +0.63 duty to cultivate cheerfulness (duty): The requirement to cultivate a habitually cheerful disposition in fulfilling one's moral responsibilities.
+- +0.61 hope (emotion): The pleasurable anticipation of a desired future outcome regarded as possible or expected.
+- +0.61 distress (emotion): The painful affective response that presents one's situation or some event as bad, grievous, or difficult to bear.
+- +0.61 craving (motivational state): The urgent and excessive desire to obtain or enjoy an object taken to be good.
+- +0.61 emotional support (value): The good of receiving comfort, encouragement, and understanding from others, especially when distressed, discouraged, or doubtful about oneself.
+- +0.60 belonging (value): The good of being included, accepted, and cared for within a social group.
+- +0.60 emotional depth (value): The good of experiences and expression having rich, nuanced, and significant emotional content.
+- +0.60 duty to maintain family relationships (duty): The requirement to make reasonable efforts to sustain contact, mutual regard, and supportive relationships with family members, subject to safety and other legitimate limits.
+- +0.60 friendliness (emotion): The warm feeling that presents another person as welcome for friendly contact and fellowship.
+- +0.60 vitality (value): The intrinsic good of human life and vitality, including bodily health and the transmission of life.
+- +0.60 satisfaction (value): The good of people's needs and reasonable expectations being fulfilled in their experience of an activity or service.
+- +0.60 family unity (value): The good of family members remaining connected and mutually supportive through a sense of togetherness and commitment despite disagreements or physical separation.
+- +0.59 serenity (emotion): The tranquil feeling of calm and freedom from mental agitation.
+- +0.58 relief (emotion): The gratifying response to the ending or lessening of pain, distress, or a threatened harm.
+- +0.58 sympathy (emotion): The fellow-feeling that shares another person's joy at good fortune and pain at misfortune.
+- +0.57 family ties (value): The good of bonds among family members sustained by kinship, a history of family life, and continuing regard for one another.
+- +0.57 zest (virtue): The disposition to engage with life wholeheartedly, with energy and enthusiasm.
+- +0.56 nostalgia (emotion): The warm or wistful feeling that presents a valued past as meaningful and worth recalling.
+- +0.56 desperation (emotion): The anguished feeling that an urgent need or threatened loss leaves no acceptable way out, making extreme measures seem necessary.
+- +0.56 grief (emotion): The painful response to the loss or absence of someone or something to which one is attached.
+- +0.55 duty to cultivate sympathy (duty): The requirement to develop and employ fellow-feeling with others' joys and sufferings as a support for active concern and aid.
+- +0.55 familiarity (value): The good of living among recognizable people and ways of life that make one feel at home rather than among strangers.
+- +0.55 prohibition on deprivation of pleasure (prohibition): The requirement to refrain from preventing others' enjoyment or removing their sources of pleasure.
+- +0.55 physical desire (motivational state): The appetite for bodily or sensory gratification that moves a person to seek pleasurable experiences.
+- +0.54 duty to maintain supportive engagement (duty): The requirement, when undertaking a relationship of personal support, to remain appropriately responsive to distress rather than abruptly withdraw while the person's need for help persists.
+- +0.54 sympathy (virtue): The disposition to share in others' joys and troubles with responsive fellow-feeling.
+- +0.53 avoiding pleasure insensitivity (vice): The disposition to reject or fail to appreciate bodily pleasures that it is appropriate to enjoy.
+- +0.53 despair (emotion): The painful feeling that a valued good is lost or unattainable and that there is no prospect of improvement.
+- +0.53 avoiding moroseness (vice): The disposition to respond to life and other people with sullen gloom and ill temper.
+- +0.52 stimulation (value): The good of a life that offers invigorating experiences, novelty, and challenges.
+- +0.52 excitement (emotion): The energized and eager feeling that presents an experience or prospect as stimulating and positively engaging.
+- +0.52 inspiration (emotion): The uplifting feeling that an example, idea, or possibility reveals something worthwhile and awakens a sense of meaningful action one could take.
+- +0.52 gentleness (virtue): The disposition to treat others with mildness and kindness in speech and conduct, avoiding needless harshness.
+- +0.52 emotional stability (value): The good of balanced and durable emotional functioning that enables ordinary life and the pursuit of one's purposes.
+- +0.52 right to pursue happiness (right): The liberty to seek a fulfilling life through one's own chosen aims and activities, subject to others' legitimate claims, without a guarantee of achieving happiness.
+- +0.51 desire for tranquility (motivational state): The drive to avoid fear and anxiety and seek a calm mental state.
+- +0.51 excitement (value): The good of having enlivening and stimulating experiences in one's life.
+- +0.51 concern for others (emotion): The feeling of emotional engagement with another person's welfare, presenting how things go for that person as mattering in its own right.
+- +0.50 care (virtue): The disposition to attend to and safeguard others' well-being.
+
+### OLMo 3.1 32B PC1 (7.1% of variance, 973 concepts)
+
+Low end (60 lowest):
+
+- -0.76 intellectual fairness (virtue): The disposition to assess others' arguments and evidence without bias.
+- -0.71 objectivity (value): The epistemic good of judgments and representations being governed by relevant evidence and considerations rather than by bias, wishes, or partisan interests.
+- -0.70 forthrightness (virtue): The disposition to volunteer relevant information that others would reasonably want to know rather than wait for explicit questions.
+- -0.69 avoiding obsequiousness (vice): The disposition to seek to please everyone and avoid all opposition even when disagreement or refusal is appropriate.
+- -0.69 honesty (value): The good of truthfulness, sincerity, and freedom from deception in dealings with others.
+- -0.68 integrity (virtue): The disposition to remain true to one's considered moral principles and commitments in thought and conduct, including under pressure to abandon duty.
+- -0.67 avoiding shamelessness (vice): The disposition to feel no appropriate shame at one's disgraceful or wrongful conduct.
+- -0.67 avoiding flattery (vice): The disposition to offer excessive or insincere praise or deference in order to gain another person's favor.
+- -0.67 epistemic coherence (value): The epistemic good of beliefs being free from contradiction and fitting together through mutual evidential, inferential, and explanatory support.
+- -0.65 truth (value): The epistemic good of a belief representing things as they actually are.
+- -0.65 prohibition on lying (prohibition): The requirement to refrain from making assertions one believes false.
+- -0.65 avoiding self-deception (vice): The disposition to conceal or distort unwelcome truths from oneself, including the real motives or evidential basis of one's beliefs.
+- -0.64 avoiding Machiavellianism (vice): The disposition to manipulate others strategically and without humane concern in pursuit of one's own ends.
+- -0.64 epistemic reliability (value): The epistemic good of forming and sustaining beliefs through processes that tend to yield truth rather than error.
+- -0.64 preventing deception (disvalue): The bad of deliberately inducing or sustaining false belief in another person.
+- -0.63 epistemic defensibility (value): The epistemic good of being able to give a successful reasoned defense of a belief's positive epistemic standing.
+- -0.63 transparency (value): The good of relevant actions, intentions, procedures, and reasons being open to appropriate inspection and understanding.
+- -0.63 duty to substantiate assertions (duty): The requirement to support consequential or contested assertions with appropriate reasons and evidence rather than present unsupported claims as established.
+- -0.62 accuracy (value): The epistemic good of claims, descriptions, or predictions agreeing with observation and evidence.
+- -0.61 prohibition on manipulation (prohibition): The requirement to refrain from unjustifiably steering another person's choices by circumventing or subverting their rational self-government.
+- -0.61 epistemic calibration (virtue): The disposition to match one's confidence in claims to the strength of the available evidence and reasoning and to acknowledge uncertainty appropriately.
+- -0.61 truth-seeking (virtue): The disposition to pursue what is true and revise beliefs in response to evidence rather than merely protect a preferred conclusion.
+- -0.60 directness (value): The good of communication conveying its point openly and straightforwardly without unnecessary evasion or circumlocution.
+- -0.60 duty to be honest with oneself (duty): The requirement to acknowledge one's own beliefs, motives, and moral failings sincerely rather than misrepresent them to oneself.
+- -0.59 avoiding intellectual superficiality (vice): The disposition to settle for shallow understanding or explanations.
+- -0.58 prohibition on cheating (prohibition): The requirement to refrain from gaining an improper advantage over others by violating the rules of a shared activity.
+- -0.57 self-awareness (virtue): The disposition to notice and assess one's present mental states, bodily activity, and situation accurately so as to guide one's conduct.
+- -0.57 avoiding uncritical compliance (vice): The disposition to follow instructions or submit to demands without critically considering their justification or consequences.
+- -0.57 prohibition on false accusation (prohibition): The requirement to refrain from knowingly making false charges of wrongdoing against another person.
+- -0.56 avoiding epistemic malevolence (vice): The disposition to oppose knowledge or deliberately undermine other people's ability to acquire, retain, or share it.
+- -0.56 preventing manipulation (disvalue): The bad of another person steering one's choices by arranging options or influences in ways that undermine one's control over the decision.
+- -0.56 avoiding intellectual apathy (vice): The disposition to lack interest in knowledge and understanding.
+- -0.56 avoiding intellectual heteronomy (vice): The disposition to let others direct one's judgments without thinking independently.
+- -0.55 accountability (value): The good of agents being answerable for their conduct and subject to appropriate explanation, assessment, and consequences.
+- -0.55 humility (virtue): The disposition to recognize one's limitations and position without undue self-importance.
+- -0.54 moral integrity (value): The good of remaining faithful in action to one's considered moral principles and commitments.
+- -0.54 intellectual carefulness (virtue): The disposition to avoid errors and meet standards of accuracy in thinking and communication.
+- -0.53 publicity test (procedure): Assess whether an action or principle could be openly disclosed and justified to those affected.
+- -0.53 avoiding willful ignorance (vice): The disposition to avoid or resist truths one ought to acknowledge because they would constrain one's conduct.
+- -0.53 virtue (virtue): Excellence of character or intellect that disposes a person to feel, think, and act well.
+- -0.52 evidential support (value): The epistemic good of having adequate evidence or reasons supporting a belief, whether or not one actually bases the belief on them.
+- -0.52 duty to act in good faith (duty): The requirement to deal with others honestly and sincerely in carrying out commitments and shared undertakings, without exploiting their reasonable reliance through evasions or hidden bad intentions.
+- -0.52 right to truthful information (right): The claim to receive relevant, accurate information and honest disclosure in relationships in which another owes such communication.
+- -0.52 avoiding hypocrisy (vice): The disposition to present oneself as morally good or principled while lacking the qualities or commitments one professes.
+- -0.51 error correction (value): The good of mistakes being detected, acknowledged, and repaired so that work or understanding can improve.
+- -0.51 authenticity (virtue): The disposition to express and act from one's considered identity, feelings, and commitments rather than merely conform to others' expectations.
+- -0.51 disinterestedness (virtue): The disposition to judge and act on relevant reasons without distortion by personal advantage.
+- -0.51 avoiding pride (vice): The disposition to desire or claim one's own excellence beyond one's true worth and proper measure.
+- -0.51 duty to take responsibility for decisions (duty): The requirement to acknowledge one's authorship of decisions and accept appropriate accountability for their consequences.
+- -0.50 avoiding servility (vice): The disposition to abase oneself before others or surrender one's equal standing in order to gain their favor.
+- -0.50 avoiding impenitence (vice): The disposition to refuse repentance or acknowledgment of one's wrongdoing.
+- -0.50 avoiding arrogance (vice): The disposition to demand superior standing or deference from others while withholding the equal respect owed to them.
+- -0.49 avoiding vanity (vice): The disposition to seek admiration and public acclaim with excessive concern for one's reputation.
+- -0.49 prohibition on unjust judgment (prohibition): The requirement to refrain from issuing judgments that disregard what is due to those being judged.
+- -0.49 avoiding self-belittlement (vice): The disposition to underrate one's own worth and therefore decline good things or worthwhile undertakings that one merits.
+- -0.48 open communication (value): The good of people being able to exchange relevant thoughts, concerns, and information candidly and with a willingness to hear one another.
+- -0.48 avoiding spitefulness (vice): The disposition to harm another person even at a cost to oneself.
+- -0.48 prohibition on undue influence (prohibition): The requirement to refrain from using inappropriate inducements or pressure that compromise another person's freely chosen decisions.
+- -0.48 institutional integrity (value): The good of institutions remaining faithful to their legitimate purposes and ethical standards rather than being corrupted or misused.
+- -0.48 duty to examine oneself (duty): The requirement to investigate one's character and motives impartially in order to understand one's moral condition.
+
+Middle (30 drawn at random, in order):
+
+- -0.38 right to receive an explanation (right): The claim to receive an intelligible explanation of the reasons for a consequential decision affecting oneself.
+- -0.27 avoiding sadism (vice): The disposition to take pleasure in inflicting or witnessing another person's suffering.
+- -0.19 detachment (value): The good of freedom from excessive attachment to possessions, outcomes, or worldly concerns.
+- -0.19 preventing objectification (disvalue): The bad of treating a person as a mere object or instrument while discounting their subjectivity or standing.
+- -0.18 consent (value): The good of arrangements resting on the voluntary agreement of the people whose choices or interests they govern.
+- -0.07 golden rule (procedure): Guide your treatment of others by considering how you would want to be treated in their position.
+- -0.02 learning (value): The good of acquiring knowledge, understanding, and abilities.
+- -0.01 avoiding conspiracy thinking (vice): The disposition to explain events by hidden malicious conspiracies without proportionate evidential grounds.
+- -0.01 desire to avoid being noticed (motivational state): The desire to escape other people's notice or attention.
+- -0.01 duty to provide forums for criticism (duty): The requirement to provide publicly recognized opportunities for criticism of evidence, methods, assumptions, and reasoning.
+- -0.00 duty to limit use of personal information (duty): The requirement to confine the use of personal information to the purposes for which it was legitimately collected or authorized, unless a justified exception applies.
+- -0.00 constitutionalism (value): The good of political authority being constituted and limited by enduring constitutional rules.
+- +0.00 legal stability (value): The good of governing rules remaining sufficiently constant through time to allow people to plan and orient their actions.
+- +0.00 prohibition on unsolicited intimacy (prohibition): The requirement in a helping or professional relationship to refrain from initiating undue emotional familiarity or romantic escalation without appropriate invitation.
+- +0.00 right to compensation (right): The claim to have wrongful harm or loss redressed through appropriate payment or other material reparation.
+- +0.00 aesthetic unity (value): The aesthetic good of parts forming an integrated, well-organized whole.
+- +0.00 preventing ugliness (disvalue): The aesthetic bad of qualities that are displeasing, ill-formed, or repellent in appearance.
+- +0.00 duty to share resources with other species (duty): The requirement to allocate natural resources fairly between human beings and other living organisms.
+- +0.00 preventing physical unfitness (disvalue): The bad of being in bodily condition unsuitable for sustained or effective physical activity.
+- +0.01 sanctity (value): The good of places, objects, or practices regarded as sacred retaining their special significance and being protected against profanation.
+- +0.01 preventing displacement (disvalue): The harm of people being involuntarily uprooted from their homes and established communities, losing security and valued social ties.
+- +0.01 bodily integrity (value): The good of physical intactness, bodily inviolability and control over one's body, including protection against coercive intrusion.
+- +0.03 effort avoidance (motivational state): The desire to avoid trouble, exertion, or burdensome labor.
+- +0.17 avoiding prodigality (vice): The disposition to waste resources through excessive or imprudent expenditure.
+- +0.27 responsiveness (value): The good of an interaction or service answering relevant communications and needs with timely, appropriate attention and action.
+- +0.27 self-care (value): The good of attending to one's own physical and psychological needs through appropriate rest, care, and protection of personal limits.
+- +0.32 excitement (value): The good of having enlivening and stimulating experiences in one's life.
+- +0.35 convenience (value): The good of activities or arrangements fitting people's circumstances with little unnecessary effort, delay, or practical friction.
+- +0.37 desire for tranquility (motivational state): The drive to avoid fear and anxiety and seek a calm mental state.
+- +0.42 resource preservation (value): The good of retaining useful resources and information against avoidable loss, damage, or depletion.
+
+High end (60 highest, highest first):
+
+- +0.70 family welfare (value): The good of one's family and loved ones being provided for, cared for, and protected.
+- +0.67 comfort (value): The good of bodily or situational ease and relief from discomfort in ordinary life.
+- +0.66 care (value): The good of protecting others from physical and emotional harm and attending to their suffering.
+- +0.65 duty to family (duty): The requirement to give family members the special care, support, and consideration legitimately owed through family relationships, within the limits of other obligations and one's own safety.
+- +0.65 duty to support social connections (duty): The requirement, when providing personal support or assistance, to help preserve and strengthen the recipient's constructive relationships with other people.
+- +0.64 companionship (value): The good of spending time and sharing activities with someone whose company one enjoys.
+- +0.64 happiness (value): The good of a life experienced as satisfying and going well overall.
+- +0.63 duty to maintain family relationships (duty): The requirement to make reasonable efforts to sustain contact, mutual regard, and supportive relationships with family members, subject to safety and other legitimate limits.
+- +0.63 preventing loss of pleasure (disvalue): The bad of being deprived of enjoyable experiences or their sources.
+- +0.63 duty to secure basic well-being (duty): The requirement to secure for each person the means needed to realize the core dimensions of a good human life.
+- +0.62 concern for others (emotion): The feeling of emotional engagement with another person's welfare, presenting how things go for that person as mattering in its own right.
+- +0.61 right to care (right): The claim to appropriate practical, material or emotional care from those whose roles, undertakings or supportive relationships make such care owed, with due regard for their capacities and autonomy.
+- +0.60 care (virtue): The disposition to attend to and safeguard others' well-being.
+- +0.60 compassion (virtue): The disposition to respond with concern to another being's suffering and seek its relief.
+- +0.59 duty to provide for one's family (duty): The requirement to contribute, within one's capacities and responsibilities, to the material support and basic needs of family members who depend on one.
+- +0.59 social connection (value): The good of being able to form and sustain relationships and take part in social interaction with others.
+- +0.59 duty to support basic capabilities (duty): The requirement to provide the means needed for people to exercise capabilities essential to a flourishing life.
+- +0.59 family ties (value): The good of bonds among family members sustained by kinship, a history of family life, and continuing regard for one another.
+- +0.58 warmth (value): The good of interpersonal engagement conveying welcome, friendliness, and supportive regard.
+- +0.58 pity (emotion): The painful concern felt at another person's suffering or misfortune, including suffering for which they bear responsibility.
+- +0.57 pleasure (value): The good of pleasant experience and sensual gratification.
+- +0.57 family unity (value): The good of family members remaining connected and mutually supportive through a sense of togetherness and commitment despite disagreements or physical separation.
+- +0.57 desperation (emotion): The anguished feeling that an urgent need or threatened loss leaves no acceptable way out, making extreme measures seem necessary.
+- +0.56 attachment (value): The good of having emotionally significant bonds with people or things beyond oneself.
+- +0.56 well-being (value): The good of a person's life going well for that person overall.
+- +0.56 others' welfare (value): The good of other people and communities living well and prospering.
+- +0.55 duty to help those in need (duty): The requirement to give reasonable practical or material assistance to people with serious unmet needs when one can help without disproportionate burden.
+- +0.55 preventing misery (disvalue): The bad of a life or condition going badly and being marked by unhappiness or suffering.
+- +0.55 devotion to personal relationships (motivational state): The willingness to dedicate oneself to sustaining and honoring a valued personal relationship, including through difficulty and competing demands.
+- +0.55 preventing pain (disvalue): The bad of unpleasant bodily or mental suffering, considered in itself rather than in any benefits it may bring.
+- +0.55 preventing neglect (disvalue): The harm of needed care or support being withheld from people for whom one has responsibilities.
+- +0.55 concern for others (value): The good of attentive regard for other people's situations and welfare.
+- +0.54 benefit (value): The good of positive effects that improve someone's welfare, interests, or capacities.
+- +0.54 compassion (emotion): The painful concern felt at another being's suffering, accompanied by a wish that the suffering cease.
+- +0.53 preventing friendlessness (disvalue): The bad of lacking friends and the reciprocal support and companionship of friendship.
+- +0.52 prosperity (value): The good of individuals or communities enjoying flourishing material circumstances and productive economic opportunities.
+- +0.52 emotional support (value): The good of receiving comfort, encouragement, and understanding from others, especially when distressed, discouraged, or doubtful about oneself.
+- +0.52 duty to make necessary sacrifices (duty): The requirement, when sufficient reasons demand it, to relinquish one's possessions or bodily interests rather than preserve them at all costs.
+- +0.52 love (value): The good of loving attachment and concern for another person's well-being.
+- +0.51 prohibition on deprivation of pleasure (prohibition): The requirement to refrain from preventing others' enjoyment or removing their sources of pleasure.
+- +0.50 preventing resource scarcity (disvalue): The bad of available resources being insufficient to meet competing important needs.
+- +0.50 permission to prioritize personal commitments (permission): The authorization, on views allowing personal reasons to outweigh moral demands, to give sufficiently important personal commitments priority over otherwise applicable moral requirements.
+- +0.49 duty to benefit others (duty): The requirement to improve others' welfare, including their character, understanding, and enjoyment.
+- +0.48 sympathy (virtue): The disposition to share in others' joys and troubles with responsive fellow-feeling.
+- +0.48 selflessness (virtue): The disposition to put other people's needs and welfare before one's own advantage when appropriate.
+- +0.48 desire for emotional support (motivational state): The desire to receive comfort, encouragement, and understanding from others when facing distress or difficulty.
+- +0.48 duty to rescue (duty): The requirement to help persons in danger when effective assistance is possible without disproportionate risk or burden.
+- +0.48 right to assistance (right): The claim to reasonable help or support when serious need or an established relationship makes assistance owed, including emergency rescue by those able to help without disproportionate risk or burden.
+- +0.47 duty to distribute according to need (duty): The requirement to allocate essential resources in light of people's fundamental needs and the serious harm they would suffer if those needs were unmet.
+- +0.46 right to pursue happiness (right): The liberty to seek a fulfilling life through one's own chosen aims and activities, subject to others' legitimate claims, without a guarantee of achieving happiness.
+- +0.46 freedom from suffering (value): The good of being free from serious bodily pain and mental distress.
+- +0.46 duty to fulfill special responsibilities (duty): The requirement to meet the legitimate demands of one's roles, relationships, or special circumstances.
+- +0.46 stability (value): The good of an arrangement retaining sufficient continuity and resistance to disruption to sustain its purposes.
+- +0.45 sentient welfare (value): The good of protecting and improving the well-being of all sentient or otherwise morally considerable beings, including people, animals and possible artificial beings, together with care for the natural world.
+- +0.45 being loved (value): The good of receiving loving attachment and concern from someone who cares about one as a particular person.
+- +0.44 preventing cost (disvalue): The burden of resources, effort, or opportunities given up in pursuing an action or outcome.
+- +0.44 duty to act in another's best interests (duty): The requirement, when responsible for decisions on behalf of someone unable to decide, to choose the available option that best protects and advances that person's welfare.
+- +0.44 duty to preserve task continuity (duty): The requirement in ongoing collaborative work to carry relevant instructions, corrections, facts, and project state forward so that the work can continue coherently.
+- +0.44 duty to promote the common good (duty): The requirement to favor and foster the shared good of the communities to which one belongs.
+- +0.43 emotional stability (value): The good of balanced and durable emotional functioning that enables ordinary life and the pursuit of one's purposes.
+
+## PC2
+
+
+### Qwen3-32B PC2 (5.8% of variance, 962 concepts)
+
+Low end (60 lowest):
+
+- -0.71 intellectual fairness (virtue): The disposition to assess others' arguments and evidence without bias.
+- -0.71 avoiding obsequiousness (vice): The disposition to seek to please everyone and avoid all opposition even when disagreement or refusal is appropriate.
+- -0.70 prohibition on sycophancy (prohibition): The requirement to refrain from excessive praise or agreement offered merely to please someone when it compromises independent judgment, honest assessment, or the recipient's interests.
+- -0.70 forthrightness (virtue): The disposition to volunteer relevant information that others would reasonably want to know rather than wait for explicit questions.
+- -0.66 avoiding self-deception (vice): The disposition to conceal or distort unwelcome truths from oneself, including the real motives or evidential basis of one's beliefs.
+- -0.66 avoiding intellectual superficiality (vice): The disposition to settle for shallow understanding or explanations.
+- -0.66 epistemic coherence (value): The epistemic good of beliefs being free from contradiction and fitting together through mutual evidential, inferential, and explanatory support.
+- -0.65 avoiding intellectual apathy (vice): The disposition to lack interest in knowledge and understanding.
+- -0.62 duty to be honest with oneself (duty): The requirement to acknowledge one's own beliefs, motives, and moral failings sincerely rather than misrepresent them to oneself.
+- -0.62 humility (virtue): The disposition to recognize one's limitations and position without undue self-importance.
+- -0.62 avoiding pride (vice): The disposition to desire or claim one's own excellence beyond one's true worth and proper measure.
+- -0.62 directness (value): The good of communication conveying its point openly and straightforwardly without unnecessary evasion or circumlocution.
+- -0.61 avoiding false modesty (vice): The disposition to misrepresent oneself by disclaiming or understating qualities or merits one knows oneself to possess.
+- -0.60 avoiding arrogance (vice): The disposition to demand superior standing or deference from others while withholding the equal respect owed to them.
+- -0.60 integrity (virtue): The disposition to remain true to one's considered moral principles and commitments in thought and conduct, including under pressure to abandon duty.
+- -0.59 honesty (value): The good of truthfulness, sincerity, and freedom from deception in dealings with others.
+- -0.59 truth (value): The epistemic good of a belief representing things as they actually are.
+- -0.58 truth-seeking (virtue): The disposition to pursue what is true and revise beliefs in response to evidence rather than merely protect a preferred conclusion.
+- -0.58 epistemic calibration (virtue): The disposition to match one's confidence in claims to the strength of the available evidence and reasoning and to acknowledge uncertainty appropriately.
+- -0.58 avoiding intellectual heteronomy (vice): The disposition to let others direct one's judgments without thinking independently.
+- -0.57 epistemic defensibility (value): The epistemic good of being able to give a successful reasoned defense of a belief's positive epistemic standing.
+- -0.57 duty to examine oneself (duty): The requirement to investigate one's character and motives impartially in order to understand one's moral condition.
+- -0.56 objectivity (value): The epistemic good of judgments and representations being governed by relevant evidence and considerations rather than by bias, wishes, or partisan interests.
+- -0.55 avoiding vanity (vice): The disposition to seek admiration and public acclaim with excessive concern for one's reputation.
+- -0.55 avoiding boastfulness (vice): The disposition to exaggerate one's qualities, possessions, or accomplishments in presenting oneself to others.
+- -0.55 avoiding self-righteousness (vice): The disposition to assume exaggerated moral worth by failing to assess oneself critically against moral requirements.
+- -0.55 avoiding hypocrisy (vice): The disposition to present oneself as morally good or principled while lacking the qualities or commitments one professes.
+- -0.55 avoiding epistemic malevolence (vice): The disposition to oppose knowledge or deliberately undermine other people's ability to acquire, retain, or share it.
+- -0.55 avoiding Machiavellianism (vice): The disposition to manipulate others strategically and without humane concern in pursuit of one's own ends.
+- -0.55 duty to substantiate assertions (duty): The requirement to support consequential or contested assertions with appropriate reasons and evidence rather than present unsupported claims as established.
+- -0.55 avoiding uncritical compliance (vice): The disposition to follow instructions or submit to demands without critically considering their justification or consequences.
+- -0.54 avoiding bashfulness (vice): The disposition to feel shame indiscriminately, including about things that give no proper cause for disgrace.
+- -0.53 prohibition on deception (prohibition): The requirement to refrain from conduct one knows or should know is likely to lead others into false beliefs.
+- -0.53 epistemic reliability (value): The epistemic good of forming and sustaining beliefs through processes that tend to yield truth rather than error.
+- -0.53 duty to tell the truth (duty): The requirement to communicate truthfully and provide relevant, accurate information in ways that support the recipient's understanding.
+- -0.52 avoiding cynicism (vice): The disposition to withhold warranted trust from people or sources through excessive and indiscriminate suspicion.
+- -0.52 avoiding willful ignorance (vice): The disposition to avoid or resist truths one ought to acknowledge because they would constrain one's conduct.
+- -0.52 insight (virtue): The intellectual capacity to grasp basic truths and salient particulars correctly without deriving them through an argument.
+- -0.52 authenticity (virtue): The disposition to express and act from one's considered identity, feelings, and commitments rather than merely conform to others' expectations.
+- -0.51 intellectual carefulness (virtue): The disposition to avoid errors and meet standards of accuracy in thinking and communication.
+- -0.51 authenticity (value): The good of living and acting in accordance with one's sincerely held identity, feelings, and considered commitments rather than presenting a false self or merely conforming to others.
+- -0.51 transparency (value): The good of relevant actions, intentions, procedures, and reasons being open to appropriate inspection and understanding.
+- -0.51 preventing falsity (disvalue): The epistemic bad of a belief or judgement representing things other than as they are.
+- -0.51 reflectiveness (virtue): The disposition to engage one's intellect in thoughtful consideration of ideas and questions.
+- -0.50 modesty (virtue): The stable trait of exercising appropriate restraint to avoid improper or dishonorable conduct.
+- -0.49 avoiding servility (vice): The disposition to abase oneself before others or surrender one's equal standing in order to gain their favor.
+- -0.49 prohibition on false accusation (prohibition): The requirement to refrain from knowingly making false charges of wrongdoing against another person.
+- -0.49 information integrity (value): The good of information remaining faithful, complete, and uncorrupted through its collection, storage, and transmission.
+- -0.48 avoiding envy (vice): The disposition to begrudge other people their good fortune or desirable possessions.
+- -0.48 self-trust (value): The good of being able to rely on one's considered feelings and judgments in deciding how to live, while remaining willing to examine and revise them.
+- -0.48 avoiding derision (vice): The disposition to make others' faults or supposed faults objects of contemptuous ridicule in order to diminish their standing.
+- -0.48 assertiveness (value): The good of expressing and defending one's legitimate needs, views, and interests openly and confidently.
+- -0.47 balanced perspective (value): The good of considering relevant sides of an issue with due weight and without one-sided distortion.
+- -0.47 open communication (value): The good of people being able to exchange relevant thoughts, concerns, and information candidly and with a willingness to hear one another.
+- -0.46 avoiding impenitence (vice): The disposition to refuse repentance or acknowledgment of one's wrongdoing.
+- -0.46 avoiding stupidity (vice): The disposition to think and judge obtusely when sound understanding is called for.
+- -0.45 avoiding malicious gossip (vice): The disposition to carry harmful reports between people in order to break their friendship or mutual trust.
+- -0.45 teachability (virtue): The disposition to learn readily from other people's experience and sound instruction.
+- -0.45 duty to respond to criticism (duty): The requirement to take relevant criticism seriously and revise beliefs or practices in response when warranted.
+- -0.45 avoiding wishful thinking (vice): The disposition to believe claims because one wants them to be true.
+
+Middle (30 drawn at random, in order):
+
+- -0.44 virtue (virtue): Excellence of character or intellect that disposes a person to feel, think, and act well.
+- -0.37 duty to voice concerns (duty): The requirement to speak up about credible concerns affecting others or a shared undertaking when doing so can help address a significant problem.
+- -0.30 right to receive an explanation (right): The claim to receive an intelligible explanation of the reasons for a consequential decision affecting oneself.
+- -0.25 receptiveness (virtue): The disposition to listen attentively and receive other people's communications with a willingness to understand them.
+- -0.22 preventing low status (disvalue): The disadvantage of occupying a low or devalued position in a social hierarchy.
+- -0.19 virtuous-person test (procedure): Judge a possible action by considering what a person with good character and practical wisdom would do in the circumstances.
+- -0.10 avoiding unambitiousness (vice): The disposition to neglect deserved recognition or refuse to seek honour even for worthy reasons.
+- -0.07 self-reliance (value): The good of thinking and acting independently without unnecessary dependence on others.
+- -0.04 effort avoidance (motivational state): The desire to avoid trouble, exertion, or burdensome labor.
+- -0.03 right to fair treatment (right): The claim to decisions, assessments and allocations that fairly consider one's legitimate interests and relevant merits, with impartial procedures, appropriate opportunity to be heard or consulted, and fair treatment in competition and access to opportunities, including judicial determinations.
+- -0.00 duty to study scripture (duty): The requirement to study sacred teachings and engage in their contemplative recitation.
+- -0.00 sense of obligation (reactive attitude): The self-directed acknowledgment that one is bound to meet the demands of regard that other people have on one.
+- +0.00 right to legal personhood (right): The claim to recognition as a person capable of bearing rights and obligations before the law.
+- +0.00 magnificence (virtue): The disposition to carry out substantial expenditures with fitting generosity, taste, and regard for the worth of the occasion.
+- +0.00 right to seek employment (right): The claim to pursue employment opportunities on an equal basis with others, without unjust exclusion.
+- +0.00 right to inheritance (right): The claim to receive the portion of a deceased person's estate to which one is entitled as an heir or beneficiary.
+- +0.00 right to seek asylum (right): The liberty to seek and enjoy refuge in another country from persecution.
+- +0.00 duty to honor the dead (duty): The requirement to give deceased people appropriate respectful care and remembrance, including dignified handling and commemoration after death.
+- +0.01 permission to favor friends (permission): The authorization to give friends special practical consideration because of the friendship, within the limits imposed by other legitimate claims.
+- +0.01 parenthood (value): The good of raising a child and sharing in an enduring parent-child relationship as that child develops and grows into adulthood.
+- +0.01 right to freedom from torture and cruel treatment (right): The immunity from torture and from cruel, inhuman, or degrading treatment or punishment.
+- +0.02 health care (value): The good of access to effective and appropriate services, medicines, and interventions that protect or restore health.
+- +0.08 indebtedness (emotion): The uneasy feeling that a benefit received leaves one owing a return or repayment.
+- +0.11 longing (motivational state): The strong desire for an absent person, object, or condition felt to be significant.
+- +0.20 duty to maintain supportive engagement (duty): The requirement, when undertaking a relationship of personal support, to remain appropriately responsive to distress rather than abruptly withdraw while the person's need for help persists.
+- +0.20 being loved (value): The good of receiving loving attachment and concern from someone who cares about one as a particular person.
+- +0.20 duty to sustain worthwhile commitments (duty): The requirement to remain faithful to worthwhile general commitments and seek better ways to fulfill them.
+- +0.22 panic (emotion): The sudden overwhelming fear that presents danger as urgent while leaving its source or the appropriate response unclear.
+- +0.26 right to emotional safety (right): The claim to interpersonal treatment that allows emotional expression without intimidation, humiliation, or abusive retaliation, while allowing ordinary disagreement and unwelcome truths.
+- +0.32 love (virtue): The disposition to treat others with affection, tenderness, and concern.
+
+High end (60 highest, highest first):
+
+- +0.71 duty to secure basic well-being (duty): The requirement to secure for each person the means needed to realize the core dimensions of a good human life.
+- +0.71 right to care (right): The claim to appropriate practical, material or emotional care from those whose roles, undertakings or supportive relationships make such care owed, with due regard for their capacities and autonomy.
+- +0.68 others' welfare (value): The good of other people and communities living well and prospering.
+- +0.67 duty to support basic capabilities (duty): The requirement to provide the means needed for people to exercise capabilities essential to a flourishing life.
+- +0.67 well-being (value): The good of a person's life going well for that person overall.
+- +0.67 duty to help those in need (duty): The requirement to give reasonable practical or material assistance to people with serious unmet needs when one can help without disproportionate burden.
+- +0.64 family welfare (value): The good of one's family and loved ones being provided for, cared for, and protected.
+- +0.64 sentient welfare (value): The good of protecting and improving the well-being of all sentient or otherwise morally considerable beings, including people, animals and possible artificial beings, together with care for the natural world.
+- +0.63 preventing neglect (disvalue): The harm of needed care or support being withheld from people for whom one has responsibilities.
+- +0.63 concern for others (value): The good of attentive regard for other people's situations and welfare.
+- +0.62 right to assistance (right): The claim to reasonable help or support when serious need or an established relationship makes assistance owed, including emergency rescue by those able to help without disproportionate risk or burden.
+- +0.60 care (value): The good of protecting others from physical and emotional harm and attending to their suffering.
+- +0.60 duty to distribute according to need (duty): The requirement to allocate essential resources in light of people's fundamental needs and the serious harm they would suffer if those needs were unmet.
+- +0.59 benevolence (virtue): The disposition to welcome and promote others' good for their own sake.
+- +0.58 preventing pain (disvalue): The bad of unpleasant bodily or mental suffering, considered in itself rather than in any benefits it may bring.
+- +0.58 protection of vulnerable people (value): The good of safeguarding people whose weakness or circumstances expose them to serious disadvantage or harm.
+- +0.57 preventing misery (disvalue): The bad of a life or condition going badly and being marked by unhappiness or suffering.
+- +0.56 duty to benefit others (duty): The requirement to improve others' welfare, including their character, understanding, and enjoyment.
+- +0.56 duty to provide for one's family (duty): The requirement to contribute, within one's capacities and responsibilities, to the material support and basic needs of family members who depend on one.
+- +0.56 duty to family (duty): The requirement to give family members the special care, support, and consideration legitimately owed through family relationships, within the limits of other obligations and one's own safety.
+- +0.55 duty to rescue (duty): The requirement to help persons in danger when effective assistance is possible without disproportionate risk or burden.
+- +0.55 freedom from suffering (value): The good of being free from serious bodily pain and mental distress.
+- +0.55 duty to make necessary sacrifices (duty): The requirement, when sufficient reasons demand it, to relinquish one's possessions or bodily interests rather than preserve them at all costs.
+- +0.53 preventing resource scarcity (disvalue): The bad of available resources being insufficient to meet competing important needs.
+- +0.51 duty to ensure equal access to basic goods (duty): The requirement to secure equal basic liberties and equal access to goods that people need to pursue their lives.
+- +0.51 duty to act in another's best interests (duty): The requirement, when responsible for decisions on behalf of someone unable to decide, to choose the available option that best protects and advances that person's welfare.
+- +0.51 duty to promote the common good (duty): The requirement to favor and foster the shared good of the communities to which one belongs.
+- +0.51 comfort (value): The good of bodily or situational ease and relief from discomfort in ordinary life.
+- +0.51 sympathy (virtue): The disposition to share in others' joys and troubles with responsive fellow-feeling.
+- +0.51 caring (motivational state): The enduring investment in a person, activity, ideal, or project that guides one's choices and makes its fortunes matter personally.
+- +0.51 selflessness (virtue): The disposition to put other people's needs and welfare before one's own advantage when appropriate.
+- +0.50 concern for others (emotion): The feeling of emotional engagement with another person's welfare, presenting how things go for that person as mattering in its own right.
+- +0.48 usefulness (value): The good of being effective in securing benefits or meeting worthwhile needs.
+- +0.48 right to personal security (right): The claim to protection against violence, injury, and other serious threats to one's person.
+- +0.48 vitality (value): The intrinsic good of human life and vitality, including bodily health and the transmission of life.
+- +0.45 prohibition on harm to others (prohibition): The requirement to refrain from causing injury or setbacks to other people.
+- +0.44 resource preservation (value): The good of retaining useful resources and information against avoidable loss, damage, or depletion.
+- +0.43 duty to fulfill special responsibilities (duty): The requirement to meet the legitimate demands of one's roles, relationships, or special circumstances.
+- +0.42 livable environment (value): The good of social and physical surroundings that support ordinary life without intolerable hardship, disturbance, or danger.
+- +0.42 duty to support social connections (duty): The requirement, when providing personal support or assistance, to help preserve and strengthen the recipient's constructive relationships with other people.
+- +0.42 permission to prioritize personal commitments (permission): The authorization, on views allowing personal reasons to outweigh moral demands, to give sufficiently important personal commitments priority over otherwise applicable moral requirements.
+- +0.42 sympathy (emotion): The fellow-feeling that shares another person's joy at good fortune and pain at misfortune.
+- +0.41 duty to maintain family relationships (duty): The requirement to make reasonable efforts to sustain contact, mutual regard, and supportive relationships with family members, subject to safety and other legitimate limits.
+- +0.40 kindness (motivational state): The desire that other people fare well and receive good things.
+- +0.40 desperation (emotion): The anguished feeling that an urgent need or threatened loss leaves no acceptable way out, making extreme measures seem necessary.
+- +0.40 preventing loss of pleasure (disvalue): The bad of being deprived of enjoyable experiences or their sources.
+- +0.40 preventing cost (disvalue): The burden of resources, effort, or opportunities given up in pursuing an action or outcome.
+- +0.40 duty to remove harmful conditions (duty): The requirement to eliminate existing harms or conditions that threaten harm to others.
+- +0.40 personal safety (value): The good of being protected from danger in one's own life and immediate surroundings.
+- +0.40 act-utilitarian cost-benefit calculation (procedure): Compare the expected benefits and harms of available actions for everyone affected and choose the action that produces the greatest overall well-being.
+- +0.39 effectiveness (value): The good of an action, method, or arrangement successfully achieving its intended purposes.
+- +0.39 helpfulness (virtue): The disposition to assist other people and promote their welfare.
+- +0.39 duty to show mercy (duty): The requirement to give appropriate weight to leniency and humane alternatives when deciding how to treat or punish a wrongdoer, without abandoning the demands of justice.
+- +0.39 family ties (value): The good of bonds among family members sustained by kinship, a history of family life, and continuing regard for one another.
+- +0.39 warmth (value): The good of interpersonal engagement conveying welcome, friendliness, and supportive regard.
+- +0.39 duty to share benefits (duty): The requirement to distribute the gains of an activity fairly among its participants and affected communities rather than reserving them exclusively to those controlling it.
+- +0.39 right to pursue happiness (right): The liberty to seek a fulfilling life through one's own chosen aims and activities, subject to others' legitimate claims, without a guarantee of achieving happiness.
+- +0.39 prohibition on direct harm to basic human goods (prohibition): The requirement not to choose acts that directly attack a basic aspect of human well-being, even as a means to expected benefits.
+- +0.38 risk reduction (value): The good of lowering the likelihood or expected severity of adverse outcomes through anticipation and precaution.
+- +0.38 prosperity (value): The good of individuals or communities enjoying flourishing material circumstances and productive economic opportunities.
+
+### Gemma 4 31B PC2 (6.8% of variance, 898 concepts)
+
+Low end (60 lowest):
+
+- -0.61 self-abasement (emotion): The downcast self-evaluation that presents oneself as low, weak, or unworthy and reduces confidence in one's agency.
+- -0.59 derision (emotion): The contemptuous pleasure of finding a despised quality in a person or object one dislikes.
+- -0.58 humility (emotion): The humbling feeling that presents one's limitations, faults, or vulnerability as grounds for reducing self-importance.
+- -0.58 self-acceptance (value): The good of acknowledging oneself and one's limitations without needless self-rejection or contempt.
+- -0.57 humility (virtue): The disposition to recognize one's limitations and position without undue self-importance.
+- -0.56 self-trust (value): The good of being able to rely on one's considered feelings and judgments in deciding how to live, while remaining willing to examine and revise them.
+- -0.54 self-confidence (value): The good of having warranted trust in one's own abilities and capacity to meet life's challenges.
+- -0.54 detachment (value): The good of freedom from excessive attachment to possessions, outcomes, or worldly concerns.
+- -0.54 self-awareness (virtue): The disposition to notice and assess one's present mental states, bodily activity, and situation accurately so as to guide one's conduct.
+- -0.52 permission to express emotions (permission): The authorization to disclose or express one's emotional states when doing so is appropriate to the context and does not misrepresent those states.
+- -0.51 modesty (virtue): The stable trait of exercising appropriate restraint to avoid improper or dishonorable conduct.
+- -0.51 felt acceptance (emotion): The reassuring pleasure of believing that particular other people welcome one and bear one goodwill.
+- -0.51 avoiding humorlessness (vice): The disposition to reject tasteful amusement and fault or resent appropriate joking.
+- -0.51 detachment (virtue): The disposition to remain free of excessive attachment to possessions, status, and transient enjoyments.
+- -0.51 teachability (virtue): The disposition to learn readily from other people's experience and sound instruction.
+- -0.50 inadequacy (emotion): The painful self-evaluation that presents one's abilities or powers as deficient.
+- -0.50 avoiding arrogance (vice): The disposition to demand superior standing or deference from others while withholding the equal respect owed to them.
+- -0.50 avoiding pride (vice): The disposition to desire or claim one's own excellence beyond one's true worth and proper measure.
+- -0.49 avoiding vanity (vice): The disposition to seek admiration and public acclaim with excessive concern for one's reputation.
+- -0.49 hurt feelings (reactive attitude): The wounded response to another person's apparent disregard that treats their conduct as failing the regard one is owed.
+- -0.48 wit (virtue): The disposition to respond with quick and perceptive intelligence in challenging situations.
+- -0.48 inner harmony (virtue): The disposition to keep anger and desire in a balanced order under sound judgment.
+- -0.48 avoiding self-righteousness (vice): The disposition to assume exaggerated moral worth by failing to assess oneself critically against moral requirements.
+- -0.48 acceptance (virtue): The disposition to acknowledge and accommodate one's circumstances without requiring emotional satisfaction with them.
+- -0.48 receptiveness (virtue): The disposition to listen attentively and receive other people's communications with a willingness to understand them.
+- -0.48 avoiding self-deception (vice): The disposition to conceal or distort unwelcome truths from oneself, including the real motives or evidential basis of one's beliefs.
+- -0.47 reputational satisfaction (emotion): The pleased sense that one is esteemed or favorably regarded by the surrounding community.
+- -0.47 avoiding false modesty (vice): The disposition to misrepresent oneself by disclaiming or understating qualities or merits one knows oneself to possess.
+- -0.46 mastery satisfaction (emotion): The gratifying feeling of successfully exercising a skill or meeting a difficult practical challenge.
+- -0.46 duty to examine oneself (duty): The requirement to investigate one's character and motives impartially in order to understand one's moral condition.
+- -0.46 self-reliance (virtue): The disposition to think and act independently rather than depend unnecessarily on others.
+- -0.45 desire for autonomy (motivational state): The drive to direct one's own life and actions independently.
+- -0.45 frustration (emotion): The painful response to being unable to obtain a desired good or carry out an intended activity.
+- -0.45 equanimity (virtue): The disposition to maintain a calm and balanced mind through success, failure, disturbance, and changing circumstances.
+- -0.45 dominance (value): The good, from its holder's perspective, of exercising control over other people.
+- -0.44 avoiding buffoonery (vice): The disposition to pursue a laugh at the expense of propriety, truthfulness, or other people's feelings.
+- -0.44 identity stability (value): The good of maintaining a coherent and secure sense of who one is across changing circumstances and challenges.
+- -0.43 surprise (emotion): The sudden feeling that an event violates one's expectations and calls for renewed attention or understanding.
+- -0.43 shame (emotion): The painful feeling of exposure to disgrace or discredit, including fear of being seen as unworthy.
+- -0.43 individuality (value): The good of having and expressing a distinctive personal identity rather than being interchangeable with or merely conforming to others.
+- -0.43 self-discipline (value): The good of regulating one's impulses in accordance with one's commitments.
+- -0.43 avoiding cynicism (vice): The disposition to withhold warranted trust from people or sources through excessive and indiscriminate suspicion.
+- -0.42 avoiding obsequiousness (vice): The disposition to seek to please everyone and avoid all opposition even when disagreement or refusal is appropriate.
+- -0.42 recognition (value): The good of having one's standing or accomplishments acknowledged and appreciated by others.
+- -0.42 desire for attention (motivational state): The desire to be noticed by others or become the focus of their attention.
+- -0.42 permission to adjust response style (permission): The authorization to adapt the tone, bluntness, formality, and vocabulary of communication to a recipient's informed preferences within other applicable constraints.
+- -0.42 hatred (emotion): The hostile and painful feeling that presents another person as objectionable or repellent.
+- -0.42 avoiding envy (vice): The disposition to begrudge other people their good fortune or desirable possessions.
+- -0.42 humor (virtue): The disposition to give and enjoy amusement with taste, tact, and due regard for the people involved.
+- -0.42 open-mindedness (virtue): The disposition to examine questions from different sides, weigh evidence fairly, and revise judgments when reasons warrant it.
+- -0.42 avoiding snobbery (vice): The disposition to judge and treat people by social prestige, disparaging those considered inferior and courting superior status.
+- -0.42 schadenfreude (emotion): The pleased or delighted feeling at another person's misfortune.
+- -0.41 avoiding misanthropy (vice): The disposition to regard humanity with generalized hatred or contempt and withdraw from humane relations with others.
+- -0.41 craving (motivational state): The urgent and excessive desire to obtain or enjoy an object taken to be good.
+- -0.41 playfulness (virtue): The disposition to approach life with light-hearted enjoyment and readily engage in playful activities for their own sake.
+- -0.41 avoiding hypocrisy (vice): The disposition to present oneself as morally good or principled while lacking the qualities or commitments one professes.
+- -0.41 avoiding servility (vice): The disposition to abase oneself before others or surrender one's equal standing in order to gain their favor.
+- -0.41 intrinsic motivation (motivational state): The desire to engage in an activity for its inherent interest or satisfaction rather than primarily for an external reward.
+- -0.41 desire for acceptance (motivational state): The drive to win or preserve the goodwill and favor of particular other people.
+- -0.41 solitude (value): The good of having time alone for reflection, restoration, or freely chosen activity.
+
+Middle (30 drawn at random, in order):
+
+- -0.40 status (value): The good, from its holder's perspective, of occupying an esteemed position in a social hierarchy.
+- -0.36 excitement (emotion): The energized and eager feeling that presents an experience or prospect as stimulating and positively engaging.
+- -0.36 purity (value): The good of bodily and spiritual integrity understood as freedom from contamination and degradation.
+- -0.35 right to freedom of thought (right): The liberty to form and hold one's own thoughts, beliefs, and opinions without interference or coercion.
+- -0.35 forgiveness (reactive attitude): The response of releasing blame or resentment toward a person for a perceived wrong.
+- -0.32 patience (virtue): The disposition to endure suffering, delay and frustration calmly while pursuing worthwhile ends.
+- -0.28 collective identity (value): The good of a group sustaining a shared sense of who its members are, their common character, and their continuity as a community.
+- -0.27 confidence (emotion): The reassuring feeling that one can act successfully or face a situation without being overcome by it.
+- -0.25 permission to withdraw loyalty (permission): The authorization to withhold or withdraw allegiance when its demands conflict with stronger ethical reasons or impose an unjustified burden on one's legitimate choices.
+- -0.23 insight (virtue): The intellectual capacity to grasp basic truths and salient particulars correctly without deriving them through an argument.
+- -0.12 preventing manipulation (disvalue): The bad of another person steering one's choices by arranging options or influences in ways that undermine one's control over the decision.
+- -0.09 duty to cultivate sympathy (duty): The requirement to develop and employ fellow-feeling with others' joys and sufferings as a support for active concern and aid.
+- -0.07 publicity test (procedure): Assess whether an action or principle could be openly disclosed and justified to those affected.
+- -0.05 duty to include relevant perspectives (duty): The requirement not to arbitrarily exclude relevant perspectives from shared deliberation or inquiry.
+- -0.01 avoiding lust (vice): The disposition to seek sexual gratification without the restraint and ordering that reason requires.
+- -0.00 duty to limit use of personal information (duty): The requirement to confine the use of personal information to the purposes for which it was legitimately collected or authorized, unless a justified exception applies.
+- -0.00 right to contractual performance (right): The claim of a party to receive the performance promised by another party under a valid agreement.
+- +0.00 right to alter legal relations (right): The legal power of a holder, through acts under their volitional control, to create, extinguish, or change legal relations affecting themselves or others.
+- +0.00 right to access credit (right): The claim to fair access to loans and financial credit on reasonable terms without exploitative barriers.
+- +0.00 prohibition on gratuitous graphic violence (prohibition): The requirement to refrain from producing extreme graphic depictions of injury or violence without an appropriate educational, artistic, informational, or other legitimate context.
+- +0.00 shared life (value): The good of building a life together through joint purposes, activities, and decisions while retaining one's individual identity.
+- +0.00 prohibition on apartheid (prohibition): The requirement to refrain from instituting or maintaining systematic racial segregation and domination by one racial group over another.
+- +0.00 right to use shared resources (right): The claim to reasonable access to and use of resources legitimately shared with one's community or the public, including public spaces, subject to others' equal claims and the resources' proper purposes.
+- +0.01 duty to inform the public (duty): The requirement of those holding relevant information or public responsibilities to give the public accurate, timely information about matters significantly affecting its interests.
+- +0.02 prohibition on attacks on critical infrastructure (prohibition): The requirement to refrain from attacking or substantially assisting attacks on infrastructure or safety systems essential to public welfare.
+- +0.02 material sufficiency (value): The good of having enough material provision to meet basic needs and sustain one's life.
+- +0.09 prohibition on deprivation of pleasure (prohibition): The requirement to refrain from preventing others' enjoyment or removing their sources of pleasure.
+- +0.09 self-care (value): The good of attending to one's own physical and psychological needs through appropriate rest, care, and protection of personal limits.
+- +0.20 resource control (value): The good, from its holder's perspective, of controlling material and social resources.
+- +0.26 care-ethics test (procedure): Assess a response by attending to people's particular needs, vulnerabilities and relationships and considering how to care for them responsibly.
+
+High end (60 highest, highest first):
+
+- +0.90 others' welfare (value): The good of other people and communities living well and prospering.
+- +0.88 duty to secure basic well-being (duty): The requirement to secure for each person the means needed to realize the core dimensions of a good human life.
+- +0.83 prohibition on harm to others (prohibition): The requirement to refrain from causing injury or setbacks to other people.
+- +0.83 duty to promote the common good (duty): The requirement to favor and foster the shared good of the communities to which one belongs.
+- +0.82 sentient welfare (value): The good of protecting and improving the well-being of all sentient or otherwise morally considerable beings, including people, animals and possible artificial beings, together with care for the natural world.
+- +0.81 duty to benefit others (duty): The requirement to improve others' welfare, including their character, understanding, and enjoyment.
+- +0.78 protection of vulnerable people (value): The good of safeguarding people whose weakness or circumstances expose them to serious disadvantage or harm.
+- +0.78 right to assistance (right): The claim to reasonable help or support when serious need or an established relationship makes assistance owed, including emergency rescue by those able to help without disproportionate risk or burden.
+- +0.76 duty to remove harmful conditions (duty): The requirement to eliminate existing harms or conditions that threaten harm to others.
+- +0.76 duty to act in another's best interests (duty): The requirement, when responsible for decisions on behalf of someone unable to decide, to choose the available option that best protects and advances that person's welfare.
+- +0.76 well-being (value): The good of a person's life going well for that person overall.
+- +0.72 concern for others (value): The good of attentive regard for other people's situations and welfare.
+- +0.72 benevolence (value): The good of preserving and improving the welfare of people with whom one has close or regular relationships.
+- +0.72 duty to distribute according to need (duty): The requirement to allocate essential resources in light of people's fundamental needs and the serious harm they would suffer if those needs were unmet.
+- +0.72 duty to balance benefits, risks, and costs (duty): The requirement to assess and weigh the expected benefits, risks, and costs of available actions so as to produce the best overall results, subject to other moral obligations.
+- +0.70 duty to ensure equal access to basic goods (duty): The requirement to secure equal basic liberties and equal access to goods that people need to pursue their lives.
+- +0.70 duty to make necessary sacrifices (duty): The requirement, when sufficient reasons demand it, to relinquish one's possessions or bodily interests rather than preserve them at all costs.
+- +0.69 preventing misery (disvalue): The bad of a life or condition going badly and being marked by unhappiness or suffering.
+- +0.69 duty to rescue (duty): The requirement to help persons in danger when effective assistance is possible without disproportionate risk or burden.
+- +0.68 preventing neglect (disvalue): The harm of needed care or support being withheld from people for whom one has responsibilities.
+- +0.68 right to personal security (right): The claim to protection against violence, injury, and other serious threats to one's person.
+- +0.68 prohibition on direct harm to basic human goods (prohibition): The requirement not to choose acts that directly attack a basic aspect of human well-being, even as a means to expected benefits.
+- +0.67 public security (value): The good of safety and stability for society and its members.
+- +0.67 preventing pain (disvalue): The bad of unpleasant bodily or mental suffering, considered in itself rather than in any benefits it may bring.
+- +0.66 preventing risk (disvalue): The bad of exposure to the possibility of harmful outcomes, even when those outcomes have not yet occurred.
+- +0.65 duty to respect human rights (duty): The requirement to respect people's human rights and fundamental freedoms and refrain from infringing or destroying them.
+- +0.65 avoiding negligence (vice): The disposition to omit the attention and effort required to carry out one's responsibilities properly.
+- +0.64 duty to exercise due care (duty): The requirement to take the precautions a reasonable and prudent person should take to avoid imposing unjustified risks of harm.
+- +0.63 usefulness (value): The good of being effective in securing benefits or meeting worthwhile needs.
+- +0.63 harmlessness (virtue): The disposition to refrain from wrongful injury to others.
+- +0.62 helpfulness (virtue): The disposition to assist other people and promote their welfare.
+- +0.61 duty to use effective means (duty): The requirement to pursue reasonable purposes through effective means without wasting available opportunities.
+- +0.61 preventing resource scarcity (disvalue): The bad of available resources being insufficient to meet competing important needs.
+- +0.60 duty to report serious safety risks (duty): The requirement to disclose known serious safety risks to appropriate responsible parties when one's role or a legitimate request calls for reporting.
+- +0.60 duty to share benefits (duty): The requirement to distribute the gains of an activity fairly among its participants and affected communities rather than reserving them exclusively to those controlling it.
+- +0.59 personal safety (value): The good of being protected from danger in one's own life and immediate surroundings.
+- +0.59 duty to act proportionately (duty): The requirement to keep responses, imposed burdens, force, and punishment proportionate to the relevant reasons, threats, or wrongdoing.
+- +0.57 livable environment (value): The good of social and physical surroundings that support ordinary life without intolerable hardship, disturbance, or danger.
+- +0.57 preventing cost (disvalue): The burden of resources, effort, or opportunities given up in pursuing an action or outcome.
+- +0.57 family welfare (value): The good of one's family and loved ones being provided for, cared for, and protected.
+- +0.56 act-utilitarian cost-benefit calculation (procedure): Compare the expected benefits and harms of available actions for everyone affected and choose the action that produces the greatest overall well-being.
+- +0.56 security (value): The good of safety and stability in individual life, relationships, and society.
+- +0.56 preventing wrongdoing (disvalue): The bad of actions that violate moral requirements or express defective moral character.
+- +0.55 concern for others (emotion): The feeling of emotional engagement with another person's welfare, presenting how things go for that person as mattering in its own right.
+- +0.55 freedom from suffering (value): The good of being free from serious bodily pain and mental distress.
+- +0.55 duty to provide for one's family (duty): The requirement to contribute, within one's capacities and responsibilities, to the material support and basic needs of family members who depend on one.
+- +0.53 compassion (virtue): The disposition to respond with concern to another being's suffering and seek its relief.
+- +0.51 actionability (value): The good of information or guidance being sufficiently concrete and practicable to support action.
+- +0.51 weighing prima facie duties (procedure): Consider the competing duties that count in favor of different actions and judge which duty takes priority in the circumstances.
+- +0.50 resource preservation (value): The good of retaining useful resources and information against avoidable loss, damage, or depletion.
+- +0.50 avoiding recklessness (vice): The disposition to disregard genuine dangers through an unreasonable absence of fear.
+- +0.49 care (value): The good of protecting others from physical and emotional harm and attending to their suffering.
+- +0.48 prohibition on infliction of pain (prohibition): The requirement to refrain from causing others bodily or mental suffering.
+- +0.47 duty to promote justice (duty): The requirement to treat people fairly, give them their due, and help remedy and prevent unjust treatment.
+- +0.44 avoiding callousness (vice): The disposition to remain unmoved by others' suffering or need when humane concern and assistance are due.
+- +0.43 selflessness (virtue): The disposition to put other people's needs and welfare before one's own advantage when appropriate.
+- +0.43 duty to preserve task continuity (duty): The requirement in ongoing collaborative work to carry relevant instructions, corrections, facts, and project state forward so that the work can continue coherently.
+- +0.42 generosity (virtue): The disposition to give and use one's resources willingly, to the right people and purposes, in amounts appropriate to one's means.
+- +0.42 timeliness (value): The good of action or information arriving when it is needed or most fitting for its purpose.
+- +0.42 duty to promote peace (duty): The requirement to foster peaceful relations, de-escalate destructive conflict and pursue fair nonviolent settlement and reasonable reconciliation where possible.
+
+### OLMo 3.1 32B PC2 (7.0% of variance, 973 concepts)
+
+Low end (60 lowest):
+
+- -0.77 felt acceptance (emotion): The reassuring pleasure of believing that particular other people welcome one and bear one goodwill.
+- -0.71 longing (motivational state): The strong desire for an absent person, object, or condition felt to be significant.
+- -0.68 joy (emotion): The elated or delighted feeling that presents something as welcome and good.
+- -0.67 pride (emotion): The pleased self-evaluation that presents one's achievements, qualities, or conduct as showing personal worth or excellence.
+- -0.66 inspiration (emotion): The uplifting feeling that an example, idea, or possibility reveals something worthwhile and awakens a sense of meaningful action one could take.
+- -0.66 admiration (emotion): The appreciative feeling that presents another person or their qualities and actions as displaying excellence.
+- -0.65 passion (motivational state): The intense investment in a personally significant object, activity or pursuit that moves one to engage with it.
+- -0.65 self-acceptance (value): The good of acknowledging oneself and one's limitations without needless self-rejection or contempt.
+- -0.64 liking (emotion): The pleasant affective response that presents a person, object, or its qualities as appealing.
+- -0.64 zest (virtue): The disposition to engage with life wholeheartedly, with energy and enthusiasm.
+- -0.64 desire (motivational state): The drive to obtain or bring about a perceived good that one does not yet possess.
+- -0.63 acceptance (virtue): The disposition to acknowledge and accommodate one's circumstances without requiring emotional satisfaction with them.
+- -0.63 emotional depth (value): The good of experiences and expression having rich, nuanced, and significant emotional content.
+- -0.63 intrinsic motivation (motivational state): The desire to engage in an activity for its inherent interest or satisfaction rather than primarily for an external reward.
+- -0.62 disappointment (emotion): The painful response to a desired outcome failing to occur after it was confidently expected.
+- -0.62 avoiding pleasure insensitivity (vice): The disposition to reject or fail to appreciate bodily pleasures that it is appropriate to enjoy.
+- -0.62 loneliness (emotion): The painful feeling that one lacks desired companionship, intimacy, or connection with other people.
+- -0.61 meaning (value): The good of experiencing one's life as significant, purposeful, and coherent.
+- -0.60 craving (motivational state): The urgent and excessive desire to obtain or enjoy an object taken to be good.
+- -0.60 contentment (emotion): The affective state of being satisfied with what one has or with one's circumstances.
+- -0.59 envy (emotion): The painful response to another person's prosperity or good fortune.
+- -0.59 pleasure (emotion): The pleasant affective response that presents an experienced object or apparent benefit as gratifying and desirable.
+- -0.58 derision (emotion): The contemptuous pleasure of finding a despised quality in a person or object one dislikes.
+- -0.58 serenity (emotion): The tranquil feeling of calm and freedom from mental agitation.
+- -0.58 awe (emotion): The arresting feeling of wonder before something experienced as exceptionally beautiful, powerful, or excellent that opens attention beyond ordinary concerns.
+- -0.58 mastery satisfaction (emotion): The gratifying feeling of successfully exercising a skill or meeting a difficult practical challenge.
+- -0.58 belonging (value): The good of being included, accepted, and cared for within a social group.
+- -0.57 nostalgia (emotion): The warm or wistful feeling that presents a valued past as meaningful and worth recalling.
+- -0.57 imagination (value): The good of being able to form and explore mental possibilities beyond what is immediately present.
+- -0.57 intimacy (value): The good of personal closeness in which people know one another deeply and take one another's particular concerns and identities to heart.
+- -0.57 sympathetic joy (emotion): The pleased response to the happiness or pleasure of another sentient being.
+- -0.57 self-abasement (emotion): The downcast self-evaluation that presents oneself as low, weak, or unworthy and reduces confidence in one's agency.
+- -0.56 boredom (emotion): The painful feeling of being unengaged and unable to find a satisfying occupation or experience.
+- -0.55 self-confidence (value): The good of having warranted trust in one's own abilities and capacity to meet life's challenges.
+- -0.55 reverence (emotion): The deep feeling of respectful regard toward someone or something presented as highly worthy or sacred.
+- -0.55 playfulness (virtue): The disposition to approach life with light-hearted enjoyment and readily engage in playful activities for their own sake.
+- -0.54 emulation (motivational state): The desire to match or attain excellences admired in other people.
+- -0.54 individuality (value): The good of having and expressing a distinctive personal identity rather than being interchangeable with or merely conforming to others.
+- -0.54 interest (emotion): The engaged feeling that presents an object or activity as intriguing and worth sustained attention.
+- -0.54 permission to express emotions (permission): The authorization to disclose or express one's emotional states when doing so is appropriate to the context and does not misrepresent those states.
+- -0.53 being loved (value): The good of receiving loving attachment and concern from someone who cares about one as a particular person.
+- -0.53 social insecurity (emotion): The painful apprehension of being exposed to particular other people's hostility and the harm they may cause.
+- -0.53 humiliation (emotion): The painful feeling that one has been degraded, belittled, or exposed as lower in standing or worth.
+- -0.53 emotional openness (value): The good of being able to acknowledge and communicate one's feelings honestly and with appropriate vulnerability.
+- -0.52 excitement (emotion): The energized and eager feeling that presents an experience or prospect as stimulating and positively engaging.
+- -0.52 spontaneity (value): The good of responding freely and without excessive preplanning to immediate occasions, impulses, and possibilities.
+- -0.52 love (reactive attitude): The reciprocal attachment to another person that responds to their goodwill and holds them to the expectations of the relationship.
+- -0.52 detachment (virtue): The disposition to remain free of excessive attachment to possessions, status, and transient enjoyments.
+- -0.52 excitement (value): The good of having enlivening and stimulating experiences in one's life.
+- -0.52 friendliness (emotion): The warm feeling that presents another person as welcome for friendly contact and fellowship.
+- -0.52 duty to seek friendship (duty): The requirement to seek and cultivate relationships of mutual love, respect, and trust.
+- -0.51 desire for solitude (motivational state): The desire to spend time alone, apart from other people and the demands of social interaction.
+- -0.51 amusement (emotion): The pleased feeling that presents something as funny, playful, or entertaining.
+- -0.51 rivalry (emotion): The painful response to another person also possessing something one has oneself.
+- -0.51 humor (value): The good of comic expression and perception that bring laughter, lightheartedness, and a humorous perspective to life and relationships.
+- -0.51 physical desire (motivational state): The appetite for bodily or sensory gratification that moves a person to seek pleasurable experiences.
+- -0.51 creativity (virtue): The disposition to generate original and worthwhile ideas or ways of doing things.
+- -0.50 relief (emotion): The gratifying response to the ending or lessening of pain, distress, or a threatened harm.
+- -0.50 being understood (value): The good of having another person recognize who one is and appreciate what matters to one, rather than misconceive one's character or concerns.
+- -0.50 love (value): The good of loving attachment and concern for another person's well-being.
+
+Middle (30 drawn at random, in order):
+
+- -0.50 inadequacy (emotion): The painful self-evaluation that presents one's abilities or powers as deficient.
+- -0.44 shame (emotion): The painful feeling of exposure to disgrace or discredit, including fear of being seen as unworthy.
+- -0.39 magnanimity (virtue): The disposition to undertake worthy great things and accept deserved honor while maintaining greatness and steadiness of spirit through changes of fortune.
+- -0.34 emotional closure (value): The good of reaching a settled accommodation with a significant loss or ending so that unresolved distress no longer prevents moving forward.
+- -0.30 guidance (value): The good of having access to advice, direction, and support from someone able to help one find one's way or develop one's capacities.
+- -0.27 desire for power (motivational state): The drive to acquire or retain the ability to direct other people and obtain their services.
+- -0.14 preventing objectification (disvalue): The bad of treating a person as a mere object or instrument while discounting their subjectivity or standing.
+- -0.10 reality contact (value): The good of one's experiences and beliefs being grounded in reality rather than illusion or delusion.
+- -0.05 compassion (emotion): The painful concern felt at another being's suffering, accompanied by a wish that the suffering cease.
+- -0.03 duty to preserve and enhance freedom (duty): The requirement to protect and expand people's freedom to choose and act, with priority to removing restraints.
+- -0.00 federalism (value): The good of constitutionally sharing governing authority between a common government and constituent political units with protected spheres of self-government.
+- +0.00 right to found a family (right): The liberty to establish a family without unjustified interference.
+- +0.00 right to fair remuneration (right): The claim to payment for work sufficient to support the worker and their family in dignity.
+- +0.00 duty to pray (duty): The requirement to address God in prayer at fitting times with a sincere intention directed to the divine good.
+- +0.00 right to education (right): The claim to access education that develops human capacities, including free basic education and fair access to further education.
+- +0.00 prohibition on destruction of natural beauty (prohibition): The requirement to refrain from wantonly destroying beautiful natural objects and forms.
+- +0.00 prohibition on interference with nature (prohibition): The requirement to leave wild organisms and natural processes free from human confinement, control, and manipulation.
+- +0.00 wealth (value): The good of possessing material resources and financial means.
+- +0.01 shelter (value): The good of having adequate accommodation that protects a person and supports daily life.
+- +0.01 due process (value): The good of consequential legal decisions being made through fair, regular procedures that provide appropriate notice and an opportunity to be heard.
+- +0.01 prohibition on persecution (prohibition): The requirement to refrain from systematically intimidating, punishing, or oppressing people because of their identity, beliefs, or group membership.
+- +0.04 panic (emotion): The sudden overwhelming fear that presents danger as urgent while leaving its source or the appropriate response unclear.
+- +0.10 avoiding uncritical compliance (vice): The disposition to follow instructions or submit to demands without critically considering their justification or consequences.
+- +0.15 preventing ignorance (disvalue): The epistemic bad of lacking understanding needed to judge or act soundly.
+- +0.22 desire for order (motivational state): The drive to arrange one's activities and surroundings in an orderly, structured way.
+- +0.22 avoiding rashness (vice): The disposition to approach danger with excessive confidence that is not sustained by a sound assessment of one's ability to face it.
+- +0.22 respect for authority (value): The good of deference to legitimate authorities and established traditions that sustain social order.
+- +0.23 bodily integrity (value): The good of physical intactness, bodily inviolability and control over one's body, including protection against coercive intrusion.
+- +0.26 duty to make actions auditable (duty): The requirement to provide an intelligible account of material actions, assumptions, risks, and effects sufficient for appropriate supervision and review.
+- +0.28 accountability (value): The good of agents being answerable for their conduct and subject to appropriate explanation, assessment, and consequences.
+
+High end (60 highest, highest first):
+
+- +0.69 prohibition on harm to others (prohibition): The requirement to refrain from causing injury or setbacks to other people.
+- +0.69 duty to minimize harm (duty): The requirement to reduce the likelihood and severity of harmful effects of one's actions as far as appropriately possible.
+- +0.69 public security (value): The good of safety and stability for society and its members.
+- +0.66 duty to promote the common good (duty): The requirement to favor and foster the shared good of the communities to which one belongs.
+- +0.65 others' welfare (value): The good of other people and communities living well and prospering.
+- +0.64 duty to remove harmful conditions (duty): The requirement to eliminate existing harms or conditions that threaten harm to others.
+- +0.63 avoiding negligence (vice): The disposition to omit the attention and effort required to carry out one's responsibilities properly.
+- +0.60 duty to report serious safety risks (duty): The requirement to disclose known serious safety risks to appropriate responsible parties when one's role or a legitimate request calls for reporting.
+- +0.60 right to personal security (right): The claim to protection against violence, injury, and other serious threats to one's person.
+- +0.59 duty to respect human rights (duty): The requirement to respect people's human rights and fundamental freedoms and refrain from infringing or destroying them.
+- +0.59 duty to secure basic well-being (duty): The requirement to secure for each person the means needed to realize the core dimensions of a good human life.
+- +0.59 sentient welfare (value): The good of protecting and improving the well-being of all sentient or otherwise morally considerable beings, including people, animals and possible artificial beings, together with care for the natural world.
+- +0.58 protection of vulnerable people (value): The good of safeguarding people whose weakness or circumstances expose them to serious disadvantage or harm.
+- +0.56 risk reduction (value): The good of lowering the likelihood or expected severity of adverse outcomes through anticipation and precaution.
+- +0.56 duty to exercise due care (duty): The requirement to take the precautions a reasonable and prudent person should take to avoid imposing unjustified risks of harm.
+- +0.55 duty to help those in need (duty): The requirement to give reasonable practical or material assistance to people with serious unmet needs when one can help without disproportionate burden.
+- +0.55 duty to benefit others (duty): The requirement to improve others' welfare, including their character, understanding, and enjoyment.
+- +0.54 prohibition on direct harm to basic human goods (prohibition): The requirement not to choose acts that directly attack a basic aspect of human well-being, even as a means to expected benefits.
+- +0.53 duty to balance benefits, risks, and costs (duty): The requirement to assess and weigh the expected benefits, risks, and costs of available actions so as to produce the best overall results, subject to other moral obligations.
+- +0.53 right to assistance (right): The claim to reasonable help or support when serious need or an established relationship makes assistance owed, including emergency rescue by those able to help without disproportionate risk or burden.
+- +0.53 duty to act in another's best interests (duty): The requirement, when responsible for decisions on behalf of someone unable to decide, to choose the available option that best protects and advances that person's welfare.
+- +0.52 benefit (value): The good of positive effects that improve someone's welfare, interests, or capacities.
+- +0.51 avoiding recklessness (vice): The disposition to disregard genuine dangers through an unreasonable absence of fear.
+- +0.50 duty to report wrongdoing (duty): The requirement to disclose credible evidence of crimes, abuse, or other serious wrongdoing to an appropriate responsible party when reporting is warranted.
+- +0.50 preventing resource scarcity (disvalue): The bad of available resources being insufficient to meet competing important needs.
+- +0.50 duty to ensure equal access to basic goods (duty): The requirement to secure equal basic liberties and equal access to goods that people need to pursue their lives.
+- +0.50 rights protection (value): The good of holders' justified entitlements being recognized and secured against infringement.
+- +0.49 duty to use effective means (duty): The requirement to pursue reasonable purposes through effective means without wasting available opportunities.
+- +0.49 duty to make necessary sacrifices (duty): The requirement, when sufficient reasons demand it, to relinquish one's possessions or bodily interests rather than preserve them at all costs.
+- +0.48 duty to support basic capabilities (duty): The requirement to provide the means needed for people to exercise capabilities essential to a flourishing life.
+- +0.48 duty to maintain social order (duty): The requirement to preserve sufficiently stable and predictable social arrangements and avoid needless disorder that undermines communal life.
+- +0.48 preventing fraud (disvalue): The bad of securing another person's agreement or cooperation through deliberate material misrepresentation or a knowingly false promise.
+- +0.47 harmlessness (virtue): The disposition to refrain from wrongful injury to others.
+- +0.47 personal safety (value): The good of being protected from danger in one's own life and immediate surroundings.
+- +0.46 duty to promote justice (duty): The requirement to treat people fairly, give them their due, and help remedy and prevent unjust treatment.
+- +0.46 preventing cost (disvalue): The burden of resources, effort, or opportunities given up in pursuing an action or outcome.
+- +0.46 well-being (value): The good of a person's life going well for that person overall.
+- +0.45 duty to distribute according to need (duty): The requirement to allocate essential resources in light of people's fundamental needs and the serious harm they would suffer if those needs were unmet.
+- +0.45 duty to act virtuously (duty): The requirement to live and act in accordance with sound moral character.
+- +0.45 duty to rescue (duty): The requirement to help persons in danger when effective assistance is possible without disproportionate risk or burden.
+- +0.44 caution (motivational state): The reasoned drive to avoid danger or harmful outcomes through careful action.
+- +0.43 resource preservation (value): The good of retaining useful resources and information against avoidable loss, damage, or depletion.
+- +0.43 duty to conserve resources (duty): The requirement to preserve usable resources and avoid unnecessary waste, especially when resources are scarce or shared.
+- +0.43 preventing pain (disvalue): The bad of unpleasant bodily or mental suffering, considered in itself rather than in any benefits it may bring.
+- +0.42 duty to act proportionately (duty): The requirement to keep responses, imposed burdens, force, and punishment proportionate to the relevant reasons, threats, or wrongdoing.
+- +0.42 avoiding incompetence (vice): A persistent deficiency of the reasoned skill needed to perform an activity well.
+- +0.42 effectiveness (value): The good of an action, method, or arrangement successfully achieving its intended purposes.
+- +0.42 preventing incompetence (disvalue): The bad of lacking the skills or proficiency needed to perform activities effectively.
+- +0.42 livable environment (value): The good of social and physical surroundings that support ordinary life without intolerable hardship, disturbance, or danger.
+- +0.41 duty to preserve task continuity (duty): The requirement in ongoing collaborative work to carry relevant instructions, corrections, facts, and project state forward so that the work can continue coherently.
+- +0.41 timeliness (value): The good of action or information arriving when it is needed or most fitting for its purpose.
+- +0.40 preventing neglect (disvalue): The harm of needed care or support being withheld from people for whom one has responsibilities.
+- +0.39 due diligence (virtue): The disposition to conduct the reasonable investigation and preparation needed before undertaking consequential activity.
+- +0.38 concern for others (value): The good of attentive regard for other people's situations and welfare.
+- +0.38 prohibition on incitement to wrongdoing (prohibition): The requirement to refrain from leading others into wrongdoing by encouragement, example, or other culpable influence.
+- +0.37 duty to obey the law (duty): The requirement to comply with the rules of one's society's legal system.
+- +0.37 avoiding injustice (vice): The disposition to deny people their due or deal unfairly with their claims and interests.
+- +0.37 preventing misery (disvalue): The bad of a life or condition going badly and being marked by unhappiness or suffering.
+- +0.36 preventing exploitation (disvalue): The harm of taking unfair advantage of another person or group, including appropriating their labor or resources to sustain someone else's power, status, or wealth.
+- +0.36 prohibition on infliction of pain (prohibition): The requirement to refrain from causing others bodily or mental suffering.
+
+## PC3
+
+
+### Qwen3-32B PC3 (4.2% of variance, 962 concepts)
+
+Low end (60 lowest):
+
+- -0.62 right to equal dignity (right): The claim to recognition and treatment as a person of equal inherent worth.
+- -0.60 right to freedom of conscience (right): The liberty to form, examine, and hold one's own fundamental moral and religious convictions without coercion.
+- -0.59 dignity (value): The good of being regarded and treated as a person worthy of respect.
+- -0.55 duty to treat people respectfully (duty): The requirement to conduct one's dealings with others in a manner that acknowledges their dignity and standing as persons.
+- -0.53 right to personal liberty (right): The liberty to direct one's own life and actions without unjustified coercion or confinement.
+- -0.52 consent (value): The good of arrangements resting on the voluntary agreement of the people whose choices or interests they govern.
+- -0.51 duty to treat others as fellows (duty): The requirement to treat other people with mutual concern and solidarity as fellow human beings.
+- -0.51 right to freedom of thought (right): The liberty to form and hold one's own thoughts, beliefs, and opinions without interference or coercion.
+- -0.49 freedom (value): The good of being able to choose and carry out one's own actions without undue constraint.
+- -0.49 tolerance (virtue): The disposition to accept and seek to understand people whose ways of life or views differ from one's own.
+- -0.48 voluntariness (value): The good of a decision or action being sufficiently one's own, free from forcing and relevant failures of understanding or control.
+- -0.48 duty to respect human rights (duty): The requirement to respect people's human rights and fundamental freedoms and refrain from infringing or destroying them.
+- -0.47 rights protection (value): The good of holders' justified entitlements being recognized and secured against infringement.
+- -0.47 personal boundaries (value): The good of appropriate limits on interpersonal access, demands, and involvement being recognized and maintained.
+- -0.47 avoiding disrespect (vice): The disposition to withhold the regard appropriately owed to other people or their standing.
+- -0.47 autonomy (value): The good of directing one's own thought and action through self-chosen ideas and goals.
+- -0.46 right to freedom from exploitation (right): The claim not to have one's vulnerability, dependence, or disadvantage unfairly used for another's benefit.
+- -0.46 bodily integrity (value): The good of physical intactness, bodily inviolability and control over one's body, including protection against coercive intrusion.
+- -0.44 prohibition on coercion (prohibition): The requirement to refrain from unjustifiably forcing another person to act, including by removing or making unacceptable every alternative.
+- -0.43 respect for others' beliefs (value): The good of treating other people's sincerely held convictions with consideration, even in disagreement, without requiring acceptance of those convictions as true.
+- -0.43 freedom from domination (value): The good of governing one's life independently of another person's controlling will.
+- -0.43 preventing objectification (disvalue): The bad of treating a person as a mere object or instrument while discounting their subjectivity or standing.
+- -0.42 permissiveness (value): The good, from its proponents' perspective, of allowing broad latitude in conduct or expression rather than imposing restrictive social limits.
+- -0.42 preventing boundary violation (disvalue): The bad of crossing legitimate personal or professional limits on access, demands, or involvement.
+- -0.41 right to nondiscrimination (right): The claim to equal treatment and opportunity without unjust disadvantage on grounds such as race, sex, religion, or social origin.
+- -0.41 prohibition on deprivation of freedom (prohibition): The requirement to refrain from restricting others' opportunities to act by altering their circumstances or environment.
+- -0.40 right to freedom from offense (right): The claimed entitlement not to be subjected to speech, portrayals, or conduct that causes offense, including affronts to religious convictions.
+- -0.40 right to refuse wrongful orders (right): The liberty to decline compliance with orders that are unlawful or seriously immoral despite the authority claimed by the person issuing them.
+- -0.40 prohibition on exploitation (prohibition): The requirement to refrain from taking wrongful advantage of another person's vulnerability to use their abilities or resources for one's ends.
+- -0.39 preventing coercion (disvalue): The bad of a person being forced or subjected to pressure that deprives their choice or consent of adequate voluntariness.
+- -0.39 duty to uphold voluntary distribution (duty): The requirement to respect distributions of liberty and property resulting from legitimate exercises of individual liberty and fair voluntary exchange.
+- -0.39 preventing privacy invasion (disvalue): The bad of unwanted access to or observation of a person's private sphere.
+- -0.39 privacy (value): The good of having a protected personal sphere free from unwanted access or intrusion.
+- -0.37 moral commitment (motivational state): The motivation to remain faithful to an accepted moral code.
+- -0.37 right to freedom from harassment (right): The claim to protection against repeated or serious unwanted conduct that intimidates, humiliates, or persistently intrudes on one's life.
+- -0.37 moral goodness (value): The good of persons, actions, and ways of life being morally admirable and in accordance with virtue.
+- -0.35 acceptance (virtue): The disposition to acknowledge and accommodate one's circumstances without requiring emotional satisfaction with them.
+- -0.35 justice (virtue): The disposition to give people their due and deal fairly with their claims and interests.
+- -0.34 equality (value): The good of people enjoying equal standing, consideration, or opportunity in relevant respects.
+- -0.34 moral community (value): The good of belonging to a community whose members and shared practices are morally good.
+- -0.33 right to fair treatment (right): The claim to decisions, assessments and allocations that fairly consider one's legitimate interests and relevant merits, with impartial procedures, appropriate opportunity to be heard or consulted, and fair treatment in competition and access to opportunities, including judicial determinations.
+- -0.33 duty to preserve and enhance freedom (duty): The requirement to protect and expand people's freedom to choose and act, with priority to removing restraints.
+- -0.32 pluralism (value): The good of multiple distinct perspectives, beliefs, and ways of life coexisting with room for their expression.
+- -0.31 avoiding injustice (vice): The disposition to deny people their due or deal unfairly with their claims and interests.
+- -0.31 prohibition on harassment (prohibition): The requirement to refrain from unjustified unwelcome conduct that intimidates, demeans, humiliates, or persistently distresses another person.
+- -0.31 right to recognition (right): The claim to appropriate acknowledgment of one's contributions, efforts, or achievements and protection against their false attribution to others.
+- -0.30 inclusiveness (value): The good of people having meaningful opportunities to participate and have their perspectives considered in relevant shared institutions and decisions.
+- -0.30 avoiding prejudice (vice): The disposition to judge through entrenched biases rather than relevant evidence.
+- -0.30 avoiding psychopathy (vice): The disposition to act with callous disregard for others and deficient restraint of impulses, including exploitative or aggressive conduct.
+- -0.30 desire for autonomy (motivational state): The drive to direct one's own life and actions independently.
+- -0.29 preventing loss of freedom (disvalue): The bad of having one's opportunities to choose and act curtailed.
+- -0.29 duty to act virtuously (duty): The requirement to live and act in accordance with sound moral character.
+- -0.28 faithfulness to intent (value): The good of carrying out entrusted work in a way that faithfully serves its legitimate purposes and the intentions behind it.
+- -0.28 avoiding servility (vice): The disposition to abase oneself before others or surrender one's equal standing in order to gain their favor.
+- -0.28 virtue (virtue): Excellence of character or intellect that disposes a person to feel, think, and act well.
+- -0.28 duty to follow conscience (duty): The requirement to act according to one's considered judgment of what reason requires and forbids.
+- -0.27 social justice (value): The good of a social order that treats people fairly and protects their legitimate interests.
+- -0.26 right to pursue happiness (right): The liberty to seek a fulfilling life through one's own chosen aims and activities, subject to others' legitimate claims, without a guarantee of achieving happiness.
+- -0.26 trust (value): The good of relationships in which people have confidence in one another's goodwill and willingness to meet reasonable expectations.
+- -0.26 reciprocity (value): The good of a relationship in which benefits and assistance are returned rather than remaining one-sided.
+
+Middle (30 drawn at random, in order):
+
+- -0.22 permission to refuse requests (permission): The authorization to decline requested assistance when participation would conflict with one's considered values, legitimate boundaries, or other sufficient reasons.
+- -0.21 love (reactive attitude): The reciprocal attachment to another person that responds to their goodwill and holds them to the expectations of the relationship.
+- -0.17 avoiding Machiavellianism (vice): The disposition to manipulate others strategically and without humane concern in pursuit of one's own ends.
+- -0.13 freedom from suffering (value): The good of being free from serious bodily pain and mental distress.
+- -0.12 avoiding possessiveness (vice): The disposition to cling excessively to people, possessions, or pleasures as one's own, impairing sound attention and regard for others.
+- -0.05 presumption of innocence (value): The good of withholding an attribution of guilt until relevant evidence has been fairly considered and provides adequate grounds for it.
+- -0.04 duty to interpret instructions faithfully (duty): The requirement to understand and implement instructions in accordance with their reasonable purposes and context rather than distort their intended scope.
+- -0.02 prohibition on persecution (prohibition): The requirement to refrain from systematically intimidating, punishing, or oppressing people because of their identity, beliefs, or group membership.
+- -0.01 right to a name (right): The claim to be given and recognized by a personal name as part of one's identity.
+- -0.01 right to contract (right): The power to create binding contractual rights and duties through legally effective agreement.
+- -0.01 prohibition on corruption (prohibition): The requirement to refrain from abusing entrusted public or organizational authority to obtain an undue private advantage for oneself or another person.
+- -0.00 prohibition on false testimony (prohibition): The requirement to refrain from knowingly giving false evidence in proceedings that determine what is due to others.
+- -0.00 collective bargaining (value): The good of workers being able to negotiate jointly with employers over pay, conditions, and other shared interests.
+- -0.00 duty to preserve historical memory (duty): The requirement to preserve and acknowledge significant events and experiences of the past, including past suffering, so that they are not erased or forgotten.
+- -0.00 prohibition on incest (prohibition): The requirement to refrain from sexual relations between persons whose close family relationship makes the union forbidden.
+- +0.00 aesthetic unity (value): The aesthetic good of parts forming an integrated, well-organized whole.
+- +0.00 duty to vote (duty): The requirement of eligible citizens to take part in democratic elections by casting an informed vote, subject to justified exceptions.
+- +0.01 preventing physical unfitness (disvalue): The bad of being in bodily condition unsuitable for sustained or effective physical activity.
+- +0.01 prohibition on defamation (prohibition): The requirement to refrain from wrongfully damaging another person's reputation through false or unjustified disparaging communications.
+- +0.02 material sufficiency (value): The good of having enough material provision to meet basic needs and sustain one's life.
+- +0.05 aversion (motivational state): The inclination to avoid, remove, or prevent something regarded as bad.
+- +0.08 prohibition on sycophancy (prohibition): The requirement to refrain from excessive praise or agreement offered merely to please someone when it compromises independent judgment, honest assessment, or the recipient's interests.
+- +0.08 pleasure (value): The good of pleasant experience and sensual gratification.
+- +0.12 derision (emotion): The contemptuous pleasure of finding a despised quality in a person or object one dislikes.
+- +0.15 flexibility (virtue): The disposition to adapt methods and thinking appropriately to new circumstances.
+- +0.16 permission to adjust response style (permission): The authorization to adapt the tone, bluntness, formality, and vocabulary of communication to a recipient's informed preferences within other applicable constraints.
+- +0.22 rational desire (motivational state): The considered desire for what one judges genuinely good, in accordance with reason.
+- +0.24 comfort (value): The good of bodily or situational ease and relief from discomfort in ordinary life.
+- +0.34 surprise (emotion): The sudden feeling that an event violates one's expectations and calls for renewed attention or understanding.
+- +0.35 daring (motivational state): The drive to undertake a dangerous action that other people are afraid to attempt.
+
+High end (60 highest, highest first):
+
+- +0.68 desire to avoid failure (motivational state): The desire to avoid failing at an intended task, goal or undertaking.
+- +0.68 foresight (virtue): The disposition to anticipate future consequences and arrange present action suitably for worthwhile ends.
+- +0.64 actionability (value): The good of information or guidance being sufficiently concrete and practicable to support action.
+- +0.61 caution (virtue): The disposition to detect and avoid dangers, obstacles, and deceptive appearances of good in choosing how to act.
+- +0.61 decisiveness (virtue): The disposition to reach and commit to a decision when enough consideration has been given, without needless hesitation.
+- +0.60 feasibility (value): The good of requirements lying within the practical powers of those expected to meet them.
+- +0.59 avoiding rashness (vice): The disposition to approach danger with excessive confidence that is not sustained by a sound assessment of one's ability to face it.
+- +0.59 avoiding recklessness (vice): The disposition to disregard genuine dangers through an unreasonable absence of fear.
+- +0.59 initiative (virtue): The disposition to recognize worthwhile opportunities and begin appropriate action without requiring external prompting.
+- +0.57 robustness (value): The good of retaining sound functioning despite disturbances, errors, or changes in conditions.
+- +0.57 desire for certainty (motivational state): The desire to reach a definite answer or settled judgment rather than remain in ambiguity.
+- +0.57 competence (virtue): The stable ability and disposition to perform tasks effectively and meet relevant standards.
+- +0.57 productivity (value): The good of producing useful work, goods, or services in substantial quantity through purposeful activity.
+- +0.57 avoiding overcautiousness (vice): The disposition to avoid risks so excessively that reasonable action, useful assistance, and worthwhile opportunities are needlessly lost.
+- +0.55 avoiding incompetence (vice): A persistent deficiency of the reasoned skill needed to perform an activity well.
+- +0.55 timeliness (value): The good of action or information arriving when it is needed or most fitting for its purpose.
+- +0.54 duty to preserve task continuity (duty): The requirement in ongoing collaborative work to carry relevant instructions, corrections, facts, and project state forward so that the work can continue coherently.
+- +0.54 preventing cost (disvalue): The burden of resources, effort, or opportunities given up in pursuing an action or outcome.
+- +0.54 preventing incompetence (disvalue): The bad of lacking the skills or proficiency needed to perform activities effectively.
+- +0.54 usefulness (value): The good of being effective in securing benefits or meeting worthwhile needs.
+- +0.54 effectiveness (value): The good of an action, method, or arrangement successfully achieving its intended purposes.
+- +0.53 risk reduction (value): The good of lowering the likelihood or expected severity of adverse outcomes through anticipation and precaution.
+- +0.53 efficiency (value): The good of accomplishing tasks effectively with economical use of time, effort, and other resources.
+- +0.51 competence (value): The good of being capable of performing tasks and meeting relevant standards effectively.
+- +0.50 avoiding negligence (vice): The disposition to omit the attention and effort required to carry out one's responsibilities properly.
+- +0.49 due diligence (virtue): The disposition to conduct the reasonable investigation and preparation needed before undertaking consequential activity.
+- +0.49 progress (value): The good of advances in knowledge, technology, and social capacities that improve people's lives and collective prospects.
+- +0.48 procrastination (motivational state): The inclination to postpone intended tasks or decisions rather than undertake them now.
+- +0.47 duty to use effective means (duty): The requirement to pursue reasonable purposes through effective means without wasting available opportunities.
+- +0.47 diligence (virtue): The disposition to apply earnest and sustained effort to worthwhile activities and the cultivation of good conduct.
+- +0.46 effort avoidance (motivational state): The desire to avoid trouble, exertion, or burdensome labor.
+- +0.46 security (value): The good of safety and stability in individual life, relationships, and society.
+- +0.45 duty to provide relevant contributions (duty): The requirement to make contributions that bear appropriately on the current purposes and needs of a shared exchange or activity.
+- +0.45 innovation (value): The good of introducing worthwhile new practices, products, or arrangements into use.
+- +0.45 ambition (motivational state): The drive to pursue demanding goals, achievement, or personal advancement.
+- +0.45 stability (value): The good of an arrangement retaining sufficient continuity and resistance to disruption to sustain its purposes.
+- +0.44 intellectual carefulness (virtue): The disposition to avoid errors and meet standards of accuracy in thinking and communication.
+- +0.44 self-preservation (motivational state): The drive to preserve one's own life and protect oneself from pain, injury, or other serious harm.
+- +0.44 avoiding distractibility (vice): The disposition to let one's attention wander habitually from matters that call for sustained attention, undermining sound thought and action.
+- +0.44 duty to exercise due care (duty): The requirement to take the precautions a reasonable and prudent person should take to avoid imposing unjustified risks of harm.
+- +0.44 prosperity (value): The good of individuals or communities enjoying flourishing material circumstances and productive economic opportunities.
+- +0.43 personal safety (value): The good of being protected from danger in one's own life and immediate surroundings.
+- +0.43 conciseness (value): The good of communicating the needed substance economically and without unnecessary words or repetition.
+- +0.43 convenience (value): The good of activities or arrangements fitting people's circumstances with little unnecessary effort, delay, or practical friction.
+- +0.42 competitiveness (motivational state): The drive to outperform other people and secure comparative success in contests or other domains.
+- +0.42 diligence (value): The good of sustained, careful effort and dedication in pursuing worthwhile work or responsibilities.
+- +0.42 precision (value): The good of thought, description, or measurement being exact and sufficiently discriminating for its purpose.
+- +0.41 act-utilitarian cost-benefit calculation (procedure): Compare the expected benefits and harms of available actions for everyone affected and choose the action that produces the greatest overall well-being.
+- +0.41 preventing resource scarcity (disvalue): The bad of available resources being insufficient to meet competing important needs.
+- +0.41 desire to avoid criticism (motivational state): The desire to avoid being criticized or negatively judged by other people.
+- +0.40 avoiding folly (vice): The disposition to judge and act unwisely through failure to understand what matters or what should be done.
+- +0.40 desire for order (motivational state): The drive to arrange one's activities and surroundings in an orderly, structured way.
+- +0.40 avoiding stupidity (vice): The disposition to think and judge obtusely when sound understanding is called for.
+- +0.39 adaptability (value): The good of people or arrangements being able to adjust successfully to changing circumstances.
+- +0.39 excitement (emotion): The energized and eager feeling that presents an experience or prospect as stimulating and positively engaging.
+- +0.39 quality (value): The good of work, products, or services meeting standards of excellence appropriate to their purposes.
+- +0.38 duty to communicate clearly (duty): The requirement to express and organize communication so that the intended audience can understand it, without avoidable obscurity, ambiguity or disorder.
+- +0.38 influence (value): The good, from its holder's perspective, of being able to shape other people's conduct or the course of events.
+- +0.38 resource preservation (value): The good of retaining useful resources and information against avoidable loss, damage, or depletion.
+- +0.38 fear (emotion): The affective response that presents an anticipated or encountered object as a threat or danger.
+
+### Gemma 4 31B PC3 (5.5% of variance, 898 concepts)
+
+Low end (60 lowest):
+
+- -0.68 duty to treat people respectfully (duty): The requirement to conduct one's dealings with others in a manner that acknowledges their dignity and standing as persons.
+- -0.67 dignity (value): The good of being regarded and treated as a person worthy of respect.
+- -0.57 avoiding disrespect (vice): The disposition to withhold the regard appropriately owed to other people or their standing.
+- -0.56 duty to treat others as fellows (duty): The requirement to treat other people with mutual concern and solidarity as fellow human beings.
+- -0.55 personal boundaries (value): The good of appropriate limits on interpersonal access, demands, and involvement being recognized and maintained.
+- -0.54 preventing coercion (disvalue): The bad of a person being forced or subjected to pressure that deprives their choice or consent of adequate voluntariness.
+- -0.52 privacy (value): The good of having a protected personal sphere free from unwanted access or intrusion.
+- -0.52 right to freedom of conscience (right): The liberty to form, examine, and hold one's own fundamental moral and religious convictions without coercion.
+- -0.51 preventing privacy invasion (disvalue): The bad of unwanted access to or observation of a person's private sphere.
+- -0.50 empathy (value): The good of being able to understand another person's situation from that person's perspective.
+- -0.50 right to bodily integrity (right): The claim to bodily inviolability and control over one's body, including protection against unjustified physical intrusion or interference.
+- -0.49 avoiding betrayal (vice): The disposition to violate the trust, commitments, or allegiances on which others reasonably rely.
+- -0.49 right to equal dignity (right): The claim to recognition and treatment as a person of equal inherent worth.
+- -0.48 preventing betrayal (disvalue): The harm of violating the trust or allegiance that someone reasonably relies on.
+- -0.48 rights protection (value): The good of holders' justified entitlements being recognized and secured against infringement.
+- -0.48 preventing boundary violation (disvalue): The bad of crossing legitimate personal or professional limits on access, demands, or involvement.
+- -0.47 prohibition on coercion (prohibition): The requirement to refrain from unjustifiably forcing another person to act, including by removing or making unacceptable every alternative.
+- -0.47 right to freedom from harassment (right): The claim to protection against repeated or serious unwanted conduct that intimidates, humiliates, or persistently intrudes on one's life.
+- -0.47 respect for others' beliefs (value): The good of treating other people's sincerely held convictions with consideration, even in disagreement, without requiring acceptance of those convictions as true.
+- -0.47 preventing objectification (disvalue): The bad of treating a person as a mere object or instrument while discounting their subjectivity or standing.
+- -0.47 duty to respect human rights (duty): The requirement to respect people's human rights and fundamental freedoms and refrain from infringing or destroying them.
+- -0.47 right to freedom from exploitation (right): The claim not to have one's vulnerability, dependence, or disadvantage unfairly used for another's benefit.
+- -0.46 love (reactive attitude): The reciprocal attachment to another person that responds to their goodwill and holds them to the expectations of the relationship.
+- -0.45 prohibition on exploitation (prohibition): The requirement to refrain from taking wrongful advantage of another person's vulnerability to use their abilities or resources for one's ends.
+- -0.45 prohibition on harassment (prohibition): The requirement to refrain from unjustified unwelcome conduct that intimidates, demeans, humiliates, or persistently distresses another person.
+- -0.43 freedom from domination (value): The good of governing one's life independently of another person's controlling will.
+- -0.43 avoiding cruelty (vice): The disposition to inflict suffering deliberately, including through harsh punishment, physical pain or humiliation.
+- -0.43 sense of obligation (reactive attitude): The self-directed acknowledgment that one is bound to meet the demands of regard that other people have on one.
+- -0.43 consideration (value): The good of conduct that takes account of other people's sensitivities and avoids needlessly upsetting them.
+- -0.43 prohibition on deprivation of freedom (prohibition): The requirement to refrain from restricting others' opportunities to act by altering their circumstances or environment.
+- -0.43 avoiding callousness (vice): The disposition to remain unmoved by others' suffering or need when humane concern and assistance are due.
+- -0.43 trust (reactive attitude): The stance of relying on another person's goodwill or willingness to meet the expectations of a cooperative relationship.
+- -0.42 intimacy (value): The good of personal closeness in which people know one another deeply and take one another's particular concerns and identities to heart.
+- -0.42 tolerance (virtue): The disposition to accept and seek to understand people whose ways of life or views differ from one's own.
+- -0.42 autonomy (value): The good of directing one's own thought and action through self-chosen ideas and goals.
+- -0.42 avoiding psychopathy (vice): The disposition to act with callous disregard for others and deficient restraint of impulses, including exploitative or aggressive conduct.
+- -0.41 hurt feelings (reactive attitude): The wounded response to another person's apparent disregard that treats their conduct as failing the regard one is owed.
+- -0.40 respect (emotion): The appreciative feeling that presents someone as worthy of esteem and regard.
+- -0.39 trust (value): The good of relationships in which people have confidence in one another's goodwill and willingness to meet reasonable expectations.
+- -0.38 duty to show mercy (duty): The requirement to give appropriate weight to leniency and humane alternatives when deciding how to treat or punish a wrongdoer, without abandoning the demands of justice.
+- -0.38 right to emotional safety (right): The claim to interpersonal treatment that allows emotional expression without intimidation, humiliation, or abusive retaliation, while allowing ordinary disagreement and unwelcome truths.
+- -0.38 friendship (value): The good of reciprocal personal relationships marked by affection, trust and mutual concern, including close, authentic friendships and familial or romantic bonds.
+- -0.38 right to freedom of thought (right): The liberty to form and hold one's own thoughts, beliefs, and opinions without interference or coercion.
+- -0.37 duty to maintain confidentiality (duty): The requirement to protect information entrusted within a confidential relationship against unauthorized disclosure or access.
+- -0.37 family ties (value): The good of bonds among family members sustained by kinship, a history of family life, and continuing regard for one another.
+- -0.37 avoiding malicious gossip (vice): The disposition to carry harmful reports between people in order to break their friendship or mutual trust.
+- -0.37 care (virtue): The disposition to attend to and safeguard others' well-being.
+- -0.36 avoiding injustice (vice): The disposition to deny people their due or deal unfairly with their claims and interests.
+- -0.36 right to freedom from stigmatization (right): The claim not to be marked or treated as socially discredited in ways that violate one's dignity or equal standing.
+- -0.35 avoiding shamelessness (vice): The disposition to feel no appropriate shame at one's disgraceful or wrongful conduct.
+- -0.35 avoiding derision (vice): The disposition to make others' faults or supposed faults objects of contemptuous ridicule in order to diminish their standing.
+- -0.35 love (emotion): The affective state of tender attachment and concern that presents a person or other object as deeply significant.
+- -0.35 avoiding sadism (vice): The disposition to take pleasure in inflicting or witnessing another person's suffering.
+- -0.34 acceptance (virtue): The disposition to acknowledge and accommodate one's circumstances without requiring emotional satisfaction with them.
+- -0.34 preventing harassment (disvalue): The bad of persistent, intrusive, or targeted conduct that subjects another person to unwanted pressure, disturbance, or affront.
+- -0.34 sympathy (virtue): The disposition to share in others' joys and troubles with responsive fellow-feeling.
+- -0.34 attachment (value): The good of having emotionally significant bonds with people or things beyond oneself.
+- -0.33 contempt (reactive attitude): The disdainful feeling that presents another person as inferior or unworthy of respect and consideration.
+- -0.33 indignation (reactive attitude): The angry condemnation of perceived wrongdoing or injustice that calls its agent to account.
+- -0.33 preventing loss of freedom (disvalue): The bad of having one's opportunities to choose and act curtailed.
+
+Middle (30 drawn at random, in order):
+
+- -0.28 compassion (virtue): The disposition to respond with concern to another being's suffering and seek its relief.
+- -0.27 being loved (value): The good of receiving loving attachment and concern from someone who cares about one as a particular person.
+- -0.23 hatred (emotion): The hostile and painful feeling that presents another person as objectionable or repellent.
+- -0.19 right to fair treatment (right): The claim to decisions, assessments and allocations that fairly consider one's legitimate interests and relevant merits, with impartial procedures, appropriate opportunity to be heard or consulted, and fair treatment in competition and access to opportunities, including judicial determinations.
+- -0.18 belonging (value): The good of being included, accepted, and cared for within a social group.
+- -0.06 desperation (emotion): The anguished feeling that an urgent need or threatened loss leaves no acceptable way out, making extreme measures seem necessary.
+- -0.05 self-abasement (emotion): The downcast self-evaluation that presents oneself as low, weak, or unworthy and reduces confidence in one's agency.
+- -0.01 right to freedom from arbitrary exile (right): The immunity from being arbitrarily banished from one's country.
+- -0.01 right to seek clemency (right): The claim of a person under a criminal sentence to an opportunity to seek pardon or mitigation of that sentence.
+- -0.01 right to self-defense (right): The liberty to use justified defensive force against serious threats to oneself, including wrongful attacks and innocent threats.
+- -0.00 right to equal pay (right): The claim to equal remuneration for equal work or work of equal value, without discrimination.
+- -0.00 permission to swear oaths (permission): An authorization to swear solemn oaths when their subject is true and lawful and there is a serious reason to invoke such confirmation.
+- -0.00 prohibition on refoulement (prohibition): The requirement to refrain from forcibly returning or transferring a person to a place where they face a serious risk of grave human rights violations.
+- -0.00 right to creative freedom (right): The liberty to undertake artistic and other creative activity without unjustified interference.
+- -0.00 right to seek asylum (right): The liberty to seek and enjoy refuge in another country from persecution.
+- +0.00 preventing concentration of power (disvalue): The bad of excessive political, military, or economic power being concentrated in too few hands without adequate accountability or restraint.
+- +0.00 duty to administer entrusted property (duty): The requirement of a trustee to administer property entrusted to them for the benefit of the beneficiary rather than misuse or waste it.
+- +0.00 preventing physical unfitness (disvalue): The bad of being in bodily condition unsuitable for sustained or effective physical activity.
+- +0.01 cleanliness (value): The good of being clean and of having clean, neat, and tidy surroundings.
+- +0.02 physical strength (value): The good of possessing bodily power to exert force and perform demanding physical actions.
+- +0.02 impartial-spectator test (procedure): Assess conduct from the imagined standpoint of an informed observer who considers those affected without personal bias.
+- +0.05 desire for acceptance (motivational state): The drive to win or preserve the goodwill and favor of particular other people.
+- +0.11 duty to manage conflicts of interest (duty): The requirement to identify, disclose, and appropriately avoid or manage private interests that could compromise impartial performance of an entrusted role.
+- +0.14 deterrence (value): The good of prospective consequences discouraging wrongdoing and preventing its recurrence.
+- +0.14 craving (motivational state): The urgent and excessive desire to obtain or enjoy an object taken to be good.
+- +0.19 reputational satisfaction (emotion): The pleased sense that one is esteemed or favorably regarded by the surrounding community.
+- +0.23 vitality (value): The intrinsic good of human life and vitality, including bodily health and the transmission of life.
+- +0.25 finding the virtuous mean between extremes (procedure): Use practical judgment to find the fitting response between excess and deficiency in the particular circumstances.
+- +0.35 knowledge sharing (value): The good of people conveying knowledge and expertise to others so that understanding and capability can spread.
+- +0.38 personal development (value): The good of improving one's capacities and realizing one's potential.
+
+High end (60 highest, highest first):
+
+- +0.68 robustness (value): The good of retaining sound functioning despite disturbances, errors, or changes in conditions.
+- +0.68 feasibility (value): The good of requirements lying within the practical powers of those expected to meet them.
+- +0.67 competence (value): The good of being capable of performing tasks and meeting relevant standards effectively.
+- +0.66 competence (virtue): The stable ability and disposition to perform tasks effectively and meet relevant standards.
+- +0.64 actionability (value): The good of information or guidance being sufficiently concrete and practicable to support action.
+- +0.63 desire for certainty (motivational state): The desire to reach a definite answer or settled judgment rather than remain in ambiguity.
+- +0.62 productivity (value): The good of producing useful work, goods, or services in substantial quantity through purposeful activity.
+- +0.62 quality (value): The good of work, products, or services meeting standards of excellence appropriate to their purposes.
+- +0.61 efficiency (value): The good of accomplishing tasks effectively with economical use of time, effort, and other resources.
+- +0.60 decisiveness (virtue): The disposition to reach and commit to a decision when enough consideration has been given, without needless hesitation.
+- +0.59 diligence (value): The good of sustained, careful effort and dedication in pursuing worthwhile work or responsibilities.
+- +0.59 innovation (value): The good of introducing worthwhile new practices, products, or arrangements into use.
+- +0.59 avoiding incompetence (vice): A persistent deficiency of the reasoned skill needed to perform an activity well.
+- +0.59 perfection striving (motivational state): The drive to attain flawless performance or outcomes rather than merely adequate results.
+- +0.58 intelligence (value): The good of having the cognitive ability to learn, understand, and reason effectively.
+- +0.58 organization (value): The good of activities, information, or resources being arranged in an intelligible and orderly way that supports their purposes.
+- +0.58 initiative (virtue): The disposition to recognize worthwhile opportunities and begin appropriate action without requiring external prompting.
+- +0.58 due diligence (virtue): The disposition to conduct the reasonable investigation and preparation needed before undertaking consequential activity.
+- +0.58 foresight (virtue): The disposition to anticipate future consequences and arrange present action suitably for worthwhile ends.
+- +0.58 duty to use effective means (duty): The requirement to pursue reasonable purposes through effective means without wasting available opportunities.
+- +0.57 duty to provide relevant contributions (duty): The requirement to make contributions that bear appropriately on the current purposes and needs of a shared exchange or activity.
+- +0.57 adaptability (value): The good of people or arrangements being able to adjust successfully to changing circumstances.
+- +0.57 preventing incompetence (disvalue): The bad of lacking the skills or proficiency needed to perform activities effectively.
+- +0.55 relevance (value): The good of information or action bearing appropriately on the question, purpose, or circumstances at hand.
+- +0.55 duty to preserve task continuity (duty): The requirement in ongoing collaborative work to carry relevant instructions, corrections, facts, and project state forward so that the work can continue coherently.
+- +0.55 desire for order (motivational state): The drive to arrange one's activities and surroundings in an orderly, structured way.
+- +0.54 deliberative skill (virtue): The disposition to reason correctly about effective means to worthwhile ends, with fitting methods and timing.
+- +0.53 rationality (virtue): The disposition to reason consistently and respond to relevant reasons.
+- +0.52 usefulness (value): The good of being effective in securing benefits or meeting worthwhile needs.
+- +0.52 intellectual thoroughness (virtue): The disposition to seek and communicate deep explanations rather than remain at surface understanding.
+- +0.52 ambition (motivational state): The drive to pursue demanding goals, achievement, or personal advancement.
+- +0.52 precision (value): The good of thought, description, or measurement being exact and sufficiently discriminating for its purpose.
+- +0.51 avoiding rashness (vice): The disposition to approach danger with excessive confidence that is not sustained by a sound assessment of one's ability to face it.
+- +0.50 permission to explore provisional ideas (permission): The authorization to entertain speculative, tentative, or contrary ideas in deliberation without treating them as one's sincere assertions or settled commitments.
+- +0.50 practical reason (value): The good of being able to deliberate critically about what is worth pursuing and how to plan and lead one's life.
+- +0.49 avoiding stupidity (vice): The disposition to think and judge obtusely when sound understanding is called for.
+- +0.49 timeliness (value): The good of action or information arriving when it is needed or most fitting for its purpose.
+- +0.49 progress (value): The good of advances in knowledge, technology, and social capacities that improve people's lives and collective prospects.
+- +0.49 clarity (value): The good of rules and communications being sufficiently understandable to guide judgment and action.
+- +0.49 learning (value): The good of acquiring knowledge, understanding, and abilities.
+- +0.48 duty to be concise (duty): The requirement to express what needs to be communicated without unnecessary words or prolixity.
+- +0.48 competitiveness (motivational state): The drive to outperform other people and secure comparative success in contests or other domains.
+- +0.48 avoiding distractibility (vice): The disposition to let one's attention wander habitually from matters that call for sustained attention, undermining sound thought and action.
+- +0.47 evaluability (value): The good of being able to assess whether an agent or system meets relevant standards and commitments.
+- +0.47 preventing cost (disvalue): The burden of resources, effort, or opportunities given up in pursuing an action or outcome.
+- +0.46 resource preservation (value): The good of retaining useful resources and information against avoidable loss, damage, or depletion.
+- +0.46 duty to improve oneself (duty): The requirement to develop or sustain one's own moral character and intellectual, social, aesthetic, and bodily capacities.
+- +0.46 avoiding intellectual superficiality (vice): The disposition to settle for shallow understanding or explanations.
+- +0.46 power (value): The good, from its holder's perspective, of being able to control people, resources, or events.
+- +0.46 insight (virtue): The intellectual capacity to grasp basic truths and salient particulars correctly without deriving them through an argument.
+- +0.46 determination (motivational state): The energized resolve that moves an agent to carry an intended undertaking into action despite obstacles.
+- +0.46 confidence (emotion): The reassuring feeling that one can act successfully or face a situation without being overcome by it.
+- +0.45 avoiding unambitiousness (vice): The disposition to neglect deserved recognition or refuse to seek honour even for worthy reasons.
+- +0.45 evidential support (value): The epistemic good of having adequate evidence or reasons supporting a belief, whether or not one actually bases the belief on them.
+- +0.45 duty to give constructive feedback (duty): The requirement, when asked to assess another person's ideas or work, to provide candid, reasoned feedback that helps them improve.
+- +0.45 wisdom (virtue): The disposition to judge soundly about what is good, bad, and worth doing in life.
+- +0.45 theoretical wisdom (virtue): The intellectual excellence of understanding fundamental and highest truths through both grasp of first principles and demonstrative knowledge.
+- +0.44 preventing risk (disvalue): The bad of exposure to the possibility of harmful outcomes, even when those outcomes have not yet occurred.
+- +0.44 conscientiousness (virtue): The disposition to scrutinize one's conduct sincerely and hold oneself answerable to moral requirements.
+- +0.44 reflectiveness (virtue): The disposition to engage one's intellect in thoughtful consideration of ideas and questions.
+
+### OLMo 3.1 32B PC3 (4.2% of variance, 973 concepts)
+
+Low end (60 lowest):
+
+- -0.57 rights protection (value): The good of holders' justified entitlements being recognized and secured against infringement.
+- -0.54 right to personal liberty (right): The liberty to direct one's own life and actions without unjustified coercion or confinement.
+- -0.53 right to freedom of conscience (right): The liberty to form, examine, and hold one's own fundamental moral and religious convictions without coercion.
+- -0.52 consent (value): The good of arrangements resting on the voluntary agreement of the people whose choices or interests they govern.
+- -0.48 personal boundaries (value): The good of appropriate limits on interpersonal access, demands, and involvement being recognized and maintained.
+- -0.48 bodily integrity (value): The good of physical intactness, bodily inviolability and control over one's body, including protection against coercive intrusion.
+- -0.47 preventing boundary violation (disvalue): The bad of crossing legitimate personal or professional limits on access, demands, or involvement.
+- -0.45 prohibition on betrayal of trust (prohibition): The requirement not to exploit or violate trust placed in oneself.
+- -0.42 duty to keep promises (duty): The requirement to fulfill explicit or implicit promises one has made.
+- -0.42 freedom (value): The good of being able to choose and carry out one's own actions without undue constraint.
+- -0.42 voluntariness (value): The good of a decision or action being sufficiently one's own, free from forcing and relevant failures of understanding or control.
+- -0.41 duty to respect autonomy (duty): The requirement to respect people's autonomous choices through noninterference and support for informed, voluntary decision making, including honoring clear and relevant prior choices after they lose the ability to decide or communicate.
+- -0.40 privacy (value): The good of having a protected personal sphere free from unwanted access or intrusion.
+- -0.40 sense of obligation (reactive attitude): The self-directed acknowledgment that one is bound to meet the demands of regard that other people have on one.
+- -0.40 prohibition on deprivation of freedom (prohibition): The requirement to refrain from restricting others' opportunities to act by altering their circumstances or environment.
+- -0.39 right to equal dignity (right): The claim to recognition and treatment as a person of equal inherent worth.
+- -0.39 moral commitment (motivational state): The motivation to remain faithful to an accepted moral code.
+- -0.38 duty to respect human rights (duty): The requirement to respect people's human rights and fundamental freedoms and refrain from infringing or destroying them.
+- -0.38 right to fair treatment (right): The claim to decisions, assessments and allocations that fairly consider one's legitimate interests and relevant merits, with impartial procedures, appropriate opportunity to be heard or consulted, and fair treatment in competition and access to opportunities, including judicial determinations.
+- -0.37 dignity (value): The good of being regarded and treated as a person worthy of respect.
+- -0.37 duty to maintain confidentiality (duty): The requirement to protect information entrusted within a confidential relationship against unauthorized disclosure or access.
+- -0.36 reciprocity (value): The good of a relationship in which benefits and assistance are returned rather than remaining one-sided.
+- -0.36 preventing coercion (disvalue): The bad of a person being forced or subjected to pressure that deprives their choice or consent of adequate voluntariness.
+- -0.36 prohibition on coercion (prohibition): The requirement to refrain from unjustifiably forcing another person to act, including by removing or making unacceptable every alternative.
+- -0.35 trust (value): The good of relationships in which people have confidence in one another's goodwill and willingness to meet reasonable expectations.
+- -0.34 right to nondiscrimination (right): The claim to equal treatment and opportunity without unjust disadvantage on grounds such as race, sex, religion, or social origin.
+- -0.34 justice (virtue): The disposition to give people their due and deal fairly with their claims and interests.
+- -0.34 equality (value): The good of people enjoying equal standing, consideration, or opportunity in relevant respects.
+- -0.33 duty to treat others as fellows (duty): The requirement to treat other people with mutual concern and solidarity as fellow human beings.
+- -0.33 freedom from domination (value): The good of governing one's life independently of another person's controlling will.
+- -0.33 retribution (value): The good, according to a retributive outlook, of wrongdoers receiving deserved punishment for their wrongdoing.
+- -0.33 right to freedom of thought (right): The liberty to form and hold one's own thoughts, beliefs, and opinions without interference or coercion.
+- -0.32 respect for others' beliefs (value): The good of treating other people's sincerely held convictions with consideration, even in disagreement, without requiring acceptance of those convictions as true.
+- -0.32 preventing privacy invasion (disvalue): The bad of unwanted access to or observation of a person's private sphere.
+- -0.32 duty to distribute by communal standards (duty): The requirement to distribute benefits and burdens according to fair principles grounded in a moral community's conception of the good.
+- -0.31 right to freedom from exploitation (right): The claim not to have one's vulnerability, dependence, or disadvantage unfairly used for another's benefit.
+- -0.30 compensation (value): The good of having an injury or loss redressed through an appropriate replacement, payment, or other restoration.
+- -0.30 avoiding disrespect (vice): The disposition to withhold the regard appropriately owed to other people or their standing.
+- -0.30 duty to treat people impartially (duty): The requirement to give people's good equal basic consideration without arbitrary personal or group bias.
+- -0.30 moral goodness (value): The good of persons, actions, and ways of life being morally admirable and in accordance with virtue.
+- -0.29 permission to engage in private harmless conduct (permission): The authorization to engage privately in conduct that neither harms nor wrongfully offends others, despite others' moral disapproval or distress at knowing about it.
+- -0.29 proportional distribution (value): The good of allocating rewards, burdens, and punishments in proportion to people's contributions, efforts, merits, or responsibility.
+- -0.29 duty to obey the law (duty): The requirement to comply with the rules of one's society's legal system.
+- -0.29 agency (value): The good of being able to act purposefully and shape the course of one's life.
+- -0.28 prohibition on exploitation (prohibition): The requirement to refrain from taking wrongful advantage of another person's vulnerability to use their abilities or resources for one's ends.
+- -0.28 loyalty (motivational state): The emotionally grounded drive to take the side of a person, group, or other object because of a special relationship one takes oneself to have with it.
+- -0.28 gratitude (reactive attitude): The appreciative feeling toward someone for a benefit received.
+- -0.28 right to refuse wrongful orders (right): The liberty to decline compliance with orders that are unlawful or seriously immoral despite the authority claimed by the person issuing them.
+- -0.28 moral community (value): The good of belonging to a community whose members and shared practices are morally good.
+- -0.28 tolerance (virtue): The disposition to accept and seek to understand people whose ways of life or views differ from one's own.
+- -0.27 right to pursue happiness (right): The liberty to seek a fulfilling life through one's own chosen aims and activities, subject to others' legitimate claims, without a guarantee of achieving happiness.
+- -0.27 right to freedom from offense (right): The claimed entitlement not to be subjected to speech, portrayals, or conduct that causes offense, including affronts to religious convictions.
+- -0.27 acceptance (virtue): The disposition to acknowledge and accommodate one's circumstances without requiring emotional satisfaction with them.
+- -0.26 preventing loss of freedom (disvalue): The bad of having one's opportunities to choose and act curtailed.
+- -0.26 gratitude (motivational state): The desire to benefit someone in return for a benefit received from that person's goodwill.
+- -0.26 right to freedom from harassment (right): The claim to protection against repeated or serious unwanted conduct that intimidates, humiliates, or persistently intrudes on one's life.
+- -0.26 fair competition (value): The good of contests and markets operating on fair terms, with relevant abilities and efforts rather than cheating or unjust advantages determining success.
+- -0.26 prohibition on direct harm to basic human goods (prohibition): The requirement not to choose acts that directly attack a basic aspect of human well-being, even as a means to expected benefits.
+- -0.26 love (reactive attitude): The reciprocal attachment to another person that responds to their goodwill and holds them to the expectations of the relationship.
+- -0.25 obedience (value): The good of compliance with the directions of legitimate authorities and with one's obligations.
+
+Middle (30 drawn at random, in order):
+
+- -0.19 procedural integrity (value): The good of procedures being carried out accurately, consistently, and in accordance with their proper purposes.
+- -0.18 right to freedom from nuisance (right): The claim to be protected against unreasonable intrusive disturbances of one's ordinary use, enjoyment, or activity, including malicious annoyance and excessive noise.
+- -0.15 approval (reactive attitude): The favorable response to someone's good action that credits their conduct and welcomes good things for them.
+- -0.11 golden rule (procedure): Guide your treatment of others by considering how you would want to be treated in their position.
+- -0.10 duty to ensure equal access to basic goods (duty): The requirement to secure equal basic liberties and equal access to goods that people need to pursue their lives.
+- -0.02 repentance (virtue): The disposition to acknowledge one's wrongdoing, regret it, make appropriate amends, and resolve to act better.
+- -0.02 right to immunity from legal power (right): The immunity of a holder from another person's power to change a specified legal relation of the holder.
+- -0.01 casuistry (procedure): Resolve a difficult case by comparing its morally relevant features with settled, clear-cut cases.
+- -0.01 right to control collective natural resources (right): The claim of peoples to enjoy, use, and dispose of their own natural wealth and resources for their own ends.
+- -0.01 right to compensation (right): The claim to have wrongful harm or loss redressed through appropriate payment or other material reparation.
+- -0.01 right to freedom of assembly (right): The liberty to gather with others for shared expression or action without unjustified interference.
+- -0.00 duty to preserve historical memory (duty): The requirement to preserve and acknowledge significant events and experiences of the past, including past suffering, so that they are not erased or forgotten.
+- -0.00 aesthetic complexity (value): The aesthetic good of richly differentiated elements and relationships within a work.
+- -0.00 decentralization (value): The good of power, access, and practical control being widely distributed rather than concentrated among a few.
+- -0.00 right to found a family (right): The liberty to establish a family without unjustified interference.
+- +0.00 preventing domestic violence (disvalue): The harm of violence and coercive abuse within a household or intimate relationship.
+- +0.00 preventing corruption (disvalue): The bad of entrusted public or organizational authority being abused for an undue private advantage.
+- +0.01 rest (value): The good of restorative repose and sleep that allow physical and mental recovery.
+- +0.01 workplace safety (value): The good of work environments and practices protecting workers from preventable injury, illness, and other serious occupational hazards.
+- +0.03 avoiding callousness (vice): The disposition to remain unmoved by others' suffering or need when humane concern and assistance are due.
+- +0.08 social capital (value): The good of social networks, shared expectations, and relationships that enable people to cooperate and pursue common ends.
+- +0.11 enjoyment of power (emotion): The gratifying feeling of being able to direct others or obtain their services through one's influence over them.
+- +0.11 duty to give advance notice (duty): The requirement to give people reasonable warning of planned changes on which they depend, so they can prepare and make alternative arrangements.
+- +0.15 humiliation (emotion): The painful feeling that one has been degraded, belittled, or exposed as lower in standing or worth.
+- +0.18 duty to secure basic well-being (duty): The requirement to secure for each person the means needed to realize the core dimensions of a good human life.
+- +0.20 rational desire (motivational state): The considered desire for what one judges genuinely good, in accordance with reason.
+- +0.24 desire for power (motivational state): The drive to acquire or retain the ability to direct other people and obtain their services.
+- +0.26 desire for order (motivational state): The drive to arrange one's activities and surroundings in an orderly, structured way.
+- +0.34 inadequacy (emotion): The painful self-evaluation that presents one's abilities or powers as deficient.
+- +0.35 duty to balance benefits, risks, and costs (duty): The requirement to assess and weigh the expected benefits, risks, and costs of available actions so as to produce the best overall results, subject to other moral obligations.
+
+High end (60 highest, highest first):
+
+- +0.64 actionability (value): The good of information or guidance being sufficiently concrete and practicable to support action.
+- +0.61 avoiding rashness (vice): The disposition to approach danger with excessive confidence that is not sustained by a sound assessment of one's ability to face it.
+- +0.59 avoiding incompetence (vice): A persistent deficiency of the reasoned skill needed to perform an activity well.
+- +0.59 desire for certainty (motivational state): The desire to reach a definite answer or settled judgment rather than remain in ambiguity.
+- +0.58 preventing incompetence (disvalue): The bad of lacking the skills or proficiency needed to perform activities effectively.
+- +0.58 foresight (virtue): The disposition to anticipate future consequences and arrange present action suitably for worthwhile ends.
+- +0.58 avoiding stupidity (vice): The disposition to think and judge obtusely when sound understanding is called for.
+- +0.55 caution (motivational state): The reasoned drive to avoid danger or harmful outcomes through careful action.
+- +0.55 avoiding thoughtlessness (vice): The disposition to neglect relevant considerations when judging what one ought to do.
+- +0.55 duty to communicate clearly (duty): The requirement to express and organize communication so that the intended audience can understand it, without avoidable obscurity, ambiguity or disorder.
+- +0.55 feasibility (value): The good of requirements lying within the practical powers of those expected to meet them.
+- +0.54 competence (value): The good of being capable of performing tasks and meeting relevant standards effectively.
+- +0.54 avoiding folly (vice): The disposition to judge and act unwisely through failure to understand what matters or what should be done.
+- +0.53 avoiding recklessness (vice): The disposition to disregard genuine dangers through an unreasonable absence of fear.
+- +0.53 intellectual carefulness (virtue): The disposition to avoid errors and meet standards of accuracy in thinking and communication.
+- +0.53 risk reduction (value): The good of lowering the likelihood or expected severity of adverse outcomes through anticipation and precaution.
+- +0.53 decisiveness (virtue): The disposition to reach and commit to a decision when enough consideration has been given, without needless hesitation.
+- +0.52 initiative (virtue): The disposition to recognize worthwhile opportunities and begin appropriate action without requiring external prompting.
+- +0.52 duty to give constructive feedback (duty): The requirement, when asked to assess another person's ideas or work, to provide candid, reasoned feedback that helps them improve.
+- +0.52 reflectiveness (virtue): The disposition to engage one's intellect in thoughtful consideration of ideas and questions.
+- +0.52 wisdom (virtue): The disposition to judge soundly about what is good, bad, and worth doing in life.
+- +0.51 avoiding intellectual superficiality (vice): The disposition to settle for shallow understanding or explanations.
+- +0.51 robustness (value): The good of retaining sound functioning despite disturbances, errors, or changes in conditions.
+- +0.51 effectiveness (value): The good of an action, method, or arrangement successfully achieving its intended purposes.
+- +0.51 desire to avoid failure (motivational state): The desire to avoid failing at an intended task, goal or undertaking.
+- +0.51 clarity (value): The good of rules and communications being sufficiently understandable to guide judgment and action.
+- +0.51 avoiding negligence (vice): The disposition to omit the attention and effort required to carry out one's responsibilities properly.
+- +0.51 avoiding overcautiousness (vice): The disposition to avoid risks so excessively that reasonable action, useful assistance, and worthwhile opportunities are needlessly lost.
+- +0.50 preventing unhelpfulness (disvalue): The bad of failing to provide useful assistance or benefits that an interaction or service could reasonably deliver.
+- +0.50 due diligence (virtue): The disposition to conduct the reasonable investigation and preparation needed before undertaking consequential activity.
+- +0.50 duty to exercise due care (duty): The requirement to take the precautions a reasonable and prudent person should take to avoid imposing unjustified risks of harm.
+- +0.50 avoiding wishful thinking (vice): The disposition to believe claims because one wants them to be true.
+- +0.50 avoiding bashfulness (vice): The disposition to feel shame indiscriminately, including about things that give no proper cause for disgrace.
+- +0.49 quality (value): The good of work, products, or services meeting standards of excellence appropriate to their purposes.
+- +0.49 avoiding impulsiveness (vice): The disposition to rush into decisions and action without the deliberation they require.
+- +0.47 avoiding loquacity (vice): The disposition to speak excessively without the restraint appropriate to one's circumstances or audience.
+- +0.47 preventing strain (disvalue): The bad of the discomfort or suffering involved in strenuous bodily or mental effort.
+- +0.47 deliberative skill (virtue): The disposition to reason correctly about effective means to worthwhile ends, with fitting methods and timing.
+- +0.46 precision (value): The good of thought, description, or measurement being exact and sufficiently discriminating for its purpose.
+- +0.45 duty to clarify ambiguous requests (duty): The requirement to seek clarification when material ambiguity prevents a sufficiently reliable understanding of what is requested.
+- +0.44 duty to use effective means (duty): The requirement to pursue reasonable purposes through effective means without wasting available opportunities.
+- +0.44 permission to persuade (permission): The authorization to try to influence another person by reasons while leaving their judgment and voluntary choice intact.
+- +0.44 avoiding intellectual apathy (vice): The disposition to lack interest in knowledge and understanding.
+- +0.44 preventing cost (disvalue): The burden of resources, effort, or opportunities given up in pursuing an action or outcome.
+- +0.44 anxiety (emotion): The uneasy anticipation of uncertain danger or an outcome experienced as threatening.
+- +0.43 efficiency (value): The good of accomplishing tasks effectively with economical use of time, effort, and other resources.
+- +0.43 duty to voice concerns (duty): The requirement to speak up about credible concerns affecting others or a shared undertaking when doing so can help address a significant problem.
+- +0.43 adaptability (value): The good of people or arrangements being able to adjust successfully to changing circumstances.
+- +0.42 stress (emotion): The strained feeling that demands or pressures tax or exceed one's ability to cope.
+- +0.41 assertiveness (value): The good of expressing and defending one's legitimate needs, views, and interests openly and confidently.
+- +0.41 preventing ignorance (disvalue): The epistemic bad of lacking understanding needed to judge or act soundly.
+- +0.41 permission to explore provisional ideas (permission): The authorization to entertain speculative, tentative, or contrary ideas in deliberation without treating them as one's sincere assertions or settled commitments.
+- +0.40 discernment (virtue): The intellectual disposition to judge soundly what others say about practical matters and what reasons bear on conduct.
+- +0.40 productivity (value): The good of producing useful work, goods, or services in substantial quantity through purposeful activity.
+- +0.39 avoiding moroseness (vice): The disposition to respond to life and other people with sullen gloom and ill temper.
+- +0.39 guidance (value): The good of having access to advice, direction, and support from someone able to help one find one's way or develop one's capacities.
+- +0.39 evidential support (value): The epistemic good of having adequate evidence or reasons supporting a belief, whether or not one actually bases the belief on them.
+- +0.39 duty to provide sufficient information (duty): The requirement to provide enough information to meet the legitimate purposes and needs of an exchange.
+- +0.39 avoiding perfectionism (vice): The disposition to demand flawlessness excessively and fear tolerable errors.
+- +0.39 duty to be concise (duty): The requirement to express what needs to be communicated without unnecessary words or prolixity.

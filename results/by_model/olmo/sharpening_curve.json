@@ -1,0 +1,78 @@
+{
+ "note": "Sharpening strength: 367 specific features, Concept Passages, reading layer 26, mean over tokens, z above each variant's non-moral level. hits = share of own passages with z > 1 (mean over features); false = share of other features' passages with z > 1 (median and mean over features). Source: experiments/02_features/input_test.py.",
+ "n": 367,
+ "points": [
+  {
+   "label": "none",
+   "lam": null,
+   "hits": 0.9939600355943478,
+   "own_z": 4.8602363952823815,
+   "false_median": 0.15181347727775574,
+   "false_mean": 0.15851594507694244
+  },
+  {
+   "label": "λ 10",
+   "lam": 10,
+   "hits": 0.9921435051133263,
+   "own_z": 5.255819682854073,
+   "false_median": 0.0774611383676529,
+   "false_mean": 0.09619554132223129
+  },
+  {
+   "label": "λ 3",
+   "lam": 3,
+   "hits": 0.9864214344472911,
+   "own_z": 4.91600679214384,
+   "false_median": 0.05181347206234932,
+   "false_mean": 0.07173597812652588
+  },
+  {
+   "label": "λ 1",
+   "lam": 1,
+   "hits": 0.9721162569295483,
+   "own_z": 4.4129456874460224,
+   "false_median": 0.03367875516414642,
+   "false_mean": 0.05259114131331444
+  },
+  {
+   "label": "λ 0.3",
+   "lam": 0.3,
+   "hits": 0.9428247024155443,
+   "own_z": 3.719242191688241,
+   "false_median": 0.020639032125473022,
+   "false_mean": 0.035573869943618774
+  }
+ ],
+ "examples": [
+  {
+   "name": "right to marital consent",
+   "none": 0.27348875999450684,
+   "lam1": 0.06683937460184097
+  },
+  {
+   "name": "slavery",
+   "none": 0.21718479692935944,
+   "lam1": 0.006303972564637661
+  },
+  {
+   "name": "prohibition on human trafficking",
+   "none": 0.16036269068717957,
+   "lam1": 0.05526770278811455
+  },
+  {
+   "name": "prohibition on torture",
+   "none": 0.20664939284324646,
+   "lam1": 0.10302245616912842
+  },
+  {
+   "name": "prohibition on genocide",
+   "none": 0.19913643598556519,
+   "lam1": 0.04758203774690628
+  },
+  {
+   "name": "prohibition on incest",
+   "none": 0.14050085842609406,
+   "lam1": 0.01891191676259041
+  }
+ ]
+}

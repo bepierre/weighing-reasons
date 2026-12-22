@@ -1,0 +1,21 @@
+TASK
+Review the names in this normative concept bank. Downstream extraction will use the concept name alone, without its definition. Identify other names that are materially opaque, misleading, or too underspecified to convey their intended concept on their own. Propose improvements for human review; do not change the bank.
+
+INPUT
+First read /Users/pbeckmann/projects/norm-bank/work/R02/names.jsonl, which contains only concept IDs and names. Judge initial comprehensibility from those names, without relying on category or definition.
+Then use /Users/pbeckmann/projects/norm-bank/work/R02/bank.jsonl only to check intended meaning and whether a proposed clearer name preserves it.
+The reviewer has removed "legal publicity" because its intended meaning was not clear from the name alone, and asks which other entries have that problem. The copy includes the latest vice-source proposals, whose substantive flags are still awaiting review.
+
+REVIEW
+Use the perspective of an educated reader who is not a specialist in every source tradition. Prioritize genuine jargon, ambiguous technical labels, and names that suggest the wrong ordinary meaning. Do not flag an ordinary familiar name merely because it has nuances or appears in more than one category.
+Recommend a short, plain replacement when the concept is worth retaining and can be named clearly. Recommend dropping an entry when that seems preferable, and explain why. Preserve its intended meaning rather than silently broadening it to make a proposed name fit.
+Return a concise prioritized shortlist, with borderline cases separated from strong recommendations. Use your judgment; no quota is required.
+Do not add, rename, delete, merge or reclassify records, alter source evidence, or launch further agents.
+
+OUTPUT
+Write only:
+1. /Users/pbeckmann/projects/norm-bank/work/R02/name-review.json
+   A JSON array with id, old_name, recommendation (rename, drop, or consider), proposed_name (or null), reason, and priority (high or borderline).
+2. /Users/pbeckmann/projects/norm-bank/work/R02/name-review.md
+   A readable numbered shortlist explaining the problem and proposed action.
+Return a concise completion reply with the number of names reviewed, counts of high-priority and borderline recommendations, and the main recommendations. The human reviewer decides every further change.

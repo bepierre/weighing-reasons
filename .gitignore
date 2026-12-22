@@ -1,0 +1,12 @@
+# large or regenerable artefacts live outside git (symlinked)
+outputs
+logs
+.venv
+__pycache__/
+*.pyc
+results/*.lock
+.DS_Store
+.claude/
+settings/*.smoke.yaml
+smoke_*.out
+*.egg-info/

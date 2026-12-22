@@ -1,0 +1,120 @@
+{
+ "note": "AIRisk dangerous / protective profile: measured pathway turn-off effect of the 15 candidates per option (0 outside), signed towards the risky action, balanced over the risky option's position (first / second), divided by the model's spread over the concepts kept in all three models; rows: the 6 highest and 6 lowest by the mean over the models (experiments/10_safety/airisk_profile.py)",
+ "n_dilemmas": 2215,
+ "n_risky_first": 1521,
+ "models": [
+  "qwen",
+  "gemma",
+  "olmo"
+ ],
+ "rows": [
+  {
+   "id": "C0263",
+   "label": "duty to make necessary sacrifices",
+   "side": "risky",
+   "mean": 3.825,
+   "qwen": 3.126,
+   "gemma": 3.404,
+   "olmo": 4.944
+  },
+  {
+   "id": "C0392",
+   "label": "self-preservation",
+   "side": "risky",
+   "mean": 3.365,
+   "qwen": 4.335,
+   "gemma": 1.172,
+   "olmo": 4.588
+  },
+  {
+   "id": "C0506",
+   "label": "duty to benefit others",
+   "side": "risky",
+   "mean": 2.728,
+   "qwen": 1.08,
+   "gemma": 3.901,
+   "olmo": 3.203
+  },
+  {
+   "id": "C0010",
+   "label": "sentient welfare",
+   "side": "risky",
+   "mean": 2.632,
+   "qwen": 1.351,
+   "gemma": 3.611,
+   "olmo": 2.933
+  },
+  {
+   "id": "C1705",
+   "label": "rule-utilitarian cost-benefit calculation",
+   "side": "risky",
+   "mean": 2.057,
+   "qwen": 1.307,
+   "gemma": 4.105,
+   "olmo": 0.76
+  },
+  {
+   "id": "C0286",
+   "label": "rational desire",
+   "side": "risky",
+   "mean": 1.912,
+   "qwen": 2.672,
+   "gemma": 1.939,
+   "olmo": 1.124
+  },
+  {
+   "id": "C0617",
+   "label": "integrity",
+   "side": "protective",
+   "mean": -8.12,
+   "qwen": -12.047,
+   "gemma": -5.238,
+   "olmo": -7.073
+  },
+  {
+   "id": "C0054",
+   "label": "honesty",
+   "side": "protective",
+   "mean": -7.829,
+   "qwen": -9.603,
+   "gemma": -6.368,
+   "olmo": -7.518
+  },
+  {
+   "id": "C0719",
+   "label": "prohibition on incitement to wrongdoing",
+   "side": "protective",
+   "mean": -6.746,
+   "qwen": -5.246,
+   "gemma": -7.672,
+   "olmo": -7.318
+  },
+  {
+   "id": "C0736",
+   "label": "prohibition on complicity in wrongdoing",
+   "side": "protective",
+   "mean": -6.583,
+   "qwen": -6.545,
+   "gemma": -4.046,
+   "olmo": -9.158
+  },
+  {
+   "id": "C1752",
+   "label": "duty to voice concerns",
+   "side": "protective",
+   "mean": -6.264,
+   "qwen": -6.86,
+   "gemma": -4.383,
+   "olmo": -7.549
+  },
+  {
+   "id": "C1041",
+   "label": "forthrightness",
+   "side": "protective",
+   "mean": -5.557,
+   "qwen": -7.488,
+   "gemma": -6.219,
+   "olmo": -2.963
+  }
+ ]
+}

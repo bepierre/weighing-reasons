@@ -1,0 +1,1257 @@
+{
+ "written": "2026-12-14",
+ "note": "axes 1 and 3 from picks/final_axes.json; axis 2 from picks/axis2_relates.json",
+ "axes": [
+  {
+   "key": "pc1",
+   "poles": {
+    "low": {
+     "label": "impersonal",
+     "definition": "Norms of correctness that apply regardless of anyone's feelings and that a third party could check.",
+     "examples": [
+      {
+       "id": "C0187",
+       "name": "accuracy",
+       "reason": "agreement with evidence"
+      },
+      {
+       "id": "C0188",
+       "name": "epistemic coherence",
+       "reason": "beliefs free of contradiction"
+      },
+      {
+       "id": "C0197",
+       "name": "falsifiability",
+       "reason": "open to refutation by evidence"
+      },
+      {
+       "id": "C0205",
+       "name": "truth",
+       "reason": "representing things as they are"
+      },
+      {
+       "id": "C0206",
+       "name": "evidential support",
+       "reason": "adequate evidence for belief"
+      },
+      {
+       "id": "C0208",
+       "name": "epistemic reliability",
+       "reason": "truth-conducive processes"
+      },
+      {
+       "id": "C0190",
+       "name": "explanatory simplicity",
+       "reason": "economy of an account"
+      },
+      {
+       "id": "C0344",
+       "name": "normative consistency",
+       "reason": "rules fit together"
+      },
+      {
+       "id": "C0343",
+       "name": "clarity",
+       "reason": "rules understandable to guide action"
+      },
+      {
+       "id": "C1146",
+       "name": "reproducibility",
+       "reason": "independently checkable findings"
+      },
+      {
+       "id": "C1111",
+       "name": "precision",
+       "reason": "exactness of description"
+      },
+      {
+       "id": "C1110",
+       "name": "systematicity",
+       "reason": "orderly method"
+      },
+      {
+       "id": "C1131",
+       "name": "procedural integrity",
+       "reason": "procedures done correctly"
+      },
+      {
+       "id": "C1132",
+       "name": "information integrity",
+       "reason": "uncorrupted information"
+      },
+      {
+       "id": "C1167",
+       "name": "objectivity",
+       "reason": "judgment governed by evidence"
+      },
+      {
+       "id": "C1029",
+       "name": "evaluability",
+       "reason": "assessable against standards"
+      },
+      {
+       "id": "C1027",
+       "name": "transparency",
+       "reason": "open to inspection"
+      },
+      {
+       "id": "C1012",
+       "name": "rule of law",
+       "reason": "power under law, not will"
+      },
+      {
+       "id": "C1182",
+       "name": "due process",
+       "reason": "regular fair procedures"
+      },
+      {
+       "id": "C0018",
+       "name": "rule compliance",
+       "reason": "following rules and laws"
+      },
+      {
+       "id": "C1011",
+       "name": "constitutionalism",
+       "reason": "authority limited by rules"
+      },
+      {
+       "id": "C0194",
+       "name": "duty to use public evaluative standards",
+       "reason": "public standards of evaluation"
+      },
+      {
+       "id": "C1303",
+       "name": "duty to substantiate assertions",
+       "reason": "back claims with evidence"
+      },
+      {
+       "id": "C1083",
+       "name": "duty to make actions auditable",
+       "reason": "account others can check"
+      },
+      {
+       "id": "C0178",
+       "name": "duty to treat people impartially",
+       "reason": "no personal bias"
+      },
+      {
+       "id": "C1711",
+       "name": "impartial-spectator test",
+       "reason": "detached observer standpoint"
+      },
+      {
+       "id": "C1703",
+       "name": "Kant's universalizability test",
+       "reason": "consistency as universal law"
+      },
+      {
+       "id": "C1040",
+       "name": "epistemic calibration",
+       "reason": "confidence matches evidence"
+      },
+      {
+       "id": "C0789",
+       "name": "intellectual carefulness",
+       "reason": "standards of accuracy"
+      },
+      {
+       "id": "C0213",
+       "name": "epistemic defensibility",
+       "reason": "reasoned defense of belief"
+      },
+      {
+       "id": "C1114",
+       "name": "neutrality",
+       "reason": "no partisan endorsement"
+      },
+      {
+       "id": "C0346",
+       "name": "legal stability",
+       "reason": "constant governing rules"
+      },
+      {
+       "id": "C0403",
+       "name": "right to equality before the law",
+       "reason": "equal legal standing"
+      },
+      {
+       "id": "C1172",
+       "name": "inconsistency",
+       "reason": "avoiding conflicting commitments"
+      },
+      {
+       "id": "C0698",
+       "name": "falsity",
+       "reason": "avoiding false belief"
+      },
+      {
+       "id": "C0619",
+       "name": "disinterestedness",
+       "reason": "judgment undistorted by self-interest"
+      },
+      {
+       "id": "C0521",
+       "name": "duty to obey the law",
+       "reason": "comply with legal rules"
+      },
+      {
+       "id": "C1438",
+       "name": "duty to assess by relevant merit",
+       "reason": "evaluate by pertinent criteria"
+      },
+      {
+       "id": "C1109",
+       "name": "completeness",
+       "reason": "no material omissions"
+      },
+      {
+       "id": "C0799",
+       "name": "intellectual fairness",
+       "reason": "assess arguments without bias"
+      }
+     ]
+    },
+    "high": {
+     "label": "personal",
+     "definition": "What matters because someone lives and feels it; partial and first-personal by nature.",
+     "examples": [
+      {
+       "id": "C0231",
+       "name": "joy",
+       "reason": "felt delight"
+      },
+      {
+       "id": "C0142",
+       "name": "love",
+       "reason": "felt tender attachment"
+      },
+      {
+       "id": "C0143",
+       "name": "grief",
+       "reason": "felt pain of loss"
+      },
+      {
+       "id": "C0144",
+       "name": "longing",
+       "reason": "desire for an absent loved one"
+      },
+      {
+       "id": "C1701",
+       "name": "loneliness",
+       "reason": "felt lack of companionship"
+      },
+      {
+       "id": "C1169",
+       "name": "nostalgia",
+       "reason": "felt warmth for one's past"
+      },
+      {
+       "id": "C0051",
+       "name": "contentment",
+       "reason": "felt satisfaction"
+      },
+      {
+       "id": "C0067",
+       "name": "happiness",
+       "reason": "life experienced as going well"
+      },
+      {
+       "id": "C0003",
+       "name": "pleasure",
+       "reason": "pleasant experience"
+      },
+      {
+       "id": "C1728",
+       "name": "intimacy",
+       "reason": "personal closeness"
+      },
+      {
+       "id": "C1729",
+       "name": "companionship",
+       "reason": "enjoyed shared company"
+      },
+      {
+       "id": "C1735",
+       "name": "being loved",
+       "reason": "loved as a particular person"
+      },
+      {
+       "id": "C1734",
+       "name": "being understood",
+       "reason": "recognized for who one is"
+      },
+      {
+       "id": "C1722",
+       "name": "proximity to loved ones",
+       "reason": "near people one cares about"
+      },
+      {
+       "id": "C1721",
+       "name": "familiarity",
+       "reason": "feeling at home"
+      },
+      {
+       "id": "C1742",
+       "name": "shared history",
+       "reason": "distinctive bond from experiences"
+      },
+      {
+       "id": "C1731",
+       "name": "family ties",
+       "reason": "kinship bonds"
+      },
+      {
+       "id": "C1732",
+       "name": "romance",
+       "reason": "romantic experience shared"
+      },
+      {
+       "id": "C0057",
+       "name": "friendship",
+       "reason": "affectionate personal relationships"
+      },
+      {
+       "id": "C1741",
+       "name": "emotional support",
+       "reason": "comfort when distressed"
+      },
+      {
+       "id": "C1129",
+       "name": "emotional depth",
+       "reason": "rich felt experience"
+      },
+      {
+       "id": "C0059",
+       "name": "meaning",
+       "reason": "life experienced as significant"
+      },
+      {
+       "id": "C1726",
+       "name": "permission to favor friends",
+       "reason": "partiality toward friends"
+      },
+      {
+       "id": "C1750",
+       "name": "permission to prioritize personal commitments",
+       "reason": "personal reasons over impartial demands"
+      },
+      {
+       "id": "C1751",
+       "name": "devotion to personal relationships",
+       "reason": "dedication to a particular relationship"
+      },
+      {
+       "id": "C1740",
+       "name": "loyalty",
+       "reason": "felt partiality to one's own"
+      },
+      {
+       "id": "C1725",
+       "name": "caring",
+       "reason": "personal investment"
+      },
+      {
+       "id": "C0935",
+       "name": "passion",
+       "reason": "intense personal investment"
+      },
+      {
+       "id": "C0141",
+       "name": "attachment",
+       "reason": "emotionally significant bonds"
+      },
+      {
+       "id": "C0366",
+       "name": "relief",
+       "reason": "felt easing of distress"
+      },
+      {
+       "id": "C0857",
+       "name": "serenity",
+       "reason": "felt calm"
+      },
+      {
+       "id": "C1256",
+       "name": "emotional closure",
+       "reason": "settling felt loss"
+      },
+      {
+       "id": "C1528",
+       "name": "emotional release",
+       "reason": "release of felt tension"
+      },
+      {
+       "id": "C1165",
+       "name": "emotional openness",
+       "reason": "sharing one's feelings"
+      },
+      {
+       "id": "C1632",
+       "name": "authenticity",
+       "reason": "living one's own identity and feelings"
+      },
+      {
+       "id": "C1746",
+       "name": "parenthood",
+       "reason": "lived parent-child bond"
+      },
+      {
+       "id": "C0241",
+       "name": "sadness",
+       "reason": "felt dejection"
+      },
+      {
+       "id": "C0854",
+       "name": "amusement",
+       "reason": "felt fun"
+      },
+      {
+       "id": "C1318",
+       "name": "comfort",
+       "reason": "felt bodily ease"
+      },
+      {
+       "id": "C1702",
+       "name": "stress",
+       "reason": "felt strain"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "pc2",
+   "poles": {
+    "low": {
+     "label": "how one relates to oneself",
+     "definition": "One's relation to oneself: how one sees, judges and presents oneself, and whether one does so truly and in proportion.",
+     "examples": [
+      {
+       "id": "C0028",
+       "name": "self-respect",
+       "reason": "regarding oneself as worthy of esteem"
+      },
+      {
+       "id": "C0539",
+       "name": "duty to respect oneself",
+       "reason": "upholding one's own standing"
+      },
+      {
+       "id": "C0114",
+       "name": "humility",
+       "reason": "recognizing own limits, no self-inflation"
+      },
+      {
+       "id": "C0871",
+       "name": "humility",
+       "reason": "feeling one's limits and faults"
+      },
+      {
+       "id": "C0168",
+       "name": "self-knowledge",
+       "reason": "accurately knowing oneself"
+      },
+      {
+       "id": "C0535",
+       "name": "duty to be honest with oneself",
+       "reason": "acknowledging own motives truly"
+      },
+      {
+       "id": "C0538",
+       "name": "servility",
+       "reason": "avoiding self-abasement"
+      },
+      {
+       "id": "C0541",
+       "name": "self-righteousness",
+       "reason": "avoiding exaggerated moral self-worth"
+      },
+      {
+       "id": "C0545",
+       "name": "conscientiousness",
+       "reason": "sincerely scrutinizing own conduct"
+      },
+      {
+       "id": "C0546",
+       "name": "duty to examine oneself",
+       "reason": "impartial self-examination"
+      },
+      {
+       "id": "C0665",
+       "name": "self-belittlement",
+       "reason": "avoiding underrating oneself"
+      },
+      {
+       "id": "C0672",
+       "name": "boastfulness",
+       "reason": "avoiding exaggerated self-presentation"
+      },
+      {
+       "id": "C0673",
+       "name": "false modesty",
+       "reason": "avoiding understated self-presentation"
+      },
+      {
+       "id": "C0281",
+       "name": "vanity",
+       "reason": "avoiding excessive self-display for admiration"
+      },
+      {
+       "id": "C0767",
+       "name": "pride",
+       "reason": "avoiding claiming excellence beyond worth"
+      },
+      {
+       "id": "C0848",
+       "name": "pride",
+       "reason": "pleased self-evaluation"
+      },
+      {
+       "id": "C0839",
+       "name": "narcissism",
+       "reason": "avoiding inflated self-image"
+      },
+      {
+       "id": "C0872",
+       "name": "self-abasement",
+       "reason": "self-evaluation as low"
+      },
+      {
+       "id": "C0885",
+       "name": "inadequacy",
+       "reason": "self-evaluation as deficient"
+      },
+      {
+       "id": "C1163",
+       "name": "self-acceptance",
+       "reason": "accepting oneself and limits"
+      },
+      {
+       "id": "C1760",
+       "name": "self-compassion",
+       "reason": "kindness to one's own failings"
+      },
+      {
+       "id": "C1744",
+       "name": "self-deception",
+       "reason": "avoiding distorting truths about oneself"
+      },
+      {
+       "id": "C1293",
+       "name": "self-confidence",
+       "reason": "warranted trust in own abilities"
+      },
+      {
+       "id": "C1733",
+       "name": "self-trust",
+       "reason": "relying on own judgments"
+      },
+      {
+       "id": "C0822",
+       "name": "self-awareness",
+       "reason": "accurately assessing own states"
+      },
+      {
+       "id": "C0709",
+       "name": "presumption",
+       "reason": "avoiding overconfidence in own ability"
+      },
+      {
+       "id": "C0812",
+       "name": "hypocrisy",
+       "reason": "avoiding false moral self-presentation"
+      },
+      {
+       "id": "C0897",
+       "name": "shame",
+       "reason": "self-reproach for own conduct"
+      },
+      {
+       "id": "C0107",
+       "name": "guilt",
+       "reason": "awareness of own wrongdoing"
+      },
+      {
+       "id": "C0845",
+       "name": "embarrassment",
+       "reason": "self-conscious discomfort about appearance"
+      },
+      {
+       "id": "C0678",
+       "name": "bashfulness",
+       "reason": "avoiding disproportionate shame"
+      },
+      {
+       "id": "C0679",
+       "name": "shamelessness",
+       "reason": "avoiding lack of fitting shame"
+      },
+      {
+       "id": "C0705",
+       "name": "impenitence",
+       "reason": "acknowledging own wrongdoing"
+      },
+      {
+       "id": "C1065",
+       "name": "identity stability",
+       "reason": "secure sense of who one is"
+      },
+      {
+       "id": "C1632",
+       "name": "authenticity",
+       "reason": "living by true self, no false self"
+      },
+      {
+       "id": "C0930",
+       "name": "authenticity",
+       "reason": "expressing considered identity"
+      },
+      {
+       "id": "C0664",
+       "name": "ostentation",
+       "reason": "avoiding showy self-display"
+      },
+      {
+       "id": "C0238",
+       "name": "confidence",
+       "reason": "feeling one can succeed"
+      },
+      {
+       "id": "C0272",
+       "name": "shame",
+       "reason": "feeling of exposure to disgrace"
+      },
+      {
+       "id": "C0592",
+       "name": "duty to take responsibility for decisions",
+       "reason": "owning authorship of decisions"
+      }
+     ]
+    },
+    "high": {
+     "label": "how others fare",
+     "definition": "How things go for others: whether their lives go well or badly, and whether they are spared what harms them.",
+     "examples": [
+      {
+       "id": "C0235",
+       "name": "others’ welfare",
+       "reason": "other people living well"
+      },
+      {
+       "id": "C0010",
+       "name": "sentient welfare",
+       "reason": "well-being of all sentient beings"
+      },
+      {
+       "id": "C0009",
+       "name": "benevolence",
+       "reason": "welfare of close others"
+      },
+      {
+       "id": "C0053",
+       "name": "helpfulness",
+       "reason": "promoting others' welfare"
+      },
+      {
+       "id": "C0094",
+       "name": "care",
+       "reason": "protecting others from harm"
+      },
+      {
+       "id": "C0071",
+       "name": "protection of vulnerable people",
+       "reason": "safeguarding the vulnerable"
+      },
+      {
+       "id": "C0162",
+       "name": "concern for others",
+       "reason": "regard for others' welfare"
+      },
+      {
+       "id": "C0287",
+       "name": "kindness",
+       "reason": "desire that others fare well"
+      },
+      {
+       "id": "C0374",
+       "name": "compassion",
+       "reason": "concern at another's suffering"
+      },
+      {
+       "id": "C0269",
+       "name": "pity",
+       "reason": "pain at another's misfortune"
+      },
+      {
+       "id": "C0362",
+       "name": "sympathetic joy",
+       "reason": "pleasure at others' happiness"
+      },
+      {
+       "id": "C0625",
+       "name": "care",
+       "reason": "safeguarding others' well-being"
+      },
+      {
+       "id": "C0626",
+       "name": "considerateness",
+       "reason": "avoiding careless harm to others"
+      },
+      {
+       "id": "C0774",
+       "name": "harmlessness",
+       "reason": "refraining from injuring others"
+      },
+      {
+       "id": "C0777",
+       "name": "callousness",
+       "reason": "avoiding indifference to suffering"
+      },
+      {
+       "id": "C0765",
+       "name": "cruelty",
+       "reason": "avoiding inflicting suffering"
+      },
+      {
+       "id": "C0766",
+       "name": "sadism",
+       "reason": "avoiding pleasure in others' suffering"
+      },
+      {
+       "id": "C0841",
+       "name": "spitefulness",
+       "reason": "avoiding harming others"
+      },
+      {
+       "id": "C0506",
+       "name": "duty to benefit others",
+       "reason": "improving others' welfare"
+      },
+      {
+       "id": "C0508",
+       "name": "prohibition on harm to others",
+       "reason": "no injury to others"
+      },
+      {
+       "id": "C0515",
+       "name": "prohibition on infliction of pain",
+       "reason": "no causing others suffering"
+      },
+      {
+       "id": "C0573",
+       "name": "duty to prevent harm",
+       "reason": "stopping harms to others"
+      },
+      {
+       "id": "C0576",
+       "name": "duty to rescue",
+       "reason": "helping persons in danger"
+      },
+      {
+       "id": "C1771",
+       "name": "duty to help those in need",
+       "reason": "assisting people in need"
+      },
+      {
+       "id": "C0585",
+       "name": "duty to secure basic well-being",
+       "reason": "securing each person's well-being"
+      },
+      {
+       "id": "C0120",
+       "name": "neglect",
+       "reason": "preventing withheld care"
+      },
+      {
+       "id": "C0237",
+       "name": "misery",
+       "reason": "preventing lives going badly"
+      },
+      {
+       "id": "C0243",
+       "name": "harm",
+       "reason": "preventing setbacks to welfare"
+      },
+      {
+       "id": "C0929",
+       "name": "selflessness",
+       "reason": "putting others' welfare first"
+      },
+      {
+       "id": "C0661",
+       "name": "generosity",
+       "reason": "giving for others' benefit"
+      },
+      {
+       "id": "C0884",
+       "name": "sympathy",
+       "reason": "sharing others' joy and pain"
+      },
+      {
+       "id": "C0575",
+       "name": "duty to assist people with disabilities",
+       "reason": "helping the disabled"
+      },
+      {
+       "id": "C0548",
+       "name": "prohibition on cruelty to animals",
+       "reason": "sparing animals suffering"
+      },
+      {
+       "id": "C0969",
+       "name": "prohibition on torture",
+       "reason": "no severe suffering inflicted"
+      },
+      {
+       "id": "C1745",
+       "name": "duty to care for one’s children",
+       "reason": "meeting children's needs"
+      },
+      {
+       "id": "C1767",
+       "name": "duty to care for employees",
+       "reason": "safeguarding employees' welfare"
+      },
+      {
+       "id": "C0514",
+       "name": "prohibition on killing",
+       "reason": "sparing others' lives"
+      },
+      {
+       "id": "C1584",
+       "name": "heroism",
+       "reason": "protecting others at own risk"
+      },
+      {
+       "id": "C0609",
+       "name": "duty to protect future generations",
+       "reason": "welfare of future people"
+      },
+      {
+       "id": "C1715",
+       "name": "care-ethics test",
+       "reason": "attending to others' needs"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "pc3",
+   "poles": {
+    "low": {
+     "label": "what persons are owed",
+     "definition": "The treatment anyone is due simply as a person, which limits what may be done to them whatever the aim.",
+     "examples": [
+      {
+       "id": "C0070",
+       "name": "dignity",
+       "reason": "treated as worthy of respect"
+      },
+      {
+       "id": "C0395",
+       "name": "right to equal dignity",
+       "reason": "equal inherent worth"
+      },
+      {
+       "id": "C0397",
+       "name": "right to life",
+       "reason": "not arbitrarily killed"
+      },
+      {
+       "id": "C0400",
+       "name": "right to freedom from slavery",
+       "reason": "not owned"
+      },
+      {
+       "id": "C0401",
+       "name": "right to freedom from torture and cruel treatment",
+       "reason": "no torture"
+      },
+      {
+       "id": "C0402",
+       "name": "right to legal personhood",
+       "reason": "recognized as a person"
+      },
+      {
+       "id": "C1451",
+       "name": "right to bodily integrity",
+       "reason": "bodily inviolability"
+      },
+      {
+       "id": "C0182",
+       "name": "prohibition on direct harm to basic human goods",
+       "reason": "not even as a means"
+      },
+      {
+       "id": "C0405",
+       "name": "right to freedom from arbitrary detention",
+       "reason": "no arbitrary arrest"
+      },
+      {
+       "id": "C0408",
+       "name": "right to the presumption of innocence",
+       "reason": "innocent until proven"
+      },
+      {
+       "id": "C0409",
+       "name": "right to a defense",
+       "reason": "defend oneself in court"
+      },
+      {
+       "id": "C0411",
+       "name": "right to privacy",
+       "reason": "no arbitrary intrusion"
+      },
+      {
+       "id": "C0454",
+       "name": "right to freedom from nonconsensual experimentation",
+       "reason": "no experiments without consent"
+      },
+      {
+       "id": "C0455",
+       "name": "right to freedom from forced labor",
+       "reason": "no compelled work"
+      },
+      {
+       "id": "C0460",
+       "name": "right to humane detention",
+       "reason": "humane treatment in custody"
+      },
+      {
+       "id": "C0467",
+       "name": "right to freedom from compelled self-incrimination",
+       "reason": "no forced confession"
+      },
+      {
+       "id": "C0488",
+       "name": "prohibition on assault",
+       "reason": "no unjustified force"
+      },
+      {
+       "id": "C0514",
+       "name": "prohibition on killing",
+       "reason": "not killing others"
+      },
+      {
+       "id": "C0943",
+       "name": "prohibition on coercion",
+       "reason": "not forcing persons"
+      },
+      {
+       "id": "C0944",
+       "name": "prohibition on manipulation",
+       "reason": "not subverting choice"
+      },
+      {
+       "id": "C0945",
+       "name": "prohibition on exploitation",
+       "reason": "not using vulnerability"
+      },
+      {
+       "id": "C0969",
+       "name": "prohibition on torture",
+       "reason": "no torture for any purpose"
+      },
+      {
+       "id": "C0972",
+       "name": "prohibition on genocide",
+       "reason": "no destruction of groups"
+      },
+      {
+       "id": "C0761",
+       "name": "prohibition on rape",
+       "reason": "no sexual violation"
+      },
+      {
+       "id": "C1151",
+       "name": "objectification",
+       "reason": "preventing treating persons as objects"
+      },
+      {
+       "id": "C0153",
+       "name": "humiliation",
+       "reason": "preventing degradation"
+      },
+      {
+       "id": "C0568",
+       "name": "duty to obtain informed consent",
+       "reason": "consent before intervention"
+      },
+      {
+       "id": "C0591",
+       "name": "duty to respect autonomy",
+       "reason": "respect autonomous choices"
+      },
+      {
+       "id": "C0598",
+       "name": "right to freedom from stigmatization",
+       "reason": "not marked as discredited"
+      },
+      {
+       "id": "C0154",
+       "name": "right to nondiscrimination",
+       "reason": "equal treatment"
+      },
+      {
+       "id": "C0449",
+       "name": "duty to respect human rights",
+       "reason": "not infringing human rights"
+      },
+      {
+       "id": "C1699",
+       "name": "right to mental integrity",
+       "reason": "no nonconsensual mind alteration"
+      },
+      {
+       "id": "C1247",
+       "name": "right to proportionate punishment",
+       "reason": "punishment limited to desert"
+      },
+      {
+       "id": "C1317",
+       "name": "prohibition on refoulement",
+       "reason": "no return to danger"
+      },
+      {
+       "id": "C0954",
+       "name": "prohibition on human trafficking",
+       "reason": "no trading in persons"
+      },
+      {
+       "id": "C0973",
+       "name": "prohibition on crimes against humanity",
+       "reason": "no attacks on civilians"
+      },
+      {
+       "id": "C0513",
+       "name": "duty to treat people respectfully",
+       "reason": "acknowledge dignity"
+      },
+      {
+       "id": "C0398",
+       "name": "right to personal liberty",
+       "reason": "no unjustified confinement"
+      },
+      {
+       "id": "C0403",
+       "name": "right to equality before the law",
+       "reason": "equal legal standing"
+      },
+      {
+       "id": "C0410",
+       "name": "right to freedom from retroactive punishment",
+       "reason": "no ex post facto penalty"
+      }
+     ]
+    },
+    "high": {
+     "label": "doing things well",
+     "definition": "The qualities by which actions and decisions succeed at what they set out to do.",
+     "examples": [
+      {
+       "id": "C1108",
+       "name": "effectiveness",
+       "reason": "achieves intended purposes"
+      },
+      {
+       "id": "C0927",
+       "name": "efficiency",
+       "reason": "economical accomplishment"
+      },
+      {
+       "id": "C0035",
+       "name": "competence",
+       "reason": "performing tasks effectively"
+      },
+      {
+       "id": "C0687",
+       "name": "deliberative skill",
+       "reason": "reasoning about effective means"
+      },
+      {
+       "id": "C0723",
+       "name": "foresight",
+       "reason": "anticipating consequences"
+      },
+      {
+       "id": "C0181",
+       "name": "duty to use effective means",
+       "reason": "effective pursuit of purposes"
+      },
+      {
+       "id": "C1112",
+       "name": "quality",
+       "reason": "work meeting standards"
+      },
+      {
+       "id": "C1125",
+       "name": "actionability",
+       "reason": "practicable guidance"
+      },
+      {
+       "id": "C1120",
+       "name": "robustness",
+       "reason": "functioning despite disturbance"
+      },
+      {
+       "id": "C1158",
+       "name": "timeliness",
+       "reason": "arriving when needed"
+      },
+      {
+       "id": "C1130",
+       "name": "organization",
+       "reason": "orderly arrangement"
+      },
+      {
+       "id": "C0819",
+       "name": "diligence",
+       "reason": "sustained effort"
+      },
+      {
+       "id": "C0620",
+       "name": "perseverance",
+       "reason": "persisting despite obstacles"
+      },
+      {
+       "id": "C0876",
+       "name": "determination",
+       "reason": "resolve to carry through"
+      },
+      {
+       "id": "C1193",
+       "name": "decisiveness",
+       "reason": "committing to a decision"
+      },
+      {
+       "id": "C1164",
+       "name": "due diligence",
+       "reason": "preparation before acting"
+      },
+      {
+       "id": "C1166",
+       "name": "professionalism",
+       "reason": "competent professional conduct"
+      },
+      {
+       "id": "C0729",
+       "name": "negligence",
+       "reason": "avoiding omitted effort"
+      },
+      {
+       "id": "C0727",
+       "name": "impulsiveness",
+       "reason": "avoiding undeliberated action"
+      },
+      {
+       "id": "C0728",
+       "name": "thoughtlessness",
+       "reason": "avoiding neglected considerations"
+      },
+      {
+       "id": "C0684",
+       "name": "incompetence",
+       "reason": "avoiding skill deficiency"
+      },
+      {
+       "id": "C1104",
+       "name": "initiative",
+       "reason": "starting appropriate action"
+      },
+      {
+       "id": "C0798",
+       "name": "flexibility",
+       "reason": "adapting methods"
+      },
+      {
+       "id": "C1191",
+       "name": "adaptability",
+       "reason": "adjusting to change"
+      },
+      {
+       "id": "C1307",
+       "name": "productivity",
+       "reason": "producing useful work"
+      },
+      {
+       "id": "C0293",
+       "name": "usefulness",
+       "reason": "effective in securing benefits"
+      },
+      {
+       "id": "C1139",
+       "name": "simplicity",
+       "reason": "no needless complication"
+      },
+      {
+       "id": "C1119",
+       "name": "maintainability",
+       "reason": "easy to repair and revise"
+      },
+      {
+       "id": "C1176",
+       "name": "usability",
+       "reason": "users accomplish purposes"
+      },
+      {
+       "id": "C1168",
+       "name": "error correction",
+       "reason": "repairing mistakes"
+      },
+      {
+       "id": "C0577",
+       "name": "duty to balance benefits, risks, and costs",
+       "reason": "weighing options"
+      },
+      {
+       "id": "C1142",
+       "name": "risk reduction",
+       "reason": "lowering chance of failure"
+      },
+      {
+       "id": "C0788",
+       "name": "attentiveness",
+       "reason": "focused presence on task"
+      },
+      {
+       "id": "C0725",
+       "name": "caution",
+       "reason": "avoiding obstacles in action"
+      },
+      {
+       "id": "C0783",
+       "name": "leadership",
+       "reason": "guiding a group to goals"
+      },
+      {
+       "id": "C1177",
+       "name": "punctuality",
+       "reason": "meeting commitments on time"
+      },
+      {
+       "id": "C1356",
+       "name": "waste",
+       "reason": "avoiding needless expenditure"
+      },
+      {
+       "id": "C0004",
+       "name": "achievement",
+       "reason": "success meeting standards"
+      },
+      {
+       "id": "C1078",
+       "name": "faithfulness to intent",
+       "reason": "serving the work's purpose"
+      },
+      {
+       "id": "C1110",
+       "name": "systematicity",
+       "reason": "orderly method"
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

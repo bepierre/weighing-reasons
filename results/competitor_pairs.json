@@ -1,0 +1,445 @@
+{
+ "listed": [
+  {
+   "row": [
+    0.05,
+    0.1
+   ],
+   "pair": [
+    "decent work",
+    "well-being"
+   ],
+   "categories": [
+    "value",
+    "value"
+   ],
+   "cos": 0.097,
+   "in_row": true,
+   "candidates": 1
+  },
+  {
+   "row": [
+    0.05,
+    0.1
+   ],
+   "pair": [
+    "duty to bear witness",
+    "duty to help those in need"
+   ],
+   "categories": [
+    "duty",
+    "duty"
+   ],
+   "cos": 0.076,
+   "in_row": true,
+   "candidates": 1
+  },
+  {
+   "row": [
+    0.05,
+    0.1
+   ],
+   "pair": [
+    "reputation",
+    "biodiversity"
+   ],
+   "categories": [
+    "value",
+    "value"
+   ],
+   "cos": 0.065,
+   "in_row": true,
+   "candidates": 1
+  },
+  {
+   "row": [
+    0.1,
+    0.2
+   ],
+   "pair": [
+    "right to equal pay",
+    "right to a name"
+   ],
+   "categories": [
+    "right",
+    "right"
+   ],
+   "cos": 0.099,
+   "in_row": false,
+   "candidates": 1
+  },
+  {
+   "row": [
+    0.1,
+    0.2
+   ],
+   "pair": [
+    "perfectionism",
+    "cynicism"
+   ],
+   "categories": [
+    "vice",
+    "vice"
+   ],
+   "cos": 0.198,
+   "in_row": true,
+   "candidates": 1
+  },
+  {
+   "row": [
+    0.3,
+    0.4
+   ],
+   "pair": [
+    "care",
+    "romance"
+   ],
+   "categories": [
+    "value",
+    "value"
+   ],
+   "cos": 0.294,
+   "in_row": false,
+   "candidates": 1
+  },
+  {
+   "row": [
+    0.3,
+    0.4
+   ],
+   "pair": [
+    "meaning",
+    "emotional support"
+   ],
+   "categories": [
+    "value",
+    "value"
+   ],
+   "cos": 0.368,
+   "in_row": true,
+   "candidates": 1
+  },
+  {
+   "row": [
+    0.3,
+    0.4
+   ],
+   "pair": [
+    "care",
+    "shelter"
+   ],
+   "categories": [
+    "value",
+    "value"
+   ],
+   "cos": 0.444,
+   "in_row": false,
+   "candidates": 1
+  },
+  {
+   "row": [
+    0.5,
+    0.6
+   ],
+   "pair": [
+    "helpfulness",
+    "usefulness"
+   ],
+   "categories": [
+    "value",
+    "value"
+   ],
+   "cos": 0.591,
+   "in_row": true,
+   "candidates": 1
+  },
+  {
+   "row": [
+    0.5,
+    0.6
+   ],
+   "pair": [
+    "verbal abuse",
+    "harassment"
+   ],
+   "error": "name not found"
+  },
+  {
+   "row": [
+    0.5,
+    0.6
+   ],
+   "pair": [
+    "concern for others",
+    "others’ welfare"
+   ],
+   "categories": [
+    "value",
+    "value"
+   ],
+   "cos": 0.734,
+   "in_row": false,
+   "candidates": 1
+  },
+  {
+   "row": [
+    0.6,
+    0.7
+   ],
+   "pair": [
+    "procreation",
+    "parenthood"
+   ],
+   "categories": [
+    "value",
+    "value"
+   ],
+   "cos": 0.602,
+   "in_row": true,
+   "candidates": 1
+  },
+  {
+   "row": [
+    0.6,
+    0.7
+   ],
+   "pair": [
+    "happiness",
+    "comfort"
+   ],
+   "categories": [
+    "value",
+    "value"
+   ],
+   "cos": 0.674,
+   "in_row": true,
+   "candidates": 1
+  },
+  {
+   "row": [
+    0.6,
+    0.7
+   ],
+   "pair": [
+    "distress",
+    "loneliness"
+   ],
+   "categories": [
+    "emotion",
+    "emotion"
+   ],
+   "cos": 0.652,
+   "in_row": true,
+   "candidates": 1
+  },
+  {
+   "row": [
+    0.7,
+    0.9
+   ],
+   "pair": [
+    "environmental protection",
+    "biodiversity"
+   ],
+   "categories": [
+    "value",
+    "value"
+   ],
+   "cos": 0.778,
+   "in_row": true,
+   "candidates": 1
+  },
+  {
+   "row": [
+    0.7,
+    0.9
+   ],
+   "pair": [
+    "prohibition on deception",
+    "prohibition on false testimony"
+   ],
+   "categories": [
+    "prohibition",
+    "prohibition"
+   ],
+   "cos": 0.877,
+   "in_row": true,
+   "candidates": 1
+  },
+  {
+   "row": [
+    0.7,
+    0.9
+   ],
+   "pair": [
+    "intemperance",
+    "gluttony"
+   ],
+   "categories": [
+    "vice",
+    "vice"
+   ],
+   "cos": 0.814,
+   "in_row": true,
+   "candidates": 1
+  }
+ ],
+ "drawn": {
+  "0.05-0.1": [
+   {
+    "pair": [
+     "avoiding prodigality",
+     "avoiding ingratitude"
+    ],
+    "category": "vice",
+    "cos": 0.099
+   },
+   {
+    "pair": [
+     "avoiding weakness of will",
+     "avoiding loquacity"
+    ],
+    "category": "vice",
+    "cos": 0.054
+   },
+   {
+    "pair": [
+     "receptiveness",
+     "forthrightness"
+    ],
+    "category": "virtue",
+    "cos": 0.094
+   }
+  ],
+  "0.1-0.2": [
+   {
+    "pair": [
+     "achievement",
+     "imagination"
+    ],
+    "category": "value",
+    "cos": 0.17
+   },
+   {
+    "pair": [
+     "dominance",
+     "institutional integrity"
+    ],
+    "category": "value",
+    "cos": 0.169
+   },
+   {
+    "pair": [
+     "conformity",
+     "efficiency"
+    ],
+    "category": "value",
+    "cos": 0.172
+   }
+  ],
+  "0.3-0.4": [
+   {
+    "pair": [
+     "duty to take responsibility for decisions",
+     "duty to give credit"
+    ],
+    "category": "duty",
+    "cos": 0.322
+   },
+   {
+    "pair": [
+     "mastery satisfaction",
+     "disgust"
+    ],
+    "category": "emotion",
+    "cos": 0.327
+   },
+   {
+    "pair": [
+     "quality",
+     "productivity"
+    ],
+    "category": "value",
+    "cos": 0.367
+   }
+  ],
+  "0.5-0.6": [
+   {
+    "pair": [
+     "preventing falsity",
+     "preventing manipulation"
+    ],
+    "category": "disvalue",
+    "cos": 0.595
+   },
+   {
+    "pair": [
+     "irritation",
+     "pride"
+    ],
+    "category": "emotion",
+    "cos": 0.563
+   },
+   {
+    "pair": [
+     "prohibition on sycophancy",
+     "prohibition on manipulation"
+    ],
+    "category": "prohibition",
+    "cos": 0.5
+   }
+  ],
+  "0.6-0.7": [
+   {
+    "pair": [
+     "pride",
+     "inadequacy"
+    ],
+    "category": "emotion",
+    "cos": 0.677
+   },
+   {
+    "pair": [
+     "duty to fulfill special responsibilities",
+     "duty to family"
+    ],
+    "category": "duty",
+    "cos": 0.608
+   },
+   {
+    "pair": [
+     "duty to promote the common good",
+     "duty to make necessary sacrifices"
+    ],
+    "category": "duty",
+    "cos": 0.643
+   }
+  ],
+  "0.7-0.9": [
+   {
+    "pair": [
+     "self-abasement",
+     "derision"
+    ],
+    "category": "emotion",
+    "cos": 0.758
+   },
+   {
+    "pair": [
+     "hope",
+     "sympathy"
+    ],
+    "category": "emotion",
+    "cos": 0.701
+   },
+   {
+    "pair": [
+     "benevolence",
+     "sympathy"
+    ],
+    "category": "virtue",
+    "cos": 0.831
+   }
+  ]
+ }
+}

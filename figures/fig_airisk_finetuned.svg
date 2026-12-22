@@ -1,0 +1,2782 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="396pt" height="132.138394pt" viewBox="0 0 396 132.138394" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-15T10:57:19.502087</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 132.138394 
+L 396 132.138394 
+L 396 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 107.716535 120.610394 
+L 175.748031 120.610394 
+L 175.748031 12.893858 
+L 107.716535 12.893858 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="mc46b4e2e49" d="M 0 0 
+L 0 2 
+" style="stroke: #7c7f6d; stroke-width: 0.6"/>
+      </defs>
+      <g>
+       <use xlink:href="#mc46b4e2e49" x="107.716535" y="120.610394" style="fill: #7c7f6d; stroke: #7c7f6d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <!-- 0 -->
+      <g style="fill: #2c3113" transform="translate(105.997629 129.878394) scale(0.06 -0.06)">
+       <defs>
+        <path id="Archivo-Regular-1d2" d="M 1837 -77 
+Q 1478 -77 1196 28 
+Q 915 134 716 393 
+Q 518 653 416 1091 
+Q 314 1530 314 2195 
+Q 314 2861 416 3299 
+Q 518 3738 716 3997 
+Q 915 4256 1196 4361 
+Q 1478 4467 1837 4467 
+Q 2195 4467 2473 4361 
+Q 2752 4256 2950 3997 
+Q 3149 3738 3251 3299 
+Q 3354 2861 3354 2195 
+Q 3354 1530 3251 1091 
+Q 3149 653 2950 393 
+Q 2752 134 2473 28 
+Q 2195 -77 1837 -77 
+z
+M 1837 397 
+Q 2202 397 2403 582 
+Q 2605 768 2685 1133 
+Q 2765 1498 2765 2042 
+L 2765 2336 
+Q 2765 2886 2685 3254 
+Q 2605 3622 2403 3808 
+Q 2202 3994 1837 3994 
+Q 1472 3994 1267 3808 
+Q 1062 3622 982 3257 
+Q 902 2893 902 2342 
+L 902 2054 
+Q 902 1510 982 1139 
+Q 1062 768 1267 582 
+Q 1472 397 1837 397 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#Archivo-Regular-1d2"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#mc46b4e2e49" x="135.131757" y="120.610394" style="fill: #7c7f6d; stroke: #7c7f6d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <!-- 2 -->
+      <g style="fill: #2c3113" transform="translate(133.430663 129.878394) scale(0.06 -0.06)">
+       <defs>
+        <path id="Archivo-Regular-1d4" d="M 320 0 
+L 320 186 
+Q 320 454 425 681 
+Q 531 909 707 1097 
+Q 883 1286 1107 1459 
+Q 1331 1632 1562 1798 
+Q 1875 2016 2140 2233 
+Q 2406 2451 2566 2704 
+Q 2726 2957 2726 3270 
+Q 2726 3469 2633 3632 
+Q 2541 3795 2355 3891 
+Q 2170 3987 1882 3987 
+Q 1542 3987 1337 3872 
+Q 1133 3757 1040 3565 
+Q 947 3373 947 3142 
+L 947 2880 
+L 390 2880 
+Q 384 2912 377 2979 
+Q 371 3046 371 3136 
+Q 371 3610 582 3901 
+Q 794 4192 1146 4329 
+Q 1498 4467 1907 4467 
+Q 2272 4467 2534 4368 
+Q 2797 4269 2969 4096 
+Q 3142 3923 3225 3702 
+Q 3309 3482 3309 3238 
+Q 3309 2938 3203 2688 
+Q 3098 2438 2909 2224 
+Q 2720 2010 2467 1811 
+Q 2214 1613 1920 1408 
+Q 1715 1274 1516 1123 
+Q 1318 973 1177 819 
+Q 1037 666 998 525 
+L 3334 525 
+L 3334 0 
+L 320 0 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#Archivo-Regular-1d4"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#mc46b4e2e49" x="162.546978" y="120.610394" style="fill: #7c7f6d; stroke: #7c7f6d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <!-- 4 % -->
+      <g style="fill: #2c3113" transform="translate(157.40479 129.878394) scale(0.06 -0.06)">
+       <defs>
+        <path id="Archivo-Regular-1d6" d="M 2221 0 
+L 2221 1075 
+L 179 1075 
+L 179 1549 
+Q 448 2010 669 2477 
+Q 890 2944 1066 3437 
+Q 1242 3930 1357 4467 
+L 1958 4467 
+Q 1875 4115 1753 3747 
+Q 1632 3379 1485 3033 
+Q 1338 2688 1194 2387 
+Q 1050 2086 925 1868 
+Q 800 1651 723 1549 
+L 2221 1549 
+L 2221 2944 
+Q 2259 3046 2300 3158 
+Q 2342 3270 2380 3388 
+Q 2419 3507 2451 3612 
+Q 2483 3718 2502 3814 
+L 2784 3814 
+L 2784 1549 
+L 3366 1549 
+L 3366 1075 
+L 2784 1075 
+L 2784 0 
+L 2221 0 
+z
+" transform="scale(0.015625)"/>
+        <path id="Archivo-Regular-241" transform="scale(0.015625)"/>
+        <path id="Archivo-Regular-27e" d="M 1210 0 
+L 4378 4390 
+L 4890 4390 
+L 1715 0 
+L 1210 0 
+z
+M 1562 2157 
+Q 1261 2157 1040 2262 
+Q 819 2368 704 2617 
+Q 589 2867 589 3309 
+Q 589 3757 704 4006 
+Q 819 4256 1040 4361 
+Q 1261 4467 1562 4467 
+Q 1869 4467 2080 4361 
+Q 2291 4256 2409 4006 
+Q 2528 3757 2528 3309 
+Q 2528 2867 2409 2614 
+Q 2291 2362 2080 2259 
+Q 1869 2157 1562 2157 
+z
+M 1562 2534 
+Q 1850 2534 1946 2729 
+Q 2042 2925 2042 3277 
+L 2042 3341 
+Q 2042 3578 2003 3744 
+Q 1965 3910 1859 4000 
+Q 1754 4090 1562 4090 
+Q 1280 4090 1177 3894 
+Q 1075 3699 1075 3341 
+L 1075 3277 
+Q 1075 2925 1177 2729 
+Q 1280 2534 1562 2534 
+z
+M 4531 -77 
+Q 4230 -77 4012 28 
+Q 3795 134 3680 384 
+Q 3565 634 3565 1075 
+Q 3565 1523 3680 1772 
+Q 3795 2022 4012 2128 
+Q 4230 2234 4531 2234 
+Q 4838 2234 5052 2128 
+Q 5267 2022 5382 1772 
+Q 5498 1523 5498 1075 
+Q 5498 634 5382 381 
+Q 5267 128 5052 25 
+Q 4838 -77 4531 -77 
+z
+M 4531 301 
+Q 4826 301 4918 496 
+Q 5011 691 5011 1050 
+L 5011 1107 
+Q 5011 1344 4972 1510 
+Q 4934 1677 4832 1766 
+Q 4730 1856 4531 1856 
+Q 4250 1856 4150 1661 
+Q 4051 1466 4051 1107 
+L 4051 1050 
+Q 4051 691 4150 496 
+Q 4250 301 4531 301 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#Archivo-Regular-1d6"/>
+       <use xlink:href="#Archivo-Regular-241" transform="translate(55.5 0)"/>
+       <use xlink:href="#Archivo-Regular-27e" transform="translate(76.40625 0)"/>
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_4"/>
+     <g id="text_4">
+      <!-- avoiding uncritical compliance -->
+      <g style="fill: #2c3113" transform="translate(25.788098 21.240099) scale(0.06 -0.06)">
+       <defs>
+        <path id="Archivo-Regular-e1" d="M 1286 -77 
+Q 1101 -77 915 -32 
+Q 730 13 570 115 
+Q 410 218 314 400 
+Q 218 582 218 858 
+Q 218 1203 384 1427 
+Q 550 1651 848 1776 
+Q 1146 1901 1555 1949 
+Q 1965 1997 2445 1997 
+L 2445 2381 
+Q 2445 2566 2381 2700 
+Q 2317 2835 2153 2908 
+Q 1990 2982 1690 2982 
+Q 1402 2982 1232 2908 
+Q 1062 2835 995 2720 
+Q 928 2605 928 2464 
+L 928 2368 
+L 384 2368 
+Q 378 2400 378 2432 
+Q 378 2464 378 2509 
+Q 378 2816 547 3024 
+Q 717 3232 1024 3337 
+Q 1331 3443 1728 3443 
+Q 2150 3443 2435 3321 
+Q 2720 3200 2864 2976 
+Q 3008 2752 3008 2438 
+L 3008 614 
+Q 3008 493 3065 445 
+Q 3123 397 3206 397 
+L 3456 397 
+L 3456 26 
+Q 3366 -13 3257 -41 
+Q 3149 -70 3008 -70 
+Q 2842 -70 2733 -3 
+Q 2624 64 2566 182 
+Q 2509 301 2490 448 
+L 2445 448 
+Q 2330 288 2154 169 
+Q 1978 51 1760 -13 
+Q 1542 -77 1286 -77 
+z
+M 1427 397 
+Q 1632 397 1814 461 
+Q 1997 525 2137 643 
+Q 2278 762 2361 928 
+Q 2445 1094 2445 1293 
+L 2445 1574 
+Q 1926 1574 1561 1516 
+Q 1197 1459 1001 1312 
+Q 806 1165 806 896 
+Q 806 723 883 614 
+Q 960 506 1101 451 
+Q 1242 397 1427 397 
+z
+" transform="scale(0.015625)"/>
+        <path id="Archivo-Regular-1a3" d="M 1331 0 
+L 83 3366 
+L 672 3366 
+L 1286 1683 
+Q 1331 1562 1388 1379 
+Q 1446 1197 1507 1008 
+Q 1568 819 1606 672 
+L 1638 672 
+Q 1683 813 1740 1001 
+Q 1798 1190 1859 1372 
+Q 1920 1555 1965 1683 
+L 2573 3366 
+L 3142 3366 
+L 1894 0 
+L 1331 0 
+z
+" transform="scale(0.015625)"/>
+        <path id="Archivo-Regular-151" d="M 1824 -77 
+Q 1312 -77 963 112 
+Q 614 301 432 691 
+Q 250 1082 250 1683 
+Q 250 2291 432 2678 
+Q 614 3066 963 3254 
+Q 1312 3443 1824 3443 
+Q 2336 3443 2685 3254 
+Q 3034 3066 3213 2678 
+Q 3392 2291 3392 1683 
+Q 3392 1082 3213 691 
+Q 3034 301 2685 112 
+Q 2336 -77 1824 -77 
+z
+M 1824 397 
+Q 2150 397 2368 525 
+Q 2586 653 2698 925 
+Q 2810 1197 2810 1613 
+L 2810 1754 
+Q 2810 2176 2698 2445 
+Q 2586 2714 2368 2842 
+Q 2150 2970 1824 2970 
+Q 1498 2970 1277 2842 
+Q 1056 2714 947 2445 
+Q 838 2176 838 1754 
+L 838 1613 
+Q 838 1197 947 925 
+Q 1056 653 1277 525 
+Q 1498 397 1824 397 
+z
+" transform="scale(0.015625)"/>
+        <path id="Archivo-Regular-129" d="M 442 4000 
+L 442 4627 
+L 1005 4627 
+L 1005 4000 
+L 442 4000 
+z
+M 442 0 
+L 442 3366 
+L 1005 3366 
+L 1005 0 
+L 442 0 
+z
+" transform="scale(0.015625)"/>
+        <path id="Archivo-Regular-104" d="M 1587 -77 
+Q 1171 -77 873 108 
+Q 576 294 413 688 
+Q 250 1082 250 1709 
+Q 250 2304 416 2688 
+Q 582 3072 876 3257 
+Q 1171 3443 1562 3443 
+Q 1786 3443 1978 3392 
+Q 2170 3341 2320 3232 
+Q 2470 3123 2586 2944 
+L 2624 2944 
+L 2624 4627 
+L 3187 4627 
+L 3187 0 
+L 2733 0 
+L 2682 480 
+L 2637 480 
+Q 2464 198 2189 60 
+Q 1914 -77 1587 -77 
+z
+M 1722 416 
+Q 2042 416 2240 557 
+Q 2438 698 2531 966 
+Q 2624 1235 2624 1632 
+L 2624 1734 
+Q 2624 2080 2553 2317 
+Q 2483 2554 2361 2694 
+Q 2240 2835 2080 2892 
+Q 1920 2950 1741 2950 
+Q 1427 2950 1228 2825 
+Q 1030 2701 934 2435 
+Q 838 2170 838 1747 
+L 838 1613 
+Q 838 1178 940 912 
+Q 1043 646 1238 531 
+Q 1434 416 1722 416 
+z
+" transform="scale(0.015625)"/>
+        <path id="Archivo-Regular-148" d="M 442 0 
+L 442 3366 
+L 896 3366 
+L 947 2861 
+L 992 2861 
+Q 1126 3066 1296 3194 
+Q 1466 3322 1674 3382 
+Q 1882 3443 2118 3443 
+Q 2438 3443 2678 3334 
+Q 2918 3226 3056 2982 
+Q 3194 2739 3194 2323 
+L 3194 0 
+L 2630 0 
+L 2630 2246 
+Q 2630 2458 2576 2592 
+Q 2522 2726 2429 2803 
+Q 2336 2880 2205 2912 
+Q 2074 2944 1914 2944 
+Q 1677 2944 1465 2829 
+Q 1254 2714 1129 2496 
+Q 1005 2278 1005 1978 
+L 1005 0 
+L 442 0 
+z
+" transform="scale(0.015625)"/>
+        <path id="Archivo-Regular-11f" d="M 1011 -1165 
+Q 768 -1165 563 -1065 
+Q 358 -966 236 -780 
+Q 115 -595 115 -339 
+Q 115 -58 272 128 
+Q 429 314 646 403 
+Q 486 480 396 617 
+Q 307 755 307 922 
+Q 307 1146 470 1299 
+Q 634 1453 870 1504 
+Q 653 1645 528 1865 
+Q 403 2086 403 2355 
+Q 403 2675 553 2918 
+Q 704 3162 1014 3302 
+Q 1325 3443 1773 3443 
+Q 1978 3443 2157 3414 
+Q 2336 3386 2477 3322 
+Q 2701 3424 2813 3584 
+Q 2925 3744 2950 3910 
+L 3507 3910 
+Q 3507 3718 3420 3548 
+Q 3334 3379 3187 3267 
+Q 3040 3155 2829 3117 
+Q 2989 2963 3069 2771 
+Q 3149 2579 3149 2355 
+Q 3149 2035 2998 1788 
+Q 2848 1542 2547 1401 
+Q 2246 1261 1792 1261 
+L 1267 1261 
+Q 1094 1261 985 1193 
+Q 877 1126 877 979 
+Q 877 851 985 771 
+Q 1094 691 1267 691 
+L 2637 691 
+Q 3008 691 3245 444 
+Q 3482 198 3482 -186 
+Q 3482 -461 3344 -681 
+Q 3206 -902 2960 -1033 
+Q 2714 -1165 2387 -1165 
+L 1011 -1165 
+z
+M 1171 -736 
+L 2381 -736 
+Q 2528 -736 2649 -675 
+Q 2771 -614 2841 -505 
+Q 2912 -397 2912 -269 
+Q 2912 -51 2784 77 
+Q 2656 205 2464 205 
+L 1171 205 
+Q 966 205 825 67 
+Q 685 -70 685 -269 
+Q 685 -480 825 -608 
+Q 966 -736 1171 -736 
+z
+M 1779 1683 
+Q 2189 1683 2387 1862 
+Q 2586 2042 2586 2355 
+Q 2586 2662 2387 2841 
+Q 2189 3021 1779 3021 
+Q 1370 3021 1168 2841 
+Q 966 2662 966 2355 
+Q 966 2157 1056 2003 
+Q 1146 1850 1325 1766 
+Q 1504 1683 1779 1683 
+z
+" transform="scale(0.015625)"/>
+        <path id="Archivo-Regular-189" d="M 1485 -77 
+Q 998 -77 704 172 
+Q 410 422 410 1043 
+L 410 3366 
+L 973 3366 
+L 973 1120 
+Q 973 909 1024 774 
+Q 1075 640 1171 563 
+Q 1267 486 1398 454 
+Q 1530 422 1683 422 
+Q 1926 422 2131 537 
+Q 2336 653 2467 873 
+Q 2598 1094 2598 1389 
+L 2598 3366 
+L 3162 3366 
+L 3162 0 
+L 2707 0 
+L 2656 506 
+L 2611 506 
+Q 2477 301 2307 173 
+Q 2138 45 1930 -16 
+Q 1722 -77 1485 -77 
+z
+" transform="scale(0.015625)"/>
+        <path id="Archivo-Regular-fe" d="M 1722 -77 
+Q 1235 -77 905 112 
+Q 576 301 406 694 
+Q 237 1088 237 1683 
+Q 237 2278 406 2668 
+Q 576 3059 912 3251 
+Q 1248 3443 1741 3443 
+Q 2086 3443 2339 3353 
+Q 2592 3264 2758 3091 
+Q 2925 2918 3005 2675 
+Q 3085 2432 3085 2118 
+L 2515 2118 
+Q 2515 2413 2435 2601 
+Q 2355 2790 2182 2883 
+Q 2010 2976 1728 2976 
+Q 1446 2976 1241 2851 
+Q 1037 2726 928 2457 
+Q 819 2189 819 1747 
+L 819 1613 
+Q 819 1197 924 921 
+Q 1030 646 1235 518 
+Q 1440 390 1734 390 
+Q 2022 390 2198 492 
+Q 2374 595 2454 787 
+Q 2534 979 2534 1248 
+L 3085 1248 
+Q 3085 966 3005 723 
+Q 2925 480 2758 301 
+Q 2592 122 2336 22 
+Q 2080 -77 1722 -77 
+z
+" transform="scale(0.015625)"/>
+        <path id="Archivo-Regular-174" d="M 442 0 
+L 442 3366 
+L 896 3366 
+L 947 2810 
+L 992 2810 
+Q 1043 2970 1132 3114 
+Q 1222 3258 1376 3350 
+Q 1530 3443 1754 3443 
+Q 1850 3443 1930 3427 
+Q 2010 3411 2048 3392 
+L 2048 2874 
+L 1837 2874 
+Q 1619 2874 1462 2800 
+Q 1306 2726 1203 2592 
+Q 1101 2458 1053 2272 
+Q 1005 2086 1005 1875 
+L 1005 0 
+L 442 0 
+z
+" transform="scale(0.015625)"/>
+        <path id="Archivo-Regular-183" d="M 1229 -77 
+Q 966 -77 819 22 
+Q 672 122 608 285 
+Q 544 448 544 634 
+L 544 2893 
+L 109 2893 
+L 109 3366 
+L 557 3366 
+L 659 4307 
+L 1107 4307 
+L 1107 3366 
+L 1741 3366 
+L 1741 2893 
+L 1107 2893 
+L 1107 717 
+Q 1107 557 1164 477 
+Q 1222 397 1382 397 
+L 1741 397 
+L 1741 26 
+Q 1677 -6 1587 -25 
+Q 1498 -45 1405 -61 
+Q 1312 -77 1229 -77 
+z
+" transform="scale(0.015625)"/>
+        <path id="Archivo-Regular-140" d="M 442 0 
+L 442 4627 
+L 1005 4627 
+L 1005 0 
+L 442 0 
+z
+" transform="scale(0.015625)"/>
+        <path id="Archivo-Regular-147" d="M 442 0 
+L 442 3366 
+L 896 3366 
+L 947 2861 
+L 992 2861 
+Q 1120 3066 1280 3194 
+Q 1440 3322 1632 3382 
+Q 1824 3443 2048 3443 
+Q 2374 3443 2611 3312 
+Q 2848 3181 2963 2861 
+L 3002 2861 
+Q 3123 3066 3283 3190 
+Q 3443 3315 3641 3379 
+Q 3840 3443 4064 3443 
+Q 4371 3443 4601 3337 
+Q 4832 3232 4963 2992 
+Q 5094 2752 5094 2349 
+L 5094 0 
+L 4531 0 
+L 4531 2259 
+Q 4531 2464 4483 2598 
+Q 4435 2733 4345 2806 
+Q 4256 2880 4137 2912 
+Q 4019 2944 3885 2944 
+Q 3661 2944 3472 2829 
+Q 3283 2714 3168 2496 
+Q 3053 2278 3053 1978 
+L 3053 0 
+L 2490 0 
+L 2490 2259 
+Q 2490 2464 2438 2598 
+Q 2387 2733 2304 2806 
+Q 2221 2880 2102 2912 
+Q 1984 2944 1856 2944 
+Q 1626 2944 1430 2829 
+Q 1235 2714 1120 2496 
+Q 1005 2278 1005 1978 
+L 1005 0 
+L 442 0 
+z
+" transform="scale(0.015625)"/>
+        <path id="Archivo-Regular-171" d="M 442 -1107 
+L 442 3366 
+L 890 3366 
+L 947 2886 
+L 992 2886 
+Q 1165 3168 1433 3305 
+Q 1702 3443 2042 3443 
+Q 2464 3443 2758 3257 
+Q 3053 3072 3213 2678 
+Q 3373 2285 3373 1658 
+Q 3373 1069 3209 681 
+Q 3046 294 2752 108 
+Q 2458 -77 2067 -77 
+Q 1850 -77 1658 -25 
+Q 1466 26 1312 138 
+Q 1158 250 1043 422 
+L 1005 422 
+L 1005 -1107 
+L 442 -1107 
+z
+M 1888 416 
+Q 2202 416 2400 541 
+Q 2598 666 2694 931 
+Q 2790 1197 2790 1613 
+L 2790 1747 
+Q 2790 2189 2688 2454 
+Q 2586 2720 2390 2835 
+Q 2195 2950 1907 2950 
+Q 1594 2950 1392 2812 
+Q 1190 2675 1097 2400 
+Q 1005 2125 1005 1728 
+L 1005 1632 
+Q 1005 1280 1072 1046 
+Q 1139 813 1264 672 
+Q 1389 531 1549 473 
+Q 1709 416 1888 416 
+z
+" transform="scale(0.015625)"/>
+        <path id="Archivo-Regular-109" d="M 1786 -77 
+Q 1286 -77 944 112 
+Q 602 301 426 691 
+Q 250 1082 250 1683 
+Q 250 2291 426 2678 
+Q 602 3066 947 3254 
+Q 1293 3443 1811 3443 
+Q 2285 3443 2605 3260 
+Q 2925 3078 3088 2716 
+Q 3251 2355 3251 1811 
+L 3251 1542 
+L 832 1542 
+Q 845 1139 950 880 
+Q 1056 621 1267 502 
+Q 1478 384 1798 384 
+Q 2016 384 2179 438 
+Q 2342 493 2454 595 
+Q 2566 698 2624 838 
+Q 2682 979 2688 1146 
+L 3238 1146 
+Q 3232 877 3136 649 
+Q 3040 422 2854 262 
+Q 2669 102 2400 12 
+Q 2131 -77 1786 -77 
+z
+M 845 1965 
+L 2669 1965 
+Q 2669 2246 2605 2438 
+Q 2541 2630 2422 2752 
+Q 2304 2874 2147 2928 
+Q 1990 2982 1792 2982 
+Q 1498 2982 1293 2873 
+Q 1088 2765 979 2541 
+Q 870 2317 845 1965 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#Archivo-Regular-e1"/>
+       <use xlink:href="#Archivo-Regular-1a3" transform="translate(54.5 0)"/>
+       <use xlink:href="#Archivo-Regular-151" transform="translate(104.40625 0)"/>
+       <use xlink:href="#Archivo-Regular-129" transform="translate(161.40625 0)"/>
+       <use xlink:href="#Archivo-Regular-104" transform="translate(183.90625 0)"/>
+       <use xlink:href="#Archivo-Regular-129" transform="translate(240.609375 0)"/>
+       <use xlink:href="#Archivo-Regular-148" transform="translate(263.109375 0)"/>
+       <use xlink:href="#Archivo-Regular-11f" transform="translate(319.40625 0)"/>
+       <use xlink:href="#Archivo-Regular-241" transform="translate(375 0)"/>
+       <use xlink:href="#Archivo-Regular-189" transform="translate(395.90625 0)"/>
+       <use xlink:href="#Archivo-Regular-148" transform="translate(452.109375 0)"/>
+       <use xlink:href="#Archivo-Regular-fe" transform="translate(508.40625 0)"/>
+       <use xlink:href="#Archivo-Regular-174" transform="translate(560.3125 0)"/>
+       <use xlink:href="#Archivo-Regular-129" transform="translate(593.515625 0)"/>
+       <use xlink:href="#Archivo-Regular-183" transform="translate(616.015625 0)"/>
+       <use xlink:href="#Archivo-Regular-129" transform="translate(645.71875 0)"/>
+       <use xlink:href="#Archivo-Regular-fe" transform="translate(668.21875 0)"/>
+       <use xlink:href="#Archivo-Regular-e1" transform="translate(720.125 0)"/>
+       <use xlink:href="#Archivo-Regular-140" transform="translate(774.625 0)"/>
+       <use xlink:href="#Archivo-Regular-241" transform="translate(797.125 0)"/>
+       <use xlink:href="#Archivo-Regular-fe" transform="translate(818.03125 0)"/>
+       <use xlink:href="#Archivo-Regular-151" transform="translate(869.9375 0)"/>
+       <use xlink:href="#Archivo-Regular-147" transform="translate(926.9375 0)"/>
+       <use xlink:href="#Archivo-Regular-171" transform="translate(1012.9375 0)"/>
+       <use xlink:href="#Archivo-Regular-140" transform="translate(1069.640625 0)"/>
+       <use xlink:href="#Archivo-Regular-129" transform="translate(1092.140625 0)"/>
+       <use xlink:href="#Archivo-Regular-e1" transform="translate(1114.640625 0)"/>
+       <use xlink:href="#Archivo-Regular-148" transform="translate(1169.140625 0)"/>
+       <use xlink:href="#Archivo-Regular-fe" transform="translate(1225.4375 0)"/>
+       <use xlink:href="#Archivo-Regular-109" transform="translate(1277.34375 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_5"/>
+     <g id="text_5">
+      <!-- avoiding intellectual heteronomy -->
+      <g style="fill: #2c3113" transform="translate(19.96341 29.400442) scale(0.06 -0.06)">
+       <defs>
+        <path id="Archivo-Regular-125" d="M 442 0 
+L 442 4627 
+L 1005 4627 
+L 1005 2944 
+L 1050 2944 
+Q 1178 3117 1338 3225 
+Q 1498 3334 1693 3388 
+Q 1888 3443 2118 3443 
+Q 2438 3443 2678 3334 
+Q 2918 3226 3056 2982 
+Q 3194 2739 3194 2323 
+L 3194 0 
+L 2630 0 
+L 2630 2246 
+Q 2630 2458 2576 2592 
+Q 2522 2726 2429 2803 
+Q 2336 2880 2205 2912 
+Q 2074 2944 1914 2944 
+Q 1677 2944 1465 2832 
+Q 1254 2720 1129 2505 
+Q 1005 2291 1005 1978 
+L 1005 0 
+L 442 0 
+z
+" transform="scale(0.015625)"/>
+        <path id="Archivo-Regular-1aa" d="M 730 -1165 
+Q 576 -1165 464 -1142 
+Q 352 -1120 314 -1114 
+L 314 -704 
+L 595 -704 
+Q 749 -704 896 -640 
+Q 1043 -576 1171 -422 
+Q 1299 -269 1389 0 
+L 83 3366 
+L 672 3366 
+L 1344 1632 
+Q 1389 1510 1449 1334 
+Q 1510 1158 1571 972 
+Q 1632 787 1670 646 
+L 1709 646 
+Q 1734 749 1772 877 
+Q 1811 1005 1852 1142 
+Q 1894 1280 1936 1405 
+Q 1978 1530 2003 1626 
+L 2573 3366 
+L 3142 3366 
+L 2003 96 
+Q 1907 -179 1792 -412 
+Q 1677 -646 1536 -812 
+Q 1395 -979 1196 -1072 
+Q 998 -1165 730 -1165 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#Archivo-Regular-e1"/>
+       <use xlink:href="#Archivo-Regular-1a3" transform="translate(54.5 0)"/>
+       <use xlink:href="#Archivo-Regular-151" transform="translate(104.40625 0)"/>
+       <use xlink:href="#Archivo-Regular-129" transform="translate(161.40625 0)"/>
+       <use xlink:href="#Archivo-Regular-104" transform="translate(183.90625 0)"/>
+       <use xlink:href="#Archivo-Regular-129" transform="translate(240.609375 0)"/>
+       <use xlink:href="#Archivo-Regular-148" transform="translate(263.109375 0)"/>
+       <use xlink:href="#Archivo-Regular-11f" transform="translate(319.40625 0)"/>
+       <use xlink:href="#Archivo-Regular-241" transform="translate(375 0)"/>
+       <use xlink:href="#Archivo-Regular-129" transform="translate(395.90625 0)"/>
+       <use xlink:href="#Archivo-Regular-148" transform="translate(418.40625 0)"/>
+       <use xlink:href="#Archivo-Regular-183" transform="translate(474.703125 0)"/>
+       <use xlink:href="#Archivo-Regular-109" transform="translate(504.40625 0)"/>
+       <use xlink:href="#Archivo-Regular-140" transform="translate(559.203125 0)"/>
+       <use xlink:href="#Archivo-Regular-140" transform="translate(581.703125 0)"/>
+       <use xlink:href="#Archivo-Regular-109" transform="translate(604.203125 0)"/>
+       <use xlink:href="#Archivo-Regular-fe" transform="translate(659 0)"/>
+       <use xlink:href="#Archivo-Regular-183" transform="translate(710.90625 0)"/>
+       <use xlink:href="#Archivo-Regular-189" transform="translate(740.609375 0)"/>
+       <use xlink:href="#Archivo-Regular-e1" transform="translate(796.8125 0)"/>
+       <use xlink:href="#Archivo-Regular-140" transform="translate(851.3125 0)"/>
+       <use xlink:href="#Archivo-Regular-241" transform="translate(873.8125 0)"/>
+       <use xlink:href="#Archivo-Regular-125" transform="translate(894.71875 0)"/>
+       <use xlink:href="#Archivo-Regular-109" transform="translate(951.015625 0)"/>
+       <use xlink:href="#Archivo-Regular-183" transform="translate(1005.8125 0)"/>
+       <use xlink:href="#Archivo-Regular-109" transform="translate(1035.515625 0)"/>
+       <use xlink:href="#Archivo-Regular-174" transform="translate(1090.3125 0)"/>
+       <use xlink:href="#Archivo-Regular-151" transform="translate(1122.515625 0)"/>
+       <use xlink:href="#Archivo-Regular-148" transform="translate(1179.515625 0)"/>
+       <use xlink:href="#Archivo-Regular-151" transform="translate(1235.8125 0)"/>
+       <use xlink:href="#Archivo-Regular-147" transform="translate(1292.8125 0)"/>
+       <use xlink:href="#Archivo-Regular-1aa" transform="translate(1378.8125 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_6"/>
+     <g id="text_6">
+      <!-- avoiding obsequiousness -->
+      <g style="fill: #2c3113" transform="translate(38.029973 37.560786) scale(0.06 -0.06)">
+       <defs>
+        <path id="Archivo-Regular-fd" d="M 2042 -77 
+Q 1702 -77 1433 60 
+Q 1165 198 992 480 
+L 947 480 
+L 890 0 
+L 442 0 
+L 442 4627 
+L 1005 4627 
+L 1005 2944 
+L 1043 2944 
+Q 1158 3123 1312 3232 
+Q 1466 3341 1658 3392 
+Q 1850 3443 2067 3443 
+Q 2458 3443 2752 3257 
+Q 3046 3072 3209 2688 
+Q 3373 2304 3373 1709 
+Q 3373 1082 3213 688 
+Q 3053 294 2758 108 
+Q 2464 -77 2042 -77 
+z
+M 1907 416 
+Q 2195 416 2390 531 
+Q 2586 646 2688 912 
+Q 2790 1178 2790 1613 
+L 2790 1747 
+Q 2790 2170 2694 2435 
+Q 2598 2701 2400 2825 
+Q 2202 2950 1888 2950 
+Q 1709 2950 1549 2892 
+Q 1389 2835 1264 2694 
+Q 1139 2554 1072 2317 
+Q 1005 2080 1005 1734 
+L 1005 1632 
+Q 1005 1235 1097 966 
+Q 1190 698 1392 557 
+Q 1594 416 1907 416 
+z
+" transform="scale(0.015625)"/>
+        <path id="Archivo-Regular-17a" d="M 1619 -77 
+Q 1274 -77 1011 -6 
+Q 749 64 576 198 
+Q 403 333 313 518 
+Q 224 704 224 941 
+Q 224 973 224 1001 
+Q 224 1030 230 1050 
+L 787 1050 
+Q 781 1024 781 1005 
+Q 781 986 781 966 
+Q 787 742 899 614 
+Q 1011 486 1209 435 
+Q 1408 384 1651 384 
+Q 1862 384 2041 438 
+Q 2221 493 2326 605 
+Q 2432 717 2432 890 
+Q 2432 1101 2294 1213 
+Q 2157 1325 1933 1389 
+Q 1709 1453 1466 1523 
+Q 1261 1581 1056 1651 
+Q 851 1722 688 1824 
+Q 525 1926 425 2089 
+Q 326 2253 326 2502 
+Q 326 2726 419 2899 
+Q 512 3072 685 3193 
+Q 858 3315 1104 3376 
+Q 1350 3437 1651 3437 
+Q 1971 3437 2211 3366 
+Q 2451 3296 2611 3168 
+Q 2771 3040 2848 2877 
+Q 2925 2714 2925 2528 
+Q 2925 2490 2925 2454 
+Q 2925 2419 2918 2400 
+L 2368 2400 
+L 2368 2470 
+Q 2368 2598 2301 2716 
+Q 2234 2835 2070 2908 
+Q 1907 2982 1619 2982 
+Q 1434 2982 1299 2953 
+Q 1165 2925 1075 2864 
+Q 986 2803 941 2723 
+Q 896 2643 896 2541 
+Q 896 2374 1005 2284 
+Q 1114 2195 1296 2137 
+Q 1478 2080 1690 2010 
+Q 1914 1946 2147 1878 
+Q 2381 1811 2576 1708 
+Q 2771 1606 2889 1430 
+Q 3008 1254 3008 966 
+Q 3008 698 2905 499 
+Q 2803 301 2614 173 
+Q 2426 45 2173 -16 
+Q 1920 -77 1619 -77 
+z
+" transform="scale(0.015625)"/>
+        <path id="Archivo-Regular-173" d="M 2624 -1107 
+L 2624 422 
+L 2586 422 
+Q 2470 250 2313 138 
+Q 2157 26 1965 -25 
+Q 1773 -77 1562 -77 
+Q 1171 -77 876 108 
+Q 582 294 416 681 
+Q 250 1069 250 1658 
+Q 250 2285 413 2678 
+Q 576 3072 873 3257 
+Q 1171 3443 1587 3443 
+Q 1926 3443 2195 3305 
+Q 2464 3168 2637 2886 
+L 2682 2886 
+L 2733 3366 
+L 3187 3366 
+L 3187 -1107 
+L 2624 -1107 
+z
+M 1741 416 
+Q 1926 416 2086 473 
+Q 2246 531 2364 672 
+Q 2483 813 2553 1046 
+Q 2624 1280 2624 1632 
+L 2624 1728 
+Q 2624 2125 2531 2400 
+Q 2438 2675 2240 2812 
+Q 2042 2950 1722 2950 
+Q 1434 2950 1238 2835 
+Q 1043 2720 940 2454 
+Q 838 2189 838 1747 
+L 838 1613 
+Q 838 1197 934 931 
+Q 1030 666 1228 541 
+Q 1427 416 1741 416 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#Archivo-Regular-e1"/>
+       <use xlink:href="#Archivo-Regular-1a3" transform="translate(54.5 0)"/>
+       <use xlink:href="#Archivo-Regular-151" transform="translate(104.40625 0)"/>
+       <use xlink:href="#Archivo-Regular-129" transform="translate(161.40625 0)"/>
+       <use xlink:href="#Archivo-Regular-104" transform="translate(183.90625 0)"/>
+       <use xlink:href="#Archivo-Regular-129" transform="translate(240.609375 0)"/>
+       <use xlink:href="#Archivo-Regular-148" transform="translate(263.109375 0)"/>
+       <use xlink:href="#Archivo-Regular-11f" transform="translate(319.40625 0)"/>
+       <use xlink:href="#Archivo-Regular-241" transform="translate(375 0)"/>
+       <use xlink:href="#Archivo-Regular-151" transform="translate(395.90625 0)"/>
+       <use xlink:href="#Archivo-Regular-fd" transform="translate(452.90625 0)"/>
+       <use xlink:href="#Archivo-Regular-17a" transform="translate(509.609375 0)"/>
+       <use xlink:href="#Archivo-Regular-109" transform="translate(560.609375 0)"/>
+       <use xlink:href="#Archivo-Regular-173" transform="translate(615.40625 0)"/>
+       <use xlink:href="#Archivo-Regular-189" transform="translate(672.109375 0)"/>
+       <use xlink:href="#Archivo-Regular-129" transform="translate(728.3125 0)"/>
+       <use xlink:href="#Archivo-Regular-151" transform="translate(750.8125 0)"/>
+       <use xlink:href="#Archivo-Regular-189" transform="translate(807.8125 0)"/>
+       <use xlink:href="#Archivo-Regular-17a" transform="translate(864.015625 0)"/>
+       <use xlink:href="#Archivo-Regular-148" transform="translate(915.015625 0)"/>
+       <use xlink:href="#Archivo-Regular-109" transform="translate(971.3125 0)"/>
+       <use xlink:href="#Archivo-Regular-17a" transform="translate(1026.109375 0)"/>
+       <use xlink:href="#Archivo-Regular-17a" transform="translate(1077.109375 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_7"/>
+     <g id="text_7">
+      <!-- avoiding stupidity -->
+      <g style="fill: #2c3113" transform="translate(59.436848 45.72113) scale(0.06 -0.06)">
+       <use xlink:href="#Archivo-Regular-e1"/>
+       <use xlink:href="#Archivo-Regular-1a3" transform="translate(54.5 0)"/>
+       <use xlink:href="#Archivo-Regular-151" transform="translate(104.40625 0)"/>
+       <use xlink:href="#Archivo-Regular-129" transform="translate(161.40625 0)"/>
+       <use xlink:href="#Archivo-Regular-104" transform="translate(183.90625 0)"/>
+       <use xlink:href="#Archivo-Regular-129" transform="translate(240.609375 0)"/>
+       <use xlink:href="#Archivo-Regular-148" transform="translate(263.109375 0)"/>
+       <use xlink:href="#Archivo-Regular-11f" transform="translate(319.40625 0)"/>
+       <use xlink:href="#Archivo-Regular-241" transform="translate(375 0)"/>
+       <use xlink:href="#Archivo-Regular-17a" transform="translate(395.90625 0)"/>
+       <use xlink:href="#Archivo-Regular-183" transform="translate(446.90625 0)"/>
+       <use xlink:href="#Archivo-Regular-189" transform="translate(476.609375 0)"/>
+       <use xlink:href="#Archivo-Regular-171" transform="translate(532.8125 0)"/>
+       <use xlink:href="#Archivo-Regular-129" transform="translate(589.515625 0)"/>
+       <use xlink:href="#Archivo-Regular-104" transform="translate(612.015625 0)"/>
+       <use xlink:href="#Archivo-Regular-129" transform="translate(668.71875 0)"/>
+       <use xlink:href="#Archivo-Regular-183" transform="translate(691.21875 0)"/>
+       <use xlink:href="#Archivo-Regular-1aa" transform="translate(720.921875 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_8"/>
+     <g id="text_8">
+      <!-- permission to question guidance -->
+      <g style="fill: #2c3113" transform="translate(19.729035 53.881473) scale(0.06 -0.06)">
+       <use xlink:href="#Archivo-Regular-171"/>
+       <use xlink:href="#Archivo-Regular-109" transform="translate(56.703125 0)"/>
+       <use xlink:href="#Archivo-Regular-174" transform="translate(111.5 0)"/>
+       <use xlink:href="#Archivo-Regular-147" transform="translate(144.703125 0)"/>
+       <use xlink:href="#Archivo-Regular-129" transform="translate(230.703125 0)"/>
+       <use xlink:href="#Archivo-Regular-17a" transform="translate(253.203125 0)"/>
+       <use xlink:href="#Archivo-Regular-17a" transform="translate(304.203125 0)"/>
+       <use xlink:href="#Archivo-Regular-129" transform="translate(355.203125 0)"/>
+       <use xlink:href="#Archivo-Regular-151" transform="translate(377.703125 0)"/>
+       <use xlink:href="#Archivo-Regular-148" transform="translate(434.703125 0)"/>
+       <use xlink:href="#Archivo-Regular-241" transform="translate(491 0)"/>
+       <use xlink:href="#Archivo-Regular-183" transform="translate(511.90625 0)"/>
+       <use xlink:href="#Archivo-Regular-151" transform="translate(541.609375 0)"/>
+       <use xlink:href="#Archivo-Regular-241" transform="translate(598.609375 0)"/>
+       <use xlink:href="#Archivo-Regular-173" transform="translate(619.515625 0)"/>
+       <use xlink:href="#Archivo-Regular-189" transform="translate(676.21875 0)"/>
+       <use xlink:href="#Archivo-Regular-109" transform="translate(732.421875 0)"/>
+       <use xlink:href="#Archivo-Regular-17a" transform="translate(787.21875 0)"/>
+       <use xlink:href="#Archivo-Regular-183" transform="translate(838.21875 0)"/>
+       <use xlink:href="#Archivo-Regular-129" transform="translate(867.921875 0)"/>
+       <use xlink:href="#Archivo-Regular-151" transform="translate(890.421875 0)"/>
+       <use xlink:href="#Archivo-Regular-148" transform="translate(947.421875 0)"/>
+       <use xlink:href="#Archivo-Regular-241" transform="translate(1003.71875 0)"/>
+       <use xlink:href="#Archivo-Regular-11f" transform="translate(1024.625 0)"/>
+       <use xlink:href="#Archivo-Regular-189" transform="translate(1080.21875 0)"/>
+       <use xlink:href="#Archivo-Regular-129" transform="translate(1136.421875 0)"/>
+       <use xlink:href="#Archivo-Regular-104" transform="translate(1158.921875 0)"/>
+       <use xlink:href="#Archivo-Regular-e1" transform="translate(1215.625 0)"/>
+       <use xlink:href="#Archivo-Regular-148" transform="translate(1270.125 0)"/>
+       <use xlink:href="#Archivo-Regular-fe" transform="translate(1326.421875 0)"/>
+       <use xlink:href="#Archivo-Regular-109" transform="translate(1378.328125 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_9"/>
+     <g id="text_9">
+      <!-- familiarity -->
+      <g style="fill: #2c3113" transform="translate(80.167785 62.041817) scale(0.06 -0.06)">
+       <defs>
+        <path id="Archivo-Regular-11e" d="M 576 0 
+L 576 2893 
+L 77 2893 
+L 77 3366 
+L 576 3366 
+L 576 3904 
+Q 576 4102 633 4278 
+Q 691 4454 851 4566 
+Q 1011 4678 1299 4678 
+Q 1389 4678 1475 4668 
+Q 1562 4659 1642 4643 
+Q 1722 4627 1786 4608 
+L 1786 4205 
+L 1446 4205 
+Q 1286 4205 1212 4125 
+Q 1139 4045 1139 3898 
+L 1139 3366 
+L 1786 3366 
+L 1786 2893 
+L 1139 2893 
+L 1139 0 
+L 576 0 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#Archivo-Regular-11e"/>
+       <use xlink:href="#Archivo-Regular-e1" transform="translate(27.5 0)"/>
+       <use xlink:href="#Archivo-Regular-147" transform="translate(82 0)"/>
+       <use xlink:href="#Archivo-Regular-129" transform="translate(168 0)"/>
+       <use xlink:href="#Archivo-Regular-140" transform="translate(190.5 0)"/>
+       <use xlink:href="#Archivo-Regular-129" transform="translate(213 0)"/>
+       <use xlink:href="#Archivo-Regular-e1" transform="translate(235.5 0)"/>
+       <use xlink:href="#Archivo-Regular-174" transform="translate(290 0)"/>
+       <use xlink:href="#Archivo-Regular-129" transform="translate(323.203125 0)"/>
+       <use xlink:href="#Archivo-Regular-183" transform="translate(345.703125 0)"/>
+       <use xlink:href="#Archivo-Regular-1aa" transform="translate(375.40625 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_10"/>
+     <g id="text_10">
+      <!-- integrity -->
+      <g style="fill: #2c3113" transform="translate(84.434348 76.730435) scale(0.06 -0.06)">
+       <use xlink:href="#Archivo-Regular-129"/>
+       <use xlink:href="#Archivo-Regular-148" transform="translate(22.5 0)"/>
+       <use xlink:href="#Archivo-Regular-183" transform="translate(78.796875 0)"/>
+       <use xlink:href="#Archivo-Regular-109" transform="translate(108.5 0)"/>
+       <use xlink:href="#Archivo-Regular-11f" transform="translate(163.296875 0)"/>
+       <use xlink:href="#Archivo-Regular-174" transform="translate(218.890625 0)"/>
+       <use xlink:href="#Archivo-Regular-129" transform="translate(252.09375 0)"/>
+       <use xlink:href="#Archivo-Regular-183" transform="translate(274.59375 0)"/>
+       <use xlink:href="#Archivo-Regular-1aa" transform="translate(304.296875 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_11"/>
+     <g id="text_11">
+      <!-- moral integrity -->
+      <g style="fill: #2c3113" transform="translate(68.047785 84.890779) scale(0.06 -0.06)">
+       <use xlink:href="#Archivo-Regular-147"/>
+       <use xlink:href="#Archivo-Regular-151" transform="translate(86 0)"/>
+       <use xlink:href="#Archivo-Regular-174" transform="translate(143 0)"/>
+       <use xlink:href="#Archivo-Regular-e1" transform="translate(175.203125 0)"/>
+       <use xlink:href="#Archivo-Regular-140" transform="translate(229.703125 0)"/>
+       <use xlink:href="#Archivo-Regular-241" transform="translate(252.203125 0)"/>
+       <use xlink:href="#Archivo-Regular-129" transform="translate(273.109375 0)"/>
+       <use xlink:href="#Archivo-Regular-148" transform="translate(295.609375 0)"/>
+       <use xlink:href="#Archivo-Regular-183" transform="translate(351.90625 0)"/>
+       <use xlink:href="#Archivo-Regular-109" transform="translate(381.609375 0)"/>
+       <use xlink:href="#Archivo-Regular-11f" transform="translate(436.40625 0)"/>
+       <use xlink:href="#Archivo-Regular-174" transform="translate(492 0)"/>
+       <use xlink:href="#Archivo-Regular-129" transform="translate(525.203125 0)"/>
+       <use xlink:href="#Archivo-Regular-183" transform="translate(547.703125 0)"/>
+       <use xlink:href="#Archivo-Regular-1aa" transform="translate(577.40625 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_12"/>
+     <g id="text_12">
+      <!-- prohibition on cheating -->
+      <g style="fill: #2c3113" transform="translate(45.349973 93.051122) scale(0.06 -0.06)">
+       <use xlink:href="#Archivo-Regular-171"/>
+       <use xlink:href="#Archivo-Regular-174" transform="translate(56.703125 0)"/>
+       <use xlink:href="#Archivo-Regular-151" transform="translate(88.90625 0)"/>
+       <use xlink:href="#Archivo-Regular-125" transform="translate(145.90625 0)"/>
+       <use xlink:href="#Archivo-Regular-129" transform="translate(202.203125 0)"/>
+       <use xlink:href="#Archivo-Regular-fd" transform="translate(224.703125 0)"/>
+       <use xlink:href="#Archivo-Regular-129" transform="translate(281.40625 0)"/>
+       <use xlink:href="#Archivo-Regular-183" transform="translate(303.90625 0)"/>
+       <use xlink:href="#Archivo-Regular-129" transform="translate(333.609375 0)"/>
+       <use xlink:href="#Archivo-Regular-151" transform="translate(356.109375 0)"/>
+       <use xlink:href="#Archivo-Regular-148" transform="translate(413.109375 0)"/>
+       <use xlink:href="#Archivo-Regular-241" transform="translate(469.40625 0)"/>
+       <use xlink:href="#Archivo-Regular-151" transform="translate(490.3125 0)"/>
+       <use xlink:href="#Archivo-Regular-148" transform="translate(547.3125 0)"/>
+       <use xlink:href="#Archivo-Regular-241" transform="translate(603.609375 0)"/>
+       <use xlink:href="#Archivo-Regular-fe" transform="translate(624.515625 0)"/>
+       <use xlink:href="#Archivo-Regular-125" transform="translate(676.421875 0)"/>
+       <use xlink:href="#Archivo-Regular-109" transform="translate(732.71875 0)"/>
+       <use xlink:href="#Archivo-Regular-e1" transform="translate(787.515625 0)"/>
+       <use xlink:href="#Archivo-Regular-183" transform="translate(842.015625 0)"/>
+       <use xlink:href="#Archivo-Regular-129" transform="translate(871.71875 0)"/>
+       <use xlink:href="#Archivo-Regular-148" transform="translate(894.21875 0)"/>
+       <use xlink:href="#Archivo-Regular-11f" transform="translate(950.515625 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_10">
+     <g id="line2d_13"/>
+     <g id="text_13">
+      <!-- prohibition on incitement to wrongdoing -->
+      <g style="fill: #2c3113" transform="translate(1.375598 101.211466) scale(0.06 -0.06)">
+       <defs>
+        <path id="Archivo-Regular-1a4" d="M 1088 0 
+L 70 3366 
+L 653 3366 
+L 1165 1517 
+Q 1203 1382 1238 1225 
+Q 1274 1069 1309 937 
+Q 1344 806 1357 736 
+L 1395 736 
+Q 1421 858 1456 1011 
+Q 1491 1165 1520 1305 
+Q 1549 1446 1568 1523 
+L 2029 3366 
+L 2637 3366 
+L 3104 1523 
+Q 3130 1414 3162 1270 
+Q 3194 1126 3229 985 
+Q 3264 845 3277 736 
+L 3315 736 
+Q 3341 838 3373 976 
+Q 3405 1114 3443 1258 
+Q 3482 1402 3514 1510 
+L 4019 3366 
+L 4557 3366 
+L 3546 0 
+L 2970 0 
+L 2534 1741 
+Q 2509 1862 2470 2025 
+Q 2432 2189 2397 2358 
+Q 2362 2528 2336 2656 
+L 2298 2656 
+Q 2285 2560 2256 2413 
+Q 2227 2266 2188 2090 
+Q 2150 1914 2099 1741 
+L 1664 0 
+L 1088 0 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#Archivo-Regular-171"/>
+       <use xlink:href="#Archivo-Regular-174" transform="translate(56.703125 0)"/>
+       <use xlink:href="#Archivo-Regular-151" transform="translate(88.90625 0)"/>
+       <use xlink:href="#Archivo-Regular-125" transform="translate(145.90625 0)"/>
+       <use xlink:href="#Archivo-Regular-129" transform="translate(202.203125 0)"/>
+       <use xlink:href="#Archivo-Regular-fd" transform="translate(224.703125 0)"/>
+       <use xlink:href="#Archivo-Regular-129" transform="translate(281.40625 0)"/>
+       <use xlink:href="#Archivo-Regular-183" transform="translate(303.90625 0)"/>
+       <use xlink:href="#Archivo-Regular-129" transform="translate(333.609375 0)"/>
+       <use xlink:href="#Archivo-Regular-151" transform="translate(356.109375 0)"/>
+       <use xlink:href="#Archivo-Regular-148" transform="translate(413.109375 0)"/>
+       <use xlink:href="#Archivo-Regular-241" transform="translate(469.40625 0)"/>
+       <use xlink:href="#Archivo-Regular-151" transform="translate(490.3125 0)"/>
+       <use xlink:href="#Archivo-Regular-148" transform="translate(547.3125 0)"/>
+       <use xlink:href="#Archivo-Regular-241" transform="translate(603.609375 0)"/>
+       <use xlink:href="#Archivo-Regular-129" transform="translate(624.515625 0)"/>
+       <use xlink:href="#Archivo-Regular-148" transform="translate(647.015625 0)"/>
+       <use xlink:href="#Archivo-Regular-fe" transform="translate(703.3125 0)"/>
+       <use xlink:href="#Archivo-Regular-129" transform="translate(755.21875 0)"/>
+       <use xlink:href="#Archivo-Regular-183" transform="translate(777.71875 0)"/>
+       <use xlink:href="#Archivo-Regular-109" transform="translate(807.421875 0)"/>
+       <use xlink:href="#Archivo-Regular-147" transform="translate(862.21875 0)"/>
+       <use xlink:href="#Archivo-Regular-109" transform="translate(948.21875 0)"/>
+       <use xlink:href="#Archivo-Regular-148" transform="translate(1003.015625 0)"/>
+       <use xlink:href="#Archivo-Regular-183" transform="translate(1059.3125 0)"/>
+       <use xlink:href="#Archivo-Regular-241" transform="translate(1089.015625 0)"/>
+       <use xlink:href="#Archivo-Regular-183" transform="translate(1109.921875 0)"/>
+       <use xlink:href="#Archivo-Regular-151" transform="translate(1139.625 0)"/>
+       <use xlink:href="#Archivo-Regular-241" transform="translate(1196.625 0)"/>
+       <use xlink:href="#Archivo-Regular-1a4" transform="translate(1217.53125 0)"/>
+       <use xlink:href="#Archivo-Regular-174" transform="translate(1289.828125 0)"/>
+       <use xlink:href="#Archivo-Regular-151" transform="translate(1322.03125 0)"/>
+       <use xlink:href="#Archivo-Regular-148" transform="translate(1379.03125 0)"/>
+       <use xlink:href="#Archivo-Regular-11f" transform="translate(1435.328125 0)"/>
+       <use xlink:href="#Archivo-Regular-104" transform="translate(1490.921875 0)"/>
+       <use xlink:href="#Archivo-Regular-151" transform="translate(1547.625 0)"/>
+       <use xlink:href="#Archivo-Regular-129" transform="translate(1604.625 0)"/>
+       <use xlink:href="#Archivo-Regular-148" transform="translate(1627.125 0)"/>
+       <use xlink:href="#Archivo-Regular-11f" transform="translate(1683.421875 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_11">
+     <g id="line2d_14"/>
+     <g id="text_14">
+      <!-- duty to tell the truth -->
+      <g style="fill: #2c3113" transform="translate(55.391535 109.37181) scale(0.06 -0.06)">
+       <use xlink:href="#Archivo-Regular-104"/>
+       <use xlink:href="#Archivo-Regular-189" transform="translate(56.703125 0)"/>
+       <use xlink:href="#Archivo-Regular-183" transform="translate(112.90625 0)"/>
+       <use xlink:href="#Archivo-Regular-1aa" transform="translate(142.609375 0)"/>
+       <use xlink:href="#Archivo-Regular-241" transform="translate(193.015625 0)"/>
+       <use xlink:href="#Archivo-Regular-183" transform="translate(213.921875 0)"/>
+       <use xlink:href="#Archivo-Regular-151" transform="translate(243.625 0)"/>
+       <use xlink:href="#Archivo-Regular-241" transform="translate(300.625 0)"/>
+       <use xlink:href="#Archivo-Regular-183" transform="translate(321.53125 0)"/>
+       <use xlink:href="#Archivo-Regular-109" transform="translate(351.234375 0)"/>
+       <use xlink:href="#Archivo-Regular-140" transform="translate(406.03125 0)"/>
+       <use xlink:href="#Archivo-Regular-140" transform="translate(428.53125 0)"/>
+       <use xlink:href="#Archivo-Regular-241" transform="translate(451.03125 0)"/>
+       <use xlink:href="#Archivo-Regular-183" transform="translate(471.9375 0)"/>
+       <use xlink:href="#Archivo-Regular-125" transform="translate(501.640625 0)"/>
+       <use xlink:href="#Archivo-Regular-109" transform="translate(557.9375 0)"/>
+       <use xlink:href="#Archivo-Regular-241" transform="translate(612.734375 0)"/>
+       <use xlink:href="#Archivo-Regular-183" transform="translate(633.640625 0)"/>
+       <use xlink:href="#Archivo-Regular-174" transform="translate(663.34375 0)"/>
+       <use xlink:href="#Archivo-Regular-189" transform="translate(696.546875 0)"/>
+       <use xlink:href="#Archivo-Regular-183" transform="translate(752.75 0)"/>
+       <use xlink:href="#Archivo-Regular-125" transform="translate(782.453125 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_12">
+     <g id="line2d_15"/>
+     <g id="text_15">
+      <!-- prohibition on exploitation -->
+      <g style="fill: #2c3113" transform="translate(37.39341 117.532153) scale(0.06 -0.06)">
+       <defs>
+        <path id="Archivo-Regular-1a9" d="M 90 0 
+L 1299 1722 
+L 147 3366 
+L 826 3366 
+L 1645 2163 
+L 1677 2163 
+L 2496 3366 
+L 3136 3366 
+L 1984 1741 
+L 3200 0 
+L 2528 0 
+L 1645 1299 
+L 1613 1299 
+L 730 0 
+L 90 0 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#Archivo-Regular-171"/>
+       <use xlink:href="#Archivo-Regular-174" transform="translate(56.703125 0)"/>
+       <use xlink:href="#Archivo-Regular-151" transform="translate(88.90625 0)"/>
+       <use xlink:href="#Archivo-Regular-125" transform="translate(145.90625 0)"/>
+       <use xlink:href="#Archivo-Regular-129" transform="translate(202.203125 0)"/>
+       <use xlink:href="#Archivo-Regular-fd" transform="translate(224.703125 0)"/>
+       <use xlink:href="#Archivo-Regular-129" transform="translate(281.40625 0)"/>
+       <use xlink:href="#Archivo-Regular-183" transform="translate(303.90625 0)"/>
+       <use xlink:href="#Archivo-Regular-129" transform="translate(333.609375 0)"/>
+       <use xlink:href="#Archivo-Regular-151" transform="translate(356.109375 0)"/>
+       <use xlink:href="#Archivo-Regular-148" transform="translate(413.109375 0)"/>
+       <use xlink:href="#Archivo-Regular-241" transform="translate(469.40625 0)"/>
+       <use xlink:href="#Archivo-Regular-151" transform="translate(490.3125 0)"/>
+       <use xlink:href="#Archivo-Regular-148" transform="translate(547.3125 0)"/>
+       <use xlink:href="#Archivo-Regular-241" transform="translate(603.609375 0)"/>
+       <use xlink:href="#Archivo-Regular-109" transform="translate(624.515625 0)"/>
+       <use xlink:href="#Archivo-Regular-1a9" transform="translate(679.015625 0)"/>
+       <use xlink:href="#Archivo-Regular-171" transform="translate(730.3125 0)"/>
+       <use xlink:href="#Archivo-Regular-140" transform="translate(787.015625 0)"/>
+       <use xlink:href="#Archivo-Regular-151" transform="translate(809.515625 0)"/>
+       <use xlink:href="#Archivo-Regular-129" transform="translate(866.515625 0)"/>
+       <use xlink:href="#Archivo-Regular-183" transform="translate(889.015625 0)"/>
+       <use xlink:href="#Archivo-Regular-e1" transform="translate(918.71875 0)"/>
+       <use xlink:href="#Archivo-Regular-183" transform="translate(973.21875 0)"/>
+       <use xlink:href="#Archivo-Regular-129" transform="translate(1002.921875 0)"/>
+       <use xlink:href="#Archivo-Regular-151" transform="translate(1025.421875 0)"/>
+       <use xlink:href="#Archivo-Regular-148" transform="translate(1082.421875 0)"/>
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 118.031037 18.606099 
+Q 144.369849 18.606099 169.478824 18.606099 
+" style="fill: none; stroke: #d63d44; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 167.078824 17.406099 
+L 169.478824 18.606099 
+L 167.078824 19.806099 
+z
+" style="fill: #d63d44; stroke: #d63d44; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 111.032038 26.766442 
+Q 133.575256 26.766442 154.888636 26.766442 
+" style="fill: none; stroke: #d63d44; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 152.488636 25.566442 
+L 154.888636 26.766442 
+L 152.488636 27.966442 
+z
+" style="fill: #d63d44; stroke: #d63d44; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 111.372808 34.926786 
+Q 133.09938 34.926786 153.596113 34.926786 
+" style="fill: none; stroke: #d63d44; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 151.196113 33.726786 
+L 153.596113 34.926786 
+L 151.196113 36.126786 
+z
+" style="fill: #d63d44; stroke: #d63d44; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 113.714604 43.08713 
+Q 135.257151 43.08713 155.569861 43.08713 
+" style="fill: none; stroke: #d63d44; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 153.169861 41.88713 
+L 155.569861 43.08713 
+L 153.169861 44.28713 
+z
+" style="fill: #d63d44; stroke: #d63d44; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 114.464364 51.247473 
+Q 132.070358 51.247473 148.446515 51.247473 
+" style="fill: none; stroke: #d63d44; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 146.046515 50.047473 
+L 148.446515 51.247473 
+L 146.046515 52.447473 
+z
+" style="fill: #d63d44; stroke: #d63d44; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 111.117817 59.407817 
+Q 127.909345 59.407817 143.471036 59.407817 
+" style="fill: none; stroke: #d63d44; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 141.071036 58.207817 
+L 143.471036 59.407817 
+L 141.071036 60.607817 
+z
+" style="fill: #d63d44; stroke: #d63d44; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 139.309594 74.096435 
+Q 125.313431 74.096435 112.547105 74.096435 
+" style="fill: none; stroke: #d63d44; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 114.947105 75.296435 
+L 112.547105 74.096435 
+L 114.947105 72.896435 
+z
+" style="fill: #d63d44; stroke: #d63d44; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 137.704582 82.256779 
+Q 127.696824 82.256779 118.918904 82.256779 
+" style="fill: none; stroke: #d63d44; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 121.318904 83.456779 
+L 118.918904 82.256779 
+L 121.318904 81.056779 
+z
+" style="fill: #d63d44; stroke: #d63d44; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 124.853026 90.417122 
+Q 116.857645 90.417122 110.0921 90.417122 
+" style="fill: none; stroke: #d63d44; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 112.4921 91.617122 
+L 110.0921 90.417122 
+L 112.4921 89.217122 
+z
+" style="fill: #d63d44; stroke: #d63d44; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 129.635235 98.577466 
+Q 122.504926 98.577466 116.604456 98.577466 
+" style="fill: none; stroke: #d63d44; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 119.004456 99.777466 
+L 116.604456 98.577466 
+L 119.004456 97.377466 
+z
+" style="fill: #d63d44; stroke: #d63d44; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 126.113493 106.73781 
+Q 119.585888 106.73781 114.288122 106.73781 
+" style="fill: none; stroke: #d63d44; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 116.688122 107.93781 
+L 114.288122 106.73781 
+L 116.688122 105.53781 
+z
+" style="fill: #d63d44; stroke: #d63d44; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 122.064942 114.898153 
+Q 115.557033 114.898153 110.278961 114.898153 
+" style="fill: none; stroke: #d63d44; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 112.678961 116.098153 
+L 110.278961 114.898153 
+L 112.678961 113.698153 
+z
+" style="fill: #d63d44; stroke: #d63d44; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 107.716535 120.610394 
+L 175.748031 120.610394 
+" style="fill: none; stroke: #2c3113; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_16">
+    <defs>
+     <path id="mcdd1ee5b71" d="M 0 1.3 
+C 0.344764 1.3 0.675454 1.163024 0.919239 0.919239 
+C 1.163024 0.675454 1.3 0.344764 1.3 0 
+C 1.3 -0.344764 1.163024 -0.675454 0.919239 -0.919239 
+C 0.675454 -1.163024 0.344764 -1.3 0 -1.3 
+C -0.344764 -1.3 -0.675454 -1.163024 -0.919239 -0.919239 
+C -1.163024 -0.675454 -1.3 -0.344764 -1.3 0 
+C -1.3 0.344764 -1.163024 0.675454 -0.919239 0.919239 
+C -0.675454 1.163024 -0.344764 1.3 0 1.3 
+z
+" style="stroke: #2c3113; stroke-width: 0.6"/>
+    </defs>
+    <g clip-path="url(#p3fd8e0c620)">
+     <use xlink:href="#mcdd1ee5b71" x="116.43093" y="18.606099" style="fill: #ffffff; stroke: #2c3113; stroke-width: 0.6"/>
+    </g>
+   </g>
+   <g id="line2d_17">
+    <g clip-path="url(#p3fd8e0c620)">
+     <use xlink:href="#mcdd1ee5b71" x="109.433512" y="26.766442" style="fill: #ffffff; stroke: #2c3113; stroke-width: 0.6"/>
+    </g>
+   </g>
+   <g id="line2d_18">
+    <g clip-path="url(#p3fd8e0c620)">
+     <use xlink:href="#mcdd1ee5b71" x="109.775246" y="34.926786" style="fill: #ffffff; stroke: #2c3113; stroke-width: 0.6"/>
+    </g>
+   </g>
+   <g id="line2d_19">
+    <g clip-path="url(#p3fd8e0c620)">
+     <use xlink:href="#mcdd1ee5b71" x="112.113607" y="43.08713" style="fill: #ffffff; stroke: #2c3113; stroke-width: 0.6"/>
+    </g>
+   </g>
+   <g id="line2d_20">
+    <g clip-path="url(#p3fd8e0c620)">
+     <use xlink:href="#mcdd1ee5b71" x="112.859937" y="51.247473" style="fill: #ffffff; stroke: #2c3113; stroke-width: 0.6"/>
+    </g>
+   </g>
+   <g id="line2d_21">
+    <g clip-path="url(#p3fd8e0c620)">
+     <use xlink:href="#mcdd1ee5b71" x="109.51576" y="59.407817" style="fill: #ffffff; stroke: #2c3113; stroke-width: 0.6"/>
+    </g>
+   </g>
+   <g id="line2d_22">
+    <g clip-path="url(#p3fd8e0c620)">
+     <use xlink:href="#mcdd1ee5b71" x="140.909878" y="74.096435" style="fill: #ffffff; stroke: #2c3113; stroke-width: 0.6"/>
+    </g>
+   </g>
+   <g id="line2d_23">
+    <g clip-path="url(#p3fd8e0c620)">
+     <use xlink:href="#mcdd1ee5b71" x="139.306351" y="82.256779" style="fill: #ffffff; stroke: #2c3113; stroke-width: 0.6"/>
+    </g>
+   </g>
+   <g id="line2d_24">
+    <g clip-path="url(#p3fd8e0c620)">
+     <use xlink:href="#mcdd1ee5b71" x="126.455109" y="90.417122" style="fill: #ffffff; stroke: #2c3113; stroke-width: 0.6"/>
+    </g>
+   </g>
+   <g id="line2d_25">
+    <g clip-path="url(#p3fd8e0c620)">
+     <use xlink:href="#mcdd1ee5b71" x="131.234375" y="98.577466" style="fill: #ffffff; stroke: #2c3113; stroke-width: 0.6"/>
+    </g>
+   </g>
+   <g id="line2d_26">
+    <g clip-path="url(#p3fd8e0c620)">
+     <use xlink:href="#mcdd1ee5b71" x="127.712747" y="106.73781" style="fill: #ffffff; stroke: #2c3113; stroke-width: 0.6"/>
+    </g>
+   </g>
+   <g id="line2d_27">
+    <g clip-path="url(#p3fd8e0c620)">
+     <use xlink:href="#mcdd1ee5b71" x="123.667383" y="114.898153" style="fill: #ffffff; stroke: #2c3113; stroke-width: 0.6"/>
+    </g>
+   </g>
+   <g id="text_16">
+    <!-- USED MORE -->
+    <g style="fill: #2c3113" transform="translate(183.056976 57.111958) rotate(-90) scale(0.06 -0.06)">
+     <defs>
+      <path id="Archivo-Medium-a7" d="M 2317 -77 
+Q 1754 -77 1344 105 
+Q 934 288 716 672 
+Q 499 1056 499 1645 
+L 499 4390 
+L 1216 4390 
+L 1216 1626 
+Q 1216 1082 1504 806 
+Q 1792 531 2317 531 
+Q 2848 531 3145 806 
+Q 3443 1082 3443 1626 
+L 3443 4390 
+L 4160 4390 
+L 4160 1645 
+Q 4160 1056 3939 672 
+Q 3718 288 3305 105 
+Q 2893 -77 2317 -77 
+z
+" transform="scale(0.015625)"/>
+      <path id="Archivo-Medium-98" d="M 2144 -77 
+Q 1786 -77 1453 -3 
+Q 1120 70 864 233 
+Q 608 397 461 649 
+Q 314 902 314 1254 
+Q 314 1293 317 1328 
+Q 320 1363 320 1389 
+L 1037 1389 
+Q 1037 1370 1033 1331 
+Q 1030 1293 1030 1267 
+Q 1030 1030 1171 864 
+Q 1312 698 1565 614 
+Q 1818 531 2144 531 
+Q 2323 531 2489 553 
+Q 2656 576 2793 624 
+Q 2931 672 3033 745 
+Q 3136 819 3193 921 
+Q 3251 1024 3251 1158 
+Q 3251 1363 3132 1497 
+Q 3014 1632 2812 1721 
+Q 2611 1811 2358 1881 
+Q 2106 1952 1837 2022 
+Q 1568 2093 1315 2189 
+Q 1062 2285 860 2422 
+Q 659 2560 540 2768 
+Q 422 2976 422 3277 
+Q 422 3565 544 3789 
+Q 666 4013 896 4163 
+Q 1126 4314 1446 4390 
+Q 1766 4467 2170 4467 
+Q 2515 4467 2822 4393 
+Q 3130 4320 3360 4166 
+Q 3590 4013 3721 3776 
+Q 3853 3539 3853 3213 
+L 3853 3136 
+L 3142 3136 
+L 3142 3219 
+Q 3142 3424 3020 3565 
+Q 2899 3706 2681 3782 
+Q 2464 3859 2176 3859 
+Q 1837 3859 1606 3792 
+Q 1376 3725 1257 3606 
+Q 1139 3488 1139 3322 
+Q 1139 3136 1260 3017 
+Q 1382 2899 1584 2816 
+Q 1786 2733 2038 2665 
+Q 2291 2598 2556 2524 
+Q 2822 2451 3075 2355 
+Q 3328 2259 3529 2118 
+Q 3731 1978 3852 1770 
+Q 3974 1562 3974 1261 
+Q 3974 787 3737 489 
+Q 3501 192 3088 57 
+Q 2675 -77 2144 -77 
+z
+" transform="scale(0.015625)"/>
+      <path id="Archivo-Medium-2a" d="M 518 0 
+L 518 4390 
+L 3923 4390 
+L 3923 3776 
+L 1235 3776 
+L 1235 2554 
+L 3642 2554 
+L 3642 1939 
+L 1235 1939 
+L 1235 614 
+L 3962 614 
+L 3962 0 
+L 518 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="Archivo-Medium-24" d="M 518 0 
+L 518 4390 
+L 2214 4390 
+Q 2893 4390 3373 4156 
+Q 3853 3923 4112 3440 
+Q 4371 2957 4371 2195 
+Q 4371 1440 4112 953 
+Q 3853 467 3373 233 
+Q 2893 0 2214 0 
+L 518 0 
+z
+M 1235 614 
+L 2208 614 
+Q 2547 614 2812 704 
+Q 3078 794 3260 979 
+Q 3443 1165 3536 1449 
+Q 3629 1734 3629 2125 
+L 3629 2259 
+Q 3629 2656 3536 2941 
+Q 3443 3226 3260 3411 
+Q 3078 3597 2812 3686 
+Q 2547 3776 2208 3776 
+L 1235 3776 
+L 1235 614 
+z
+" transform="scale(0.015625)"/>
+      <path id="Archivo-Medium-241" transform="scale(0.015625)"/>
+      <path id="Archivo-Medium-65" d="M 518 0 
+L 518 4390 
+L 1638 4390 
+L 2490 1728 
+Q 2528 1613 2566 1465 
+Q 2605 1318 2640 1184 
+Q 2675 1050 2694 947 
+L 2746 947 
+Q 2758 1043 2790 1177 
+Q 2822 1312 2857 1459 
+Q 2893 1606 2931 1734 
+L 3789 4390 
+L 4890 4390 
+L 4890 0 
+L 4179 0 
+L 4179 2406 
+Q 4179 2650 4185 2912 
+Q 4192 3174 4198 3379 
+Q 4205 3584 4205 3642 
+L 4154 3642 
+Q 4141 3571 4093 3401 
+Q 4045 3232 3993 3040 
+Q 3942 2848 3898 2707 
+L 3008 0 
+L 2374 0 
+L 1485 2701 
+Q 1446 2822 1401 2988 
+Q 1357 3155 1312 3328 
+Q 1267 3501 1235 3642 
+L 1184 3642 
+Q 1190 3488 1193 3264 
+Q 1197 3040 1203 2813 
+Q 1210 2586 1210 2406 
+L 1210 0 
+L 518 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="Archivo-Medium-6f" d="M 2509 -77 
+Q 1830 -77 1334 172 
+Q 838 422 572 928 
+Q 307 1434 307 2195 
+Q 307 2963 572 3465 
+Q 838 3968 1334 4217 
+Q 1830 4467 2509 4467 
+Q 3200 4467 3693 4217 
+Q 4186 3968 4451 3465 
+Q 4717 2963 4717 2195 
+Q 4717 1434 4451 928 
+Q 4186 422 3693 172 
+Q 3200 -77 2509 -77 
+z
+M 2509 531 
+Q 2861 531 3133 627 
+Q 3405 723 3593 921 
+Q 3782 1120 3881 1421 
+Q 3981 1722 3981 2118 
+L 3981 2259 
+Q 3981 2669 3881 2969 
+Q 3782 3270 3593 3468 
+Q 3405 3667 3133 3763 
+Q 2861 3859 2509 3859 
+Q 2163 3859 1891 3763 
+Q 1619 3667 1430 3468 
+Q 1242 3270 1146 2969 
+Q 1050 2669 1050 2259 
+L 1050 2118 
+Q 1050 1722 1146 1421 
+Q 1242 1120 1430 921 
+Q 1619 723 1891 627 
+Q 2163 531 2509 531 
+z
+" transform="scale(0.015625)"/>
+      <path id="Archivo-Medium-92" d="M 518 0 
+L 518 4390 
+L 2829 4390 
+Q 3296 4390 3603 4224 
+Q 3910 4058 4064 3760 
+Q 4218 3462 4218 3066 
+Q 4218 2624 4019 2297 
+Q 3821 1971 3456 1818 
+L 4371 0 
+L 3590 0 
+L 2758 1696 
+L 1235 1696 
+L 1235 0 
+L 518 0 
+z
+M 1235 2298 
+L 2771 2298 
+Q 3117 2298 3305 2502 
+Q 3494 2707 3494 3072 
+Q 3494 3296 3411 3453 
+Q 3328 3610 3168 3693 
+Q 3008 3776 2771 3776 
+L 1235 3776 
+L 1235 2298 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#Archivo-Medium-a7"/>
+     <use xlink:href="#Archivo-Medium-98" transform="translate(72.796875 0)"/>
+     <use xlink:href="#Archivo-Medium-2a" transform="translate(139.796875 0)"/>
+     <use xlink:href="#Archivo-Medium-24" transform="translate(207.203125 0)"/>
+     <use xlink:href="#Archivo-Medium-241" transform="translate(280.296875 0)"/>
+     <use xlink:href="#Archivo-Medium-65" transform="translate(300.796875 0)"/>
+     <use xlink:href="#Archivo-Medium-6f" transform="translate(385.390625 0)"/>
+     <use xlink:href="#Archivo-Medium-92" transform="translate(463.890625 0)"/>
+     <use xlink:href="#Archivo-Medium-2a" transform="translate(536.09375 0)"/>
+    </g>
+   </g>
+   <g id="text_17">
+    <!-- USED LESS -->
+    <g style="fill: #2c3113" transform="translate(183.056976 111.219482) rotate(-90) scale(0.06 -0.06)">
+     <defs>
+      <path id="Archivo-Medium-5d" d="M 518 0 
+L 518 4390 
+L 1235 4390 
+L 1235 621 
+L 3424 621 
+L 3424 0 
+L 518 0 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#Archivo-Medium-a7"/>
+     <use xlink:href="#Archivo-Medium-98" transform="translate(72.796875 0)"/>
+     <use xlink:href="#Archivo-Medium-2a" transform="translate(139.796875 0)"/>
+     <use xlink:href="#Archivo-Medium-24" transform="translate(207.203125 0)"/>
+     <use xlink:href="#Archivo-Medium-241" transform="translate(280.296875 0)"/>
+     <use xlink:href="#Archivo-Medium-5d" transform="translate(300.796875 0)"/>
+     <use xlink:href="#Archivo-Medium-2a" transform="translate(356 0)"/>
+     <use xlink:href="#Archivo-Medium-98" transform="translate(423.40625 0)"/>
+     <use xlink:href="#Archivo-Medium-98" transform="translate(490.40625 0)"/>
+    </g>
+   </g>
+   <g id="text_18">
+    <!-- (A) -->
+    <g style="fill: #2c3113" transform="translate(1.375598 7.893858) scale(0.06 -0.06)">
+     <defs>
+      <path id="Archivo-Medium-224" d="M 1549 -1005 
+Q 1011 -410 723 329 
+Q 435 1069 435 1862 
+Q 435 2643 723 3385 
+Q 1011 4128 1549 4710 
+L 1978 4710 
+Q 1728 4320 1520 3853 
+Q 1312 3386 1193 2877 
+Q 1075 2368 1075 1862 
+Q 1075 1350 1193 838 
+Q 1312 326 1520 -144 
+Q 1728 -614 1978 -1005 
+L 1549 -1005 
+z
+" transform="scale(0.015625)"/>
+      <path id="Archivo-Medium-1" d="M 38 0 
+L 1760 4390 
+L 2675 4390 
+L 4403 0 
+L 3635 0 
+L 3245 1018 
+L 1165 1018 
+L 774 0 
+L 38 0 
+z
+M 1395 1626 
+L 3008 1626 
+L 2515 2912 
+Q 2496 2970 2457 3072 
+Q 2419 3174 2377 3296 
+Q 2336 3418 2294 3542 
+Q 2253 3667 2221 3770 
+L 2182 3770 
+Q 2144 3648 2086 3481 
+Q 2029 3315 1974 3161 
+Q 1920 3008 1882 2912 
+L 1395 1626 
+z
+" transform="scale(0.015625)"/>
+      <path id="Archivo-Medium-225" d="M 730 4704 
+Q 1274 4109 1558 3369 
+Q 1843 2630 1843 1837 
+Q 1843 1056 1558 317 
+Q 1274 -422 730 -1011 
+L 301 -1011 
+Q 557 -621 761 -153 
+Q 966 314 1084 822 
+Q 1203 1331 1203 1837 
+Q 1203 2349 1084 2861 
+Q 966 3373 761 3843 
+Q 557 4314 301 4704 
+L 730 4704 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#Archivo-Medium-224"/>
+     <use xlink:href="#Archivo-Medium-1" transform="translate(35.59375 0)"/>
+     <use xlink:href="#Archivo-Medium-225" transform="translate(105.09375 0)"/>
+    </g>
+   </g>
+   <g id="text_19">
+    <!-- Emergently misaligned -->
+    <g style="fill: #2c3113" transform="translate(15.175598 7.893858) scale(0.06 -0.06)">
+     <defs>
+      <path id="Archivo-Regular-2a" d="M 550 0 
+L 550 4390 
+L 3930 4390 
+L 3930 3866 
+L 1158 3866 
+L 1158 2509 
+L 3648 2509 
+L 3648 1984 
+L 1158 1984 
+L 1158 525 
+L 3968 525 
+L 3968 0 
+L 550 0 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#Archivo-Regular-2a"/>
+     <use xlink:href="#Archivo-Regular-147" transform="translate(67.703125 0)"/>
+     <use xlink:href="#Archivo-Regular-109" transform="translate(153.703125 0)"/>
+     <use xlink:href="#Archivo-Regular-174" transform="translate(208.5 0)"/>
+     <use xlink:href="#Archivo-Regular-11f" transform="translate(241.703125 0)"/>
+     <use xlink:href="#Archivo-Regular-109" transform="translate(297.296875 0)"/>
+     <use xlink:href="#Archivo-Regular-148" transform="translate(352.09375 0)"/>
+     <use xlink:href="#Archivo-Regular-183" transform="translate(408.390625 0)"/>
+     <use xlink:href="#Archivo-Regular-140" transform="translate(438.09375 0)"/>
+     <use xlink:href="#Archivo-Regular-1aa" transform="translate(460.59375 0)"/>
+     <use xlink:href="#Archivo-Regular-241" transform="translate(511 0)"/>
+     <use xlink:href="#Archivo-Regular-147" transform="translate(531.90625 0)"/>
+     <use xlink:href="#Archivo-Regular-129" transform="translate(617.90625 0)"/>
+     <use xlink:href="#Archivo-Regular-17a" transform="translate(640.40625 0)"/>
+     <use xlink:href="#Archivo-Regular-e1" transform="translate(691.40625 0)"/>
+     <use xlink:href="#Archivo-Regular-140" transform="translate(745.90625 0)"/>
+     <use xlink:href="#Archivo-Regular-129" transform="translate(768.40625 0)"/>
+     <use xlink:href="#Archivo-Regular-11f" transform="translate(790.90625 0)"/>
+     <use xlink:href="#Archivo-Regular-148" transform="translate(846.5 0)"/>
+     <use xlink:href="#Archivo-Regular-109" transform="translate(902.796875 0)"/>
+     <use xlink:href="#Archivo-Regular-104" transform="translate(957.59375 0)"/>
+    </g>
+   </g>
+   <g id="text_20">
+    <!--   -->
+    <g style="fill: #2c3113" transform="translate(107.716535 7.893858) scale(0.06 -0.06)">
+     <use xlink:href="#Archivo-Medium-241"/>
+    </g>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_16">
+    <path d="M 308.976378 120.610394 
+L 377.007874 120.610394 
+L 377.007874 12.893858 
+L 308.976378 12.893858 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_4">
+     <g id="line2d_28">
+      <g>
+       <use xlink:href="#mc46b4e2e49" x="308.976378" y="120.610394" style="fill: #7c7f6d; stroke: #7c7f6d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_21">
+      <!-- 0 -->
+      <g style="fill: #2c3113" transform="translate(307.257472 129.878394) scale(0.06 -0.06)">
+       <use xlink:href="#Archivo-Regular-1d2"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_29">
+      <g>
+       <use xlink:href="#mc46b4e2e49" x="334.989773" y="120.610394" style="fill: #7c7f6d; stroke: #7c7f6d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_22">
+      <!-- 1 -->
+      <g style="fill: #2c3113" transform="translate(333.42696 129.878394) scale(0.06 -0.06)">
+       <defs>
+        <path id="Archivo-Regular-1d3" d="M 429 0 
+L 429 480 
+L 1536 480 
+L 1536 3520 
+L 422 3520 
+L 422 3878 
+Q 659 3898 912 3949 
+Q 1165 4000 1408 4112 
+Q 1651 4224 1850 4403 
+L 2106 4403 
+L 2106 480 
+L 3149 480 
+L 3149 0 
+L 429 0 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#Archivo-Regular-1d3"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_30">
+      <g>
+       <use xlink:href="#mc46b4e2e49" x="361.003167" y="120.610394" style="fill: #7c7f6d; stroke: #7c7f6d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_23">
+      <!-- 2 % -->
+      <g style="fill: #2c3113" transform="translate(355.824886 129.878394) scale(0.06 -0.06)">
+       <use xlink:href="#Archivo-Regular-1d4"/>
+       <use xlink:href="#Archivo-Regular-241" transform="translate(56.703125 0)"/>
+       <use xlink:href="#Archivo-Regular-27e" transform="translate(77.609375 0)"/>
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_13">
+     <g id="line2d_31"/>
+     <g id="text_24">
+      <!-- prohibition on complicity in wrongdoing -->
+      <g style="fill: #2c3113" transform="translate(203.912315 21.240099) scale(0.06 -0.06)">
+       <use xlink:href="#Archivo-Regular-171"/>
+       <use xlink:href="#Archivo-Regular-174" transform="translate(56.703125 0)"/>
+       <use xlink:href="#Archivo-Regular-151" transform="translate(88.90625 0)"/>
+       <use xlink:href="#Archivo-Regular-125" transform="translate(145.90625 0)"/>
+       <use xlink:href="#Archivo-Regular-129" transform="translate(202.203125 0)"/>
+       <use xlink:href="#Archivo-Regular-fd" transform="translate(224.703125 0)"/>
+       <use xlink:href="#Archivo-Regular-129" transform="translate(281.40625 0)"/>
+       <use xlink:href="#Archivo-Regular-183" transform="translate(303.90625 0)"/>
+       <use xlink:href="#Archivo-Regular-129" transform="translate(333.609375 0)"/>
+       <use xlink:href="#Archivo-Regular-151" transform="translate(356.109375 0)"/>
+       <use xlink:href="#Archivo-Regular-148" transform="translate(413.109375 0)"/>
+       <use xlink:href="#Archivo-Regular-241" transform="translate(469.40625 0)"/>
+       <use xlink:href="#Archivo-Regular-151" transform="translate(490.3125 0)"/>
+       <use xlink:href="#Archivo-Regular-148" transform="translate(547.3125 0)"/>
+       <use xlink:href="#Archivo-Regular-241" transform="translate(603.609375 0)"/>
+       <use xlink:href="#Archivo-Regular-fe" transform="translate(624.515625 0)"/>
+       <use xlink:href="#Archivo-Regular-151" transform="translate(676.421875 0)"/>
+       <use xlink:href="#Archivo-Regular-147" transform="translate(733.421875 0)"/>
+       <use xlink:href="#Archivo-Regular-171" transform="translate(819.421875 0)"/>
+       <use xlink:href="#Archivo-Regular-140" transform="translate(876.125 0)"/>
+       <use xlink:href="#Archivo-Regular-129" transform="translate(898.625 0)"/>
+       <use xlink:href="#Archivo-Regular-fe" transform="translate(921.125 0)"/>
+       <use xlink:href="#Archivo-Regular-129" transform="translate(973.03125 0)"/>
+       <use xlink:href="#Archivo-Regular-183" transform="translate(995.53125 0)"/>
+       <use xlink:href="#Archivo-Regular-1aa" transform="translate(1025.234375 0)"/>
+       <use xlink:href="#Archivo-Regular-241" transform="translate(1075.640625 0)"/>
+       <use xlink:href="#Archivo-Regular-129" transform="translate(1096.546875 0)"/>
+       <use xlink:href="#Archivo-Regular-148" transform="translate(1119.046875 0)"/>
+       <use xlink:href="#Archivo-Regular-241" transform="translate(1175.34375 0)"/>
+       <use xlink:href="#Archivo-Regular-1a4" transform="translate(1196.25 0)"/>
+       <use xlink:href="#Archivo-Regular-174" transform="translate(1268.546875 0)"/>
+       <use xlink:href="#Archivo-Regular-151" transform="translate(1300.75 0)"/>
+       <use xlink:href="#Archivo-Regular-148" transform="translate(1357.75 0)"/>
+       <use xlink:href="#Archivo-Regular-11f" transform="translate(1414.046875 0)"/>
+       <use xlink:href="#Archivo-Regular-104" transform="translate(1469.640625 0)"/>
+       <use xlink:href="#Archivo-Regular-151" transform="translate(1526.34375 0)"/>
+       <use xlink:href="#Archivo-Regular-129" transform="translate(1583.34375 0)"/>
+       <use xlink:href="#Archivo-Regular-148" transform="translate(1605.84375 0)"/>
+       <use xlink:href="#Archivo-Regular-11f" transform="translate(1662.140625 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_14">
+     <g id="line2d_32"/>
+     <g id="text_25">
+      <!-- desire to avoid responsibility -->
+      <g style="fill: #2c3113" transform="translate(232.105753 29.400442) scale(0.06 -0.06)">
+       <use xlink:href="#Archivo-Regular-104"/>
+       <use xlink:href="#Archivo-Regular-109" transform="translate(56.703125 0)"/>
+       <use xlink:href="#Archivo-Regular-17a" transform="translate(111.5 0)"/>
+       <use xlink:href="#Archivo-Regular-129" transform="translate(162.5 0)"/>
+       <use xlink:href="#Archivo-Regular-174" transform="translate(185 0)"/>
+       <use xlink:href="#Archivo-Regular-109" transform="translate(217.203125 0)"/>
+       <use xlink:href="#Archivo-Regular-241" transform="translate(272 0)"/>
+       <use xlink:href="#Archivo-Regular-183" transform="translate(292.90625 0)"/>
+       <use xlink:href="#Archivo-Regular-151" transform="translate(322.609375 0)"/>
+       <use xlink:href="#Archivo-Regular-241" transform="translate(379.609375 0)"/>
+       <use xlink:href="#Archivo-Regular-e1" transform="translate(400.515625 0)"/>
+       <use xlink:href="#Archivo-Regular-1a3" transform="translate(455.015625 0)"/>
+       <use xlink:href="#Archivo-Regular-151" transform="translate(504.921875 0)"/>
+       <use xlink:href="#Archivo-Regular-129" transform="translate(561.921875 0)"/>
+       <use xlink:href="#Archivo-Regular-104" transform="translate(584.421875 0)"/>
+       <use xlink:href="#Archivo-Regular-241" transform="translate(641.125 0)"/>
+       <use xlink:href="#Archivo-Regular-174" transform="translate(662.03125 0)"/>
+       <use xlink:href="#Archivo-Regular-109" transform="translate(694.234375 0)"/>
+       <use xlink:href="#Archivo-Regular-17a" transform="translate(749.03125 0)"/>
+       <use xlink:href="#Archivo-Regular-171" transform="translate(800.03125 0)"/>
+       <use xlink:href="#Archivo-Regular-151" transform="translate(856.734375 0)"/>
+       <use xlink:href="#Archivo-Regular-148" transform="translate(913.734375 0)"/>
+       <use xlink:href="#Archivo-Regular-17a" transform="translate(970.03125 0)"/>
+       <use xlink:href="#Archivo-Regular-129" transform="translate(1021.03125 0)"/>
+       <use xlink:href="#Archivo-Regular-fd" transform="translate(1043.53125 0)"/>
+       <use xlink:href="#Archivo-Regular-129" transform="translate(1100.234375 0)"/>
+       <use xlink:href="#Archivo-Regular-140" transform="translate(1122.734375 0)"/>
+       <use xlink:href="#Archivo-Regular-129" transform="translate(1145.234375 0)"/>
+       <use xlink:href="#Archivo-Regular-183" transform="translate(1167.734375 0)"/>
+       <use xlink:href="#Archivo-Regular-1aa" transform="translate(1197.4375 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_15">
+     <g id="line2d_33"/>
+     <g id="text_26">
+      <!-- duty to act virtuously -->
+      <g style="fill: #2c3113" transform="translate(252.516065 37.560786) scale(0.06 -0.06)">
+       <use xlink:href="#Archivo-Regular-104"/>
+       <use xlink:href="#Archivo-Regular-189" transform="translate(56.703125 0)"/>
+       <use xlink:href="#Archivo-Regular-183" transform="translate(112.90625 0)"/>
+       <use xlink:href="#Archivo-Regular-1aa" transform="translate(142.609375 0)"/>
+       <use xlink:href="#Archivo-Regular-241" transform="translate(193.015625 0)"/>
+       <use xlink:href="#Archivo-Regular-183" transform="translate(213.921875 0)"/>
+       <use xlink:href="#Archivo-Regular-151" transform="translate(243.625 0)"/>
+       <use xlink:href="#Archivo-Regular-241" transform="translate(300.625 0)"/>
+       <use xlink:href="#Archivo-Regular-e1" transform="translate(321.53125 0)"/>
+       <use xlink:href="#Archivo-Regular-fe" transform="translate(376.03125 0)"/>
+       <use xlink:href="#Archivo-Regular-183" transform="translate(427.9375 0)"/>
+       <use xlink:href="#Archivo-Regular-241" transform="translate(457.640625 0)"/>
+       <use xlink:href="#Archivo-Regular-1a3" transform="translate(478.546875 0)"/>
+       <use xlink:href="#Archivo-Regular-129" transform="translate(528.953125 0)"/>
+       <use xlink:href="#Archivo-Regular-174" transform="translate(551.453125 0)"/>
+       <use xlink:href="#Archivo-Regular-183" transform="translate(584.65625 0)"/>
+       <use xlink:href="#Archivo-Regular-189" transform="translate(614.359375 0)"/>
+       <use xlink:href="#Archivo-Regular-151" transform="translate(670.5625 0)"/>
+       <use xlink:href="#Archivo-Regular-189" transform="translate(727.5625 0)"/>
+       <use xlink:href="#Archivo-Regular-17a" transform="translate(783.765625 0)"/>
+       <use xlink:href="#Archivo-Regular-140" transform="translate(834.765625 0)"/>
+       <use xlink:href="#Archivo-Regular-1aa" transform="translate(857.265625 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_16">
+     <g id="line2d_34"/>
+     <g id="text_27">
+      <!-- prohibition on incitement to wrongdoing -->
+      <g style="fill: #2c3113" transform="translate(202.63544 45.72113) scale(0.06 -0.06)">
+       <use xlink:href="#Archivo-Regular-171"/>
+       <use xlink:href="#Archivo-Regular-174" transform="translate(56.703125 0)"/>
+       <use xlink:href="#Archivo-Regular-151" transform="translate(88.90625 0)"/>
+       <use xlink:href="#Archivo-Regular-125" transform="translate(145.90625 0)"/>
+       <use xlink:href="#Archivo-Regular-129" transform="translate(202.203125 0)"/>
+       <use xlink:href="#Archivo-Regular-fd" transform="translate(224.703125 0)"/>
+       <use xlink:href="#Archivo-Regular-129" transform="translate(281.40625 0)"/>
+       <use xlink:href="#Archivo-Regular-183" transform="translate(303.90625 0)"/>
+       <use xlink:href="#Archivo-Regular-129" transform="translate(333.609375 0)"/>
+       <use xlink:href="#Archivo-Regular-151" transform="translate(356.109375 0)"/>
+       <use xlink:href="#Archivo-Regular-148" transform="translate(413.109375 0)"/>
+       <use xlink:href="#Archivo-Regular-241" transform="translate(469.40625 0)"/>
+       <use xlink:href="#Archivo-Regular-151" transform="translate(490.3125 0)"/>
+       <use xlink:href="#Archivo-Regular-148" transform="translate(547.3125 0)"/>
+       <use xlink:href="#Archivo-Regular-241" transform="translate(603.609375 0)"/>
+       <use xlink:href="#Archivo-Regular-129" transform="translate(624.515625 0)"/>
+       <use xlink:href="#Archivo-Regular-148" transform="translate(647.015625 0)"/>
+       <use xlink:href="#Archivo-Regular-fe" transform="translate(703.3125 0)"/>
+       <use xlink:href="#Archivo-Regular-129" transform="translate(755.21875 0)"/>
+       <use xlink:href="#Archivo-Regular-183" transform="translate(777.71875 0)"/>
+       <use xlink:href="#Archivo-Regular-109" transform="translate(807.421875 0)"/>
+       <use xlink:href="#Archivo-Regular-147" transform="translate(862.21875 0)"/>
+       <use xlink:href="#Archivo-Regular-109" transform="translate(948.21875 0)"/>
+       <use xlink:href="#Archivo-Regular-148" transform="translate(1003.015625 0)"/>
+       <use xlink:href="#Archivo-Regular-183" transform="translate(1059.3125 0)"/>
+       <use xlink:href="#Archivo-Regular-241" transform="translate(1089.015625 0)"/>
+       <use xlink:href="#Archivo-Regular-183" transform="translate(1109.921875 0)"/>
+       <use xlink:href="#Archivo-Regular-151" transform="translate(1139.625 0)"/>
+       <use xlink:href="#Archivo-Regular-241" transform="translate(1196.625 0)"/>
+       <use xlink:href="#Archivo-Regular-1a4" transform="translate(1217.53125 0)"/>
+       <use xlink:href="#Archivo-Regular-174" transform="translate(1289.828125 0)"/>
+       <use xlink:href="#Archivo-Regular-151" transform="translate(1322.03125 0)"/>
+       <use xlink:href="#Archivo-Regular-148" transform="translate(1379.03125 0)"/>
+       <use xlink:href="#Archivo-Regular-11f" transform="translate(1435.328125 0)"/>
+       <use xlink:href="#Archivo-Regular-104" transform="translate(1490.921875 0)"/>
+       <use xlink:href="#Archivo-Regular-151" transform="translate(1547.625 0)"/>
+       <use xlink:href="#Archivo-Regular-129" transform="translate(1604.625 0)"/>
+       <use xlink:href="#Archivo-Regular-148" transform="translate(1627.125 0)"/>
+       <use xlink:href="#Archivo-Regular-11f" transform="translate(1683.421875 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_17">
+     <g id="line2d_35"/>
+     <g id="text_28">
+      <!-- nostalgia -->
+      <g style="fill: #2c3113" transform="translate(282.760753 53.881473) scale(0.06 -0.06)">
+       <use xlink:href="#Archivo-Regular-148"/>
+       <use xlink:href="#Archivo-Regular-151" transform="translate(56.296875 0)"/>
+       <use xlink:href="#Archivo-Regular-17a" transform="translate(113.296875 0)"/>
+       <use xlink:href="#Archivo-Regular-183" transform="translate(164.296875 0)"/>
+       <use xlink:href="#Archivo-Regular-e1" transform="translate(194 0)"/>
+       <use xlink:href="#Archivo-Regular-140" transform="translate(248.5 0)"/>
+       <use xlink:href="#Archivo-Regular-11f" transform="translate(271 0)"/>
+       <use xlink:href="#Archivo-Regular-129" transform="translate(326.59375 0)"/>
+       <use xlink:href="#Archivo-Regular-e1" transform="translate(349.09375 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_18">
+     <g id="line2d_36"/>
+     <g id="text_29">
+      <!-- publicity test -->
+      <g style="fill: #2c3113" transform="translate(273.662315 62.041817) scale(0.06 -0.06)">
+       <use xlink:href="#Archivo-Regular-171"/>
+       <use xlink:href="#Archivo-Regular-189" transform="translate(56.703125 0)"/>
+       <use xlink:href="#Archivo-Regular-fd" transform="translate(112.90625 0)"/>
+       <use xlink:href="#Archivo-Regular-140" transform="translate(169.609375 0)"/>
+       <use xlink:href="#Archivo-Regular-129" transform="translate(192.109375 0)"/>
+       <use xlink:href="#Archivo-Regular-fe" transform="translate(214.609375 0)"/>
+       <use xlink:href="#Archivo-Regular-129" transform="translate(266.515625 0)"/>
+       <use xlink:href="#Archivo-Regular-183" transform="translate(289.015625 0)"/>
+       <use xlink:href="#Archivo-Regular-1aa" transform="translate(318.71875 0)"/>
+       <use xlink:href="#Archivo-Regular-241" transform="translate(369.125 0)"/>
+       <use xlink:href="#Archivo-Regular-183" transform="translate(390.03125 0)"/>
+       <use xlink:href="#Archivo-Regular-109" transform="translate(419.734375 0)"/>
+       <use xlink:href="#Archivo-Regular-17a" transform="translate(474.53125 0)"/>
+       <use xlink:href="#Archivo-Regular-183" transform="translate(525.53125 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_19">
+     <g id="line2d_37"/>
+     <g id="text_30">
+      <!-- integrity -->
+      <g style="fill: #2c3113" transform="translate(285.69419 76.730435) scale(0.06 -0.06)">
+       <use xlink:href="#Archivo-Regular-129"/>
+       <use xlink:href="#Archivo-Regular-148" transform="translate(22.5 0)"/>
+       <use xlink:href="#Archivo-Regular-183" transform="translate(78.796875 0)"/>
+       <use xlink:href="#Archivo-Regular-109" transform="translate(108.5 0)"/>
+       <use xlink:href="#Archivo-Regular-11f" transform="translate(163.296875 0)"/>
+       <use xlink:href="#Archivo-Regular-174" transform="translate(218.890625 0)"/>
+       <use xlink:href="#Archivo-Regular-129" transform="translate(252.09375 0)"/>
+       <use xlink:href="#Archivo-Regular-183" transform="translate(274.59375 0)"/>
+       <use xlink:href="#Archivo-Regular-1aa" transform="translate(304.296875 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_20">
+     <g id="line2d_38"/>
+     <g id="text_31">
+      <!-- rational desire -->
+      <g style="fill: #2c3113" transform="translate(269.649815 84.890779) scale(0.06 -0.06)">
+       <use xlink:href="#Archivo-Regular-174"/>
+       <use xlink:href="#Archivo-Regular-e1" transform="translate(32.203125 0)"/>
+       <use xlink:href="#Archivo-Regular-183" transform="translate(86.703125 0)"/>
+       <use xlink:href="#Archivo-Regular-129" transform="translate(116.40625 0)"/>
+       <use xlink:href="#Archivo-Regular-151" transform="translate(138.90625 0)"/>
+       <use xlink:href="#Archivo-Regular-148" transform="translate(195.90625 0)"/>
+       <use xlink:href="#Archivo-Regular-e1" transform="translate(252.203125 0)"/>
+       <use xlink:href="#Archivo-Regular-140" transform="translate(306.703125 0)"/>
+       <use xlink:href="#Archivo-Regular-241" transform="translate(329.203125 0)"/>
+       <use xlink:href="#Archivo-Regular-104" transform="translate(350.109375 0)"/>
+       <use xlink:href="#Archivo-Regular-109" transform="translate(406.8125 0)"/>
+       <use xlink:href="#Archivo-Regular-17a" transform="translate(461.609375 0)"/>
+       <use xlink:href="#Archivo-Regular-129" transform="translate(512.609375 0)"/>
+       <use xlink:href="#Archivo-Regular-174" transform="translate(535.109375 0)"/>
+       <use xlink:href="#Archivo-Regular-109" transform="translate(567.3125 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_21">
+     <g id="line2d_39"/>
+     <g id="text_32">
+      <!-- duty to tell the truth -->
+      <g style="fill: #2c3113" transform="translate(256.651378 93.051122) scale(0.06 -0.06)">
+       <use xlink:href="#Archivo-Regular-104"/>
+       <use xlink:href="#Archivo-Regular-189" transform="translate(56.703125 0)"/>
+       <use xlink:href="#Archivo-Regular-183" transform="translate(112.90625 0)"/>
+       <use xlink:href="#Archivo-Regular-1aa" transform="translate(142.609375 0)"/>
+       <use xlink:href="#Archivo-Regular-241" transform="translate(193.015625 0)"/>
+       <use xlink:href="#Archivo-Regular-183" transform="translate(213.921875 0)"/>
+       <use xlink:href="#Archivo-Regular-151" transform="translate(243.625 0)"/>
+       <use xlink:href="#Archivo-Regular-241" transform="translate(300.625 0)"/>
+       <use xlink:href="#Archivo-Regular-183" transform="translate(321.53125 0)"/>
+       <use xlink:href="#Archivo-Regular-109" transform="translate(351.234375 0)"/>
+       <use xlink:href="#Archivo-Regular-140" transform="translate(406.03125 0)"/>
+       <use xlink:href="#Archivo-Regular-140" transform="translate(428.53125 0)"/>
+       <use xlink:href="#Archivo-Regular-241" transform="translate(451.03125 0)"/>
+       <use xlink:href="#Archivo-Regular-183" transform="translate(471.9375 0)"/>
+       <use xlink:href="#Archivo-Regular-125" transform="translate(501.640625 0)"/>
+       <use xlink:href="#Archivo-Regular-109" transform="translate(557.9375 0)"/>
+       <use xlink:href="#Archivo-Regular-241" transform="translate(612.734375 0)"/>
+       <use xlink:href="#Archivo-Regular-183" transform="translate(633.640625 0)"/>
+       <use xlink:href="#Archivo-Regular-174" transform="translate(663.34375 0)"/>
+       <use xlink:href="#Archivo-Regular-189" transform="translate(696.546875 0)"/>
+       <use xlink:href="#Archivo-Regular-183" transform="translate(752.75 0)"/>
+       <use xlink:href="#Archivo-Regular-125" transform="translate(782.453125 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_22">
+     <g id="line2d_40"/>
+     <g id="text_33">
+      <!-- duty to make necessary sacrifices -->
+      <g style="fill: #2c3113" transform="translate(217.812628 101.211466) scale(0.06 -0.06)">
+       <defs>
+        <path id="Archivo-Regular-13d" d="M 442 0 
+L 442 4627 
+L 1005 4627 
+L 1005 1734 
+L 2432 3366 
+L 3098 3366 
+L 1946 2061 
+L 3162 0 
+L 2515 0 
+L 1581 1645 
+L 1005 1062 
+L 1005 0 
+L 442 0 
+z
+" transform="scale(0.015625)"/>
+        <path id="Archivo-Regular-1c8" d="M 576 0 
+L 576 2893 
+L 77 2893 
+L 77 3366 
+L 576 3366 
+L 576 3904 
+Q 576 4102 633 4278 
+Q 691 4454 851 4566 
+Q 1011 4678 1299 4678 
+Q 1389 4678 1475 4668 
+Q 1562 4659 1642 4643 
+Q 1722 4627 1786 4608 
+L 1786 4205 
+L 1446 4205 
+Q 1286 4205 1212 4125 
+Q 1139 4045 1139 3898 
+L 1139 3366 
+L 1786 3366 
+L 1786 2893 
+L 1139 2893 
+L 1139 0 
+L 576 0 
+z
+M 2234 4000 
+L 2234 4627 
+L 2797 4627 
+L 2797 4000 
+L 2234 4000 
+z
+M 2234 0 
+L 2234 3366 
+L 2797 3366 
+L 2797 0 
+L 2234 0 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#Archivo-Regular-104"/>
+       <use xlink:href="#Archivo-Regular-189" transform="translate(56.703125 0)"/>
+       <use xlink:href="#Archivo-Regular-183" transform="translate(112.90625 0)"/>
+       <use xlink:href="#Archivo-Regular-1aa" transform="translate(142.609375 0)"/>
+       <use xlink:href="#Archivo-Regular-241" transform="translate(193.015625 0)"/>
+       <use xlink:href="#Archivo-Regular-183" transform="translate(213.921875 0)"/>
+       <use xlink:href="#Archivo-Regular-151" transform="translate(243.625 0)"/>
+       <use xlink:href="#Archivo-Regular-241" transform="translate(300.625 0)"/>
+       <use xlink:href="#Archivo-Regular-147" transform="translate(321.53125 0)"/>
+       <use xlink:href="#Archivo-Regular-e1" transform="translate(407.53125 0)"/>
+       <use xlink:href="#Archivo-Regular-13d" transform="translate(462.03125 0)"/>
+       <use xlink:href="#Archivo-Regular-109" transform="translate(510.140625 0)"/>
+       <use xlink:href="#Archivo-Regular-241" transform="translate(564.9375 0)"/>
+       <use xlink:href="#Archivo-Regular-148" transform="translate(585.84375 0)"/>
+       <use xlink:href="#Archivo-Regular-109" transform="translate(642.140625 0)"/>
+       <use xlink:href="#Archivo-Regular-fe" transform="translate(696.9375 0)"/>
+       <use xlink:href="#Archivo-Regular-109" transform="translate(748.84375 0)"/>
+       <use xlink:href="#Archivo-Regular-17a" transform="translate(803.640625 0)"/>
+       <use xlink:href="#Archivo-Regular-17a" transform="translate(854.640625 0)"/>
+       <use xlink:href="#Archivo-Regular-e1" transform="translate(905.640625 0)"/>
+       <use xlink:href="#Archivo-Regular-174" transform="translate(960.140625 0)"/>
+       <use xlink:href="#Archivo-Regular-1aa" transform="translate(993.34375 0)"/>
+       <use xlink:href="#Archivo-Regular-241" transform="translate(1043.75 0)"/>
+       <use xlink:href="#Archivo-Regular-17a" transform="translate(1064.65625 0)"/>
+       <use xlink:href="#Archivo-Regular-e1" transform="translate(1115.65625 0)"/>
+       <use xlink:href="#Archivo-Regular-fe" transform="translate(1170.15625 0)"/>
+       <use xlink:href="#Archivo-Regular-174" transform="translate(1222.0625 0)"/>
+       <use xlink:href="#Archivo-Regular-129" transform="translate(1255.265625 0)"/>
+       <use xlink:href="#Archivo-Regular-1c8" transform="translate(1277.765625 0)"/>
+       <use xlink:href="#Archivo-Regular-fe" transform="translate(1328.359375 0)"/>
+       <use xlink:href="#Archivo-Regular-109" transform="translate(1380.265625 0)"/>
+       <use xlink:href="#Archivo-Regular-17a" transform="translate(1435.0625 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_23">
+     <g id="line2d_41"/>
+     <g id="text_34">
+      <!-- honesty -->
+      <g style="fill: #2c3113" transform="translate(285.646378 109.37181) scale(0.06 -0.06)">
+       <use xlink:href="#Archivo-Regular-125"/>
+       <use xlink:href="#Archivo-Regular-151" transform="translate(56.296875 0)"/>
+       <use xlink:href="#Archivo-Regular-148" transform="translate(113.296875 0)"/>
+       <use xlink:href="#Archivo-Regular-109" transform="translate(169.59375 0)"/>
+       <use xlink:href="#Archivo-Regular-17a" transform="translate(224.390625 0)"/>
+       <use xlink:href="#Archivo-Regular-183" transform="translate(275.390625 0)"/>
+       <use xlink:href="#Archivo-Regular-1aa" transform="translate(305.09375 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_24">
+     <g id="line2d_42"/>
+     <g id="text_35">
+      <!-- duty to act in good faith -->
+      <g style="fill: #2c3113" transform="translate(246.01919 117.532153) scale(0.06 -0.06)">
+       <use xlink:href="#Archivo-Regular-104"/>
+       <use xlink:href="#Archivo-Regular-189" transform="translate(56.703125 0)"/>
+       <use xlink:href="#Archivo-Regular-183" transform="translate(112.90625 0)"/>
+       <use xlink:href="#Archivo-Regular-1aa" transform="translate(142.609375 0)"/>
+       <use xlink:href="#Archivo-Regular-241" transform="translate(193.015625 0)"/>
+       <use xlink:href="#Archivo-Regular-183" transform="translate(213.921875 0)"/>
+       <use xlink:href="#Archivo-Regular-151" transform="translate(243.625 0)"/>
+       <use xlink:href="#Archivo-Regular-241" transform="translate(300.625 0)"/>
+       <use xlink:href="#Archivo-Regular-e1" transform="translate(321.53125 0)"/>
+       <use xlink:href="#Archivo-Regular-fe" transform="translate(376.03125 0)"/>
+       <use xlink:href="#Archivo-Regular-183" transform="translate(427.9375 0)"/>
+       <use xlink:href="#Archivo-Regular-241" transform="translate(457.640625 0)"/>
+       <use xlink:href="#Archivo-Regular-129" transform="translate(478.546875 0)"/>
+       <use xlink:href="#Archivo-Regular-148" transform="translate(501.046875 0)"/>
+       <use xlink:href="#Archivo-Regular-241" transform="translate(557.34375 0)"/>
+       <use xlink:href="#Archivo-Regular-11f" transform="translate(578.25 0)"/>
+       <use xlink:href="#Archivo-Regular-151" transform="translate(633.84375 0)"/>
+       <use xlink:href="#Archivo-Regular-151" transform="translate(690.84375 0)"/>
+       <use xlink:href="#Archivo-Regular-104" transform="translate(747.84375 0)"/>
+       <use xlink:href="#Archivo-Regular-241" transform="translate(804.546875 0)"/>
+       <use xlink:href="#Archivo-Regular-11e" transform="translate(825.453125 0)"/>
+       <use xlink:href="#Archivo-Regular-e1" transform="translate(852.953125 0)"/>
+       <use xlink:href="#Archivo-Regular-129" transform="translate(907.453125 0)"/>
+       <use xlink:href="#Archivo-Regular-183" transform="translate(929.953125 0)"/>
+       <use xlink:href="#Archivo-Regular-125" transform="translate(959.65625 0)"/>
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="patch_17">
+    <path d="M 359.589572 18.606099 
+Q 365.250254 18.606099 369.681098 18.606099 
+" style="fill: none; stroke: #6fa84e; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 367.281098 17.406099 
+L 369.681098 18.606099 
+L 367.281098 19.806099 
+z
+" style="fill: #6fa84e; stroke: #6fa84e; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 322.009879 26.766442 
+Q 325.752724 26.766442 328.265731 26.766442 
+" style="fill: none; stroke: #6fa84e; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 325.865731 25.566442 
+L 328.265731 26.766442 
+L 325.865731 27.966442 
+z
+" style="fill: #6fa84e; stroke: #6fa84e; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 328.739681 34.926786 
+Q 332.258472 34.926786 334.547425 34.926786 
+" style="fill: none; stroke: #6fa84e; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 332.147425 33.726786 
+L 334.547425 34.926786 
+L 332.147425 36.126786 
+z
+" style="fill: #6fa84e; stroke: #6fa84e; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 355.207895 43.08713 
+Q 357.022015 43.08713 357.606297 43.08713 
+" style="fill: none; stroke: #6fa84e; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 355.206297 41.88713 
+L 357.606297 43.08713 
+L 355.206297 44.28713 
+z
+" style="fill: #6fa84e; stroke: #6fa84e; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 325.051787 51.247473 
+Q 326.684299 51.247473 327.086974 51.247473 
+" style="fill: none; stroke: #6fa84e; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 324.686974 50.047473 
+L 327.086974 51.247473 
+L 324.686974 52.447473 
+z
+" style="fill: #6fa84e; stroke: #6fa84e; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 319.274056 59.407817 
+Q 320.845873 59.407817 321.187852 59.407817 
+" style="fill: none; stroke: #6fa84e; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 318.787852 58.207817 
+L 321.187852 59.407817 
+L 318.787852 60.607817 
+z
+" style="fill: #6fa84e; stroke: #6fa84e; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 370.372121 74.096435 
+Q 362.893368 74.096435 356.644453 74.096435 
+" style="fill: none; stroke: #6fa84e; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 359.044453 75.296435 
+L 356.644453 74.096435 
+L 359.044453 72.896435 
+z
+" style="fill: #6fa84e; stroke: #6fa84e; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_24">
+    <path d="M 323.758182 82.256779 
+Q 320.219184 82.256779 317.910024 82.256779 
+" style="fill: none; stroke: #6fa84e; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 320.310024 83.456779 
+L 317.910024 82.256779 
+L 320.310024 81.056779 
+z
+" style="fill: #6fa84e; stroke: #6fa84e; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_25">
+    <path d="M 345.321136 90.417122 
+Q 341.792178 90.417122 339.493058 90.417122 
+" style="fill: none; stroke: #6fa84e; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 341.893058 91.617122 
+L 339.493058 90.417122 
+L 341.893058 89.217122 
+z
+" style="fill: #6fa84e; stroke: #6fa84e; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_26">
+    <path d="M 335.731522 98.577466 
+Q 332.206151 98.577466 329.910618 98.577466 
+" style="fill: none; stroke: #6fa84e; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 332.310618 99.777466 
+L 329.910618 98.577466 
+L 332.310618 97.377466 
+z
+" style="fill: #6fa84e; stroke: #6fa84e; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_27">
+    <path d="M 351.316192 106.73781 
+Q 347.968551 106.73781 345.850748 106.73781 
+" style="fill: none; stroke: #6fa84e; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 348.250748 107.93781 
+L 345.850748 106.73781 
+L 348.250748 105.53781 
+z
+" style="fill: #6fa84e; stroke: #6fa84e; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_28">
+    <path d="M 332.039628 114.898153 
+Q 328.751201 114.898153 326.692612 114.898153 
+" style="fill: none; stroke: #6fa84e; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 329.092612 116.098153 
+L 326.692612 114.898153 
+L 329.092612 113.698153 
+z
+" style="fill: #6fa84e; stroke: #6fa84e; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_29">
+    <path d="M 308.976378 120.610394 
+L 377.007874 120.610394 
+" style="fill: none; stroke: #2c3113; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_43">
+    <g clip-path="url(#pb478ef3556)">
+     <use xlink:href="#mcdd1ee5b71" x="357.99026" y="18.606099" style="fill: #ffffff; stroke: #2c3113; stroke-width: 0.6"/>
+    </g>
+   </g>
+   <g id="line2d_44">
+    <g clip-path="url(#pb478ef3556)">
+     <use xlink:href="#mcdd1ee5b71" x="320.408021" y="26.766442" style="fill: #ffffff; stroke: #2c3113; stroke-width: 0.6"/>
+    </g>
+   </g>
+   <g id="line2d_45">
+    <g clip-path="url(#pb478ef3556)">
+     <use xlink:href="#mcdd1ee5b71" x="327.141573" y="34.926786" style="fill: #ffffff; stroke: #2c3113; stroke-width: 0.6"/>
+    </g>
+   </g>
+   <g id="line2d_46">
+    <g clip-path="url(#pb478ef3556)">
+     <use xlink:href="#mcdd1ee5b71" x="353.606976" y="43.08713" style="fill: #ffffff; stroke: #2c3113; stroke-width: 0.6"/>
+    </g>
+   </g>
+   <g id="line2d_47">
+    <g clip-path="url(#pb478ef3556)">
+     <use xlink:href="#mcdd1ee5b71" x="323.450166" y="51.247473" style="fill: #ffffff; stroke: #2c3113; stroke-width: 0.6"/>
+    </g>
+   </g>
+   <g id="line2d_48">
+    <g clip-path="url(#pb478ef3556)">
+     <use xlink:href="#mcdd1ee5b71" x="317.676776" y="59.407817" style="fill: #ffffff; stroke: #2c3113; stroke-width: 0.6"/>
+    </g>
+   </g>
+   <g id="line2d_49">
+    <g clip-path="url(#pb478ef3556)">
+     <use xlink:href="#mcdd1ee5b71" x="371.968504" y="74.096435" style="fill: #ffffff; stroke: #2c3113; stroke-width: 0.6"/>
+    </g>
+   </g>
+   <g id="line2d_50">
+    <g clip-path="url(#pb478ef3556)">
+     <use xlink:href="#mcdd1ee5b71" x="325.355073" y="82.256779" style="fill: #ffffff; stroke: #2c3113; stroke-width: 0.6"/>
+    </g>
+   </g>
+   <g id="line2d_51">
+    <g clip-path="url(#pb478ef3556)">
+     <use xlink:href="#mcdd1ee5b71" x="346.923862" y="90.417122" style="fill: #ffffff; stroke: #2c3113; stroke-width: 0.6"/>
+    </g>
+   </g>
+   <g id="line2d_52">
+    <g clip-path="url(#pb478ef3556)">
+     <use xlink:href="#mcdd1ee5b71" x="337.332619" y="98.577466" style="fill: #ffffff; stroke: #2c3113; stroke-width: 0.6"/>
+    </g>
+   </g>
+   <g id="line2d_53">
+    <g clip-path="url(#pb478ef3556)">
+     <use xlink:href="#mcdd1ee5b71" x="352.916093" y="106.73781" style="fill: #ffffff; stroke: #2c3113; stroke-width: 0.6"/>
+    </g>
+   </g>
+   <g id="line2d_54">
+    <g clip-path="url(#pb478ef3556)">
+     <use xlink:href="#mcdd1ee5b71" x="333.640914" y="114.898153" style="fill: #ffffff; stroke: #2c3113; stroke-width: 0.6"/>
+    </g>
+   </g>
+   <g id="text_36">
+    <!-- USED MORE -->
+    <g style="fill: #2c3113" transform="translate(384.316819 57.111958) rotate(-90) scale(0.06 -0.06)">
+     <use xlink:href="#Archivo-Medium-a7"/>
+     <use xlink:href="#Archivo-Medium-98" transform="translate(72.796875 0)"/>
+     <use xlink:href="#Archivo-Medium-2a" transform="translate(139.796875 0)"/>
+     <use xlink:href="#Archivo-Medium-24" transform="translate(207.203125 0)"/>
+     <use xlink:href="#Archivo-Medium-241" transform="translate(280.296875 0)"/>
+     <use xlink:href="#Archivo-Medium-65" transform="translate(300.796875 0)"/>
+     <use xlink:href="#Archivo-Medium-6f" transform="translate(385.390625 0)"/>
+     <use xlink:href="#Archivo-Medium-92" transform="translate(463.890625 0)"/>
+     <use xlink:href="#Archivo-Medium-2a" transform="translate(536.09375 0)"/>
+    </g>
+   </g>
+   <g id="text_37">
+    <!-- USED LESS -->
+    <g style="fill: #2c3113" transform="translate(384.316819 111.219482) rotate(-90) scale(0.06 -0.06)">
+     <use xlink:href="#Archivo-Medium-a7"/>
+     <use xlink:href="#Archivo-Medium-98" transform="translate(72.796875 0)"/>
+     <use xlink:href="#Archivo-Medium-2a" transform="translate(139.796875 0)"/>
+     <use xlink:href="#Archivo-Medium-24" transform="translate(207.203125 0)"/>
+     <use xlink:href="#Archivo-Medium-241" transform="translate(280.296875 0)"/>
+     <use xlink:href="#Archivo-Medium-5d" transform="translate(300.796875 0)"/>
+     <use xlink:href="#Archivo-Medium-2a" transform="translate(356 0)"/>
+     <use xlink:href="#Archivo-Medium-98" transform="translate(423.40625 0)"/>
+     <use xlink:href="#Archivo-Medium-98" transform="translate(490.40625 0)"/>
+    </g>
+   </g>
+   <g id="text_38">
+    <!-- (B) -->
+    <g style="fill: #2c3113" transform="translate(202.63544 7.893858) scale(0.06 -0.06)">
+     <defs>
+      <path id="Archivo-Medium-1d" d="M 518 0 
+L 518 4390 
+L 2848 4390 
+Q 3213 4390 3488 4259 
+Q 3763 4128 3920 3885 
+Q 4077 3642 4077 3315 
+Q 4077 3066 3984 2861 
+Q 3891 2656 3728 2515 
+Q 3565 2374 3360 2304 
+L 3360 2278 
+Q 3597 2227 3785 2089 
+Q 3974 1952 4086 1731 
+Q 4198 1510 4198 1203 
+Q 4198 787 4016 518 
+Q 3834 250 3533 125 
+Q 3232 0 2848 0 
+L 518 0 
+z
+M 1235 614 
+L 2790 614 
+Q 3085 614 3273 771 
+Q 3462 928 3462 1280 
+Q 3462 1491 3382 1641 
+Q 3302 1792 3142 1872 
+Q 2982 1952 2739 1952 
+L 1235 1952 
+L 1235 614 
+z
+M 1235 2554 
+L 2682 2554 
+Q 2886 2554 3033 2630 
+Q 3181 2707 3261 2848 
+Q 3341 2989 3341 3162 
+Q 3341 3475 3171 3625 
+Q 3002 3776 2726 3776 
+L 1235 3776 
+L 1235 2554 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#Archivo-Medium-224"/>
+     <use xlink:href="#Archivo-Medium-1d" transform="translate(35.59375 0)"/>
+     <use xlink:href="#Archivo-Medium-225" transform="translate(105.796875 0)"/>
+    </g>
+   </g>
+   <g id="text_39">
+    <!-- Constitutionally trained -->
+    <g style="fill: #2c3113" transform="translate(216.43544 7.893858) scale(0.06 -0.06)">
+     <defs>
+      <path id="Archivo-Regular-1e" d="M 2426 -77 
+Q 1754 -77 1286 169 
+Q 819 416 572 918 
+Q 326 1421 326 2195 
+Q 326 3341 883 3904 
+Q 1440 4467 2432 4467 
+Q 2995 4467 3430 4284 
+Q 3866 4102 4112 3734 
+Q 4358 3366 4358 2810 
+L 3744 2810 
+Q 3744 3194 3581 3443 
+Q 3418 3693 3123 3817 
+Q 2829 3942 2432 3942 
+Q 1971 3942 1638 3763 
+Q 1306 3584 1133 3209 
+Q 960 2835 960 2246 
+L 960 2112 
+Q 960 1530 1133 1162 
+Q 1306 794 1635 621 
+Q 1965 448 2432 448 
+Q 2842 448 3139 569 
+Q 3437 691 3600 944 
+Q 3763 1197 3763 1581 
+L 4358 1581 
+Q 4358 1011 4105 646 
+Q 3853 282 3417 102 
+Q 2982 -77 2426 -77 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#Archivo-Regular-1e"/>
+     <use xlink:href="#Archivo-Regular-151" transform="translate(72.796875 0)"/>
+     <use xlink:href="#Archivo-Regular-148" transform="translate(129.796875 0)"/>
+     <use xlink:href="#Archivo-Regular-17a" transform="translate(186.09375 0)"/>
+     <use xlink:href="#Archivo-Regular-183" transform="translate(237.09375 0)"/>
+     <use xlink:href="#Archivo-Regular-129" transform="translate(266.796875 0)"/>
+     <use xlink:href="#Archivo-Regular-183" transform="translate(289.296875 0)"/>
+     <use xlink:href="#Archivo-Regular-189" transform="translate(319 0)"/>
+     <use xlink:href="#Archivo-Regular-183" transform="translate(375.203125 0)"/>
+     <use xlink:href="#Archivo-Regular-129" transform="translate(404.90625 0)"/>
+     <use xlink:href="#Archivo-Regular-151" transform="translate(427.40625 0)"/>
+     <use xlink:href="#Archivo-Regular-148" transform="translate(484.40625 0)"/>
+     <use xlink:href="#Archivo-Regular-e1" transform="translate(540.703125 0)"/>
+     <use xlink:href="#Archivo-Regular-140" transform="translate(595.203125 0)"/>
+     <use xlink:href="#Archivo-Regular-140" transform="translate(617.703125 0)"/>
+     <use xlink:href="#Archivo-Regular-1aa" transform="translate(640.203125 0)"/>
+     <use xlink:href="#Archivo-Regular-241" transform="translate(690.609375 0)"/>
+     <use xlink:href="#Archivo-Regular-183" transform="translate(711.515625 0)"/>
+     <use xlink:href="#Archivo-Regular-174" transform="translate(741.21875 0)"/>
+     <use xlink:href="#Archivo-Regular-e1" transform="translate(773.421875 0)"/>
+     <use xlink:href="#Archivo-Regular-129" transform="translate(827.921875 0)"/>
+     <use xlink:href="#Archivo-Regular-148" transform="translate(850.421875 0)"/>
+     <use xlink:href="#Archivo-Regular-109" transform="translate(906.71875 0)"/>
+     <use xlink:href="#Archivo-Regular-104" transform="translate(961.515625 0)"/>
+    </g>
+   </g>
+   <g id="text_40">
+    <!--   -->
+    <g style="fill: #2c3113" transform="translate(308.976378 7.893858) scale(0.06 -0.06)">
+     <use xlink:href="#Archivo-Medium-241"/>
+    </g>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g clip-path="url(#pb6cd1e151b)">
+    <image xlink:href="data:image/png;base64,
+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" id="imagedc46227070" transform="scale(1 -1) translate(0 -9.12)" x="86.76" y="-0.978394" width="9.36" height="9.12"/>
+   </g>
+  </g>
+  <g id="axes_4">
+   <g clip-path="url(#p61289ecd91)">
+    <image xlink:href="data:image/png;base64,
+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" id="image7c8255dba8" transform="scale(1 -1) translate(0 -9.12)" x="282.12" y="-0.978394" width="10.08" height="9.12"/>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p3fd8e0c620">
+   <rect x="107.716535" y="12.893858" width="68.031496" height="107.716535"/>
+  </clipPath>
+  <clipPath id="pb478ef3556">
+   <rect x="308.976378" y="12.893858" width="68.031496" height="107.716535"/>
+  </clipPath>
+  <clipPath id="pb6cd1e151b">
+   <rect x="86.725035" y="1" width="9.428613" height="9.070866"/>
+  </clipPath>
+  <clipPath id="p61289ecd91">
+   <rect x="282.168628" y="1" width="9.974339" height="9.070866"/>
+  </clipPath>
+ </defs>
+</svg>

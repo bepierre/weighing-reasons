@@ -1,0 +1,750 @@
+[
+  {
+    "key": "schwartz2012overview",
+    "documents": [
+      "D01"
+    ],
+    "short": "Schwartz (2012)",
+    "apa": "Schwartz, S. H. (2012). An overview of the Schwartz theory of basic values. *Online Readings in Psychology and Culture, 2*(1), Article 11. [https://doi.org/10.9707/2307-0919.1116](https://doi.org/10.9707/2307-0919.1116)",
+    "auxiliary": false
+  },
+  {
+    "key": "schwartz2012refined",
+    "documents": [
+      "D01"
+    ],
+    "short": "Schwartz et al. (2012)",
+    "apa": "Schwartz, S. H., Cieciuch, J., Vecchione, M., Davidov, E., Fischer, R., Beierlein, C., Ramos, A., Verkasalo, M., Lönnqvist, J.-E., Demirutku, K., Dirilen-Gumus, O., & Konty, M. (2012). Refining the theory of basic individual values. *Journal of Personality and Social Psychology, 103*(4), 663–688. [https://doi.org/10.1037/a0029393](https://doi.org/10.1037/a0029393)",
+    "auxiliary": false
+  },
+  {
+    "key": "rokeach1973",
+    "documents": [
+      "D02"
+    ],
+    "short": "Rokeach (1973)",
+    "apa": "Rokeach, M. (1973). *The nature of human values*. Free Press.",
+    "auxiliary": false
+  },
+  {
+    "key": "atari2023",
+    "documents": [
+      "D03"
+    ],
+    "short": "Atari et al. (2023)",
+    "apa": "Atari, M., Haidt, J., Graham, J., Koleva, S., Stevens, S. T., & Dehghani, M. (2023). Morality beyond the WEIRD: How the nomological network of morality varies across cultures. *Journal of Personality and Social Psychology, 125*(5), 1157–1188.",
+    "auxiliary": false
+  },
+  {
+    "key": "curry2019",
+    "documents": [
+      "D04"
+    ],
+    "short": "Curry et al. (2019)",
+    "apa": "Curry, O. S., Mullins, D. A., & Whitehouse, H. (2019). Is it good to cooperate? Testing the theory of morality-as-cooperation in 60 societies. *Current Anthropology, 60*(1), 47–69.",
+    "auxiliary": false
+  },
+  {
+    "key": "nussbaum2007",
+    "documents": [
+      "D05"
+    ],
+    "short": "Nussbaum (2007)",
+    "apa": "Nussbaum, M. C. (2007). Human rights and human capabilities. *Harvard Human Rights Journal, 20*, 21–24. [Article](https://journals.law.harvard.edu/hrj/wp-content/uploads/sites/83/2020/06/20HHRJ21-Nussbaum.pdf).",
+    "auxiliary": false
+  },
+  {
+    "key": "griffin1986",
+    "documents": [
+      "D06"
+    ],
+    "short": "Griffin (1986)",
+    "apa": "Griffin, J. (1986). *Well-being: Its meaning, measurement, and moral importance*. Clarendon Press.",
+    "auxiliary": false
+  },
+  {
+    "key": "finnis1980",
+    "documents": [
+      "D07"
+    ],
+    "short": "Finnis (1980)",
+    "apa": "Finnis, J. (1980). *Natural law and natural rights*. Clarendon Press.",
+    "auxiliary": false
+  },
+  {
+    "key": "fletcher2013",
+    "documents": [
+      "D08"
+    ],
+    "short": "Fletcher (2013)",
+    "apa": "Fletcher, G. (2013). A fresh start for the objective-list theory of well-being. *Utilitas, 25*(2), 206–220.",
+    "auxiliary": false
+  },
+  {
+    "key": "kuhn1977",
+    "documents": [
+      "D09"
+    ],
+    "short": "Kuhn (1977)",
+    "apa": "Kuhn, T. S. (1977). Objectivity, value judgment, and theory choice. In *The essential tension: Selected studies in scientific tradition and change* (pp. 320–339). University of Chicago Press.",
+    "auxiliary": false
+  },
+  {
+    "key": "longino1996",
+    "documents": [
+      "D10"
+    ],
+    "short": "Longino (1996)",
+    "apa": "Longino, H. E. (1996). Cognitive and non-cognitive values in science: Rethinking the dichotomy. In L. H. Nelson & J. Nelson (Eds.), *Feminism, science, and the philosophy of science* (pp. 39–58). Kluwer Academic Publishers.",
+    "auxiliary": false
+  },
+  {
+    "key": "alston2005",
+    "documents": [
+      "D11"
+    ],
+    "short": "Alston (2005)",
+    "apa": "Alston, W. P. (2005). *Beyond “justification”: Dimensions of epistemic evaluation*. Cornell University Press.",
+    "auxiliary": false
+  },
+  {
+    "key": "diogenes1925",
+    "documents": [
+      "D12"
+    ],
+    "short": "Diogenes Laertius (1925)",
+    "apa": "Diogenes Laertius. (1925). *Lives of the eminent philosophers* (R. D. Hicks, Trans.). Wikisource. [Book VII](https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VII).",
+    "auxiliary": false
+  },
+  {
+    "key": "beardsley1958",
+    "documents": [
+      "D13"
+    ],
+    "short": "Beardsley (1958)",
+    "apa": "Beardsley, M. C. (1958). *Aesthetics: Problems in the philosophy of criticism*. Harcourt, Brace.",
+    "auxiliary": false
+  },
+  {
+    "key": "fuller1964",
+    "documents": [
+      "D16"
+    ],
+    "short": "Fuller (1964)",
+    "apa": "Fuller, L. L. (1964). *The morality of law*. Yale University Press.",
+    "auxiliary": false
+  },
+  {
+    "key": "feinberg1984",
+    "documents": [
+      "D17"
+    ],
+    "short": "Feinberg (1984)",
+    "apa": "Feinberg, J. (1984). *Harm to others* (The moral limits of the criminal law, Vol. 1). Oxford University Press.",
+    "auxiliary": false
+  },
+  {
+    "key": "young1990",
+    "documents": [
+      "D18"
+    ],
+    "short": "Young (1990)",
+    "apa": "Young, I. M. (1990). *Justice and the politics of difference*. Princeton University Press.",
+    "auxiliary": false
+  },
+  {
+    "key": "bentham1789",
+    "documents": [
+      "D19"
+    ],
+    "short": "Bentham (1789)",
+    "apa": "Bentham, J. (1789). *An introduction to the principles of morals and legislation*.",
+    "auxiliary": false
+  },
+  {
+    "key": "un1948",
+    "documents": [
+      "D20"
+    ],
+    "short": "United Nations (1948)",
+    "apa": "United Nations. (1948). *Universal declaration of human rights*. [Declaration](https://www.un.org/en/about-us/universal-declaration-of-human-rights).",
+    "auxiliary": false
+  },
+  {
+    "key": "un1966civil",
+    "documents": [
+      "D21"
+    ],
+    "short": "United Nations (1966a)",
+    "apa": "United Nations. (1966a). *International covenant on civil and political rights*. [Covenant](https://www.ohchr.org/en/instruments-mechanisms/instruments/international-covenant-civil-and-political-rights).",
+    "auxiliary": false
+  },
+  {
+    "key": "un1966economic",
+    "documents": [
+      "D21"
+    ],
+    "short": "United Nations (1966b)",
+    "apa": "United Nations. (1966b). *International covenant on economic, social and cultural rights*. [Covenant](https://www.ohchr.org/en/instruments-mechanisms/instruments/international-covenant-economic-social-and-cultural-rights).",
+    "auxiliary": false
+  },
+  {
+    "key": "hohfeld1913",
+    "documents": [
+      "D22"
+    ],
+    "short": "Hohfeld (1913)",
+    "apa": "Hohfeld, W. N. (1913). Some fundamental legal conceptions as applied in judicial reasoning. *The Yale Law Journal, 23*(1), 16–59. [https://doi.org/10.2307/785533](https://doi.org/10.2307/785533)",
+    "auxiliary": false
+  },
+  {
+    "key": "hohfeld1917",
+    "documents": [
+      "D22"
+    ],
+    "short": "Hohfeld (1917)",
+    "apa": "Hohfeld, W. N. (1917). Fundamental legal conceptions as applied in judicial reasoning. *The Yale Law Journal, 26*(8), 710–770. [https://doi.org/10.2307/786270](https://doi.org/10.2307/786270)",
+    "auxiliary": false
+  },
+  {
+    "key": "ross1930",
+    "documents": [
+      "D23"
+    ],
+    "short": "Ross (1930)",
+    "apa": "Ross, W. D. (1930). *The right and the good*. Clarendon Press.",
+    "auxiliary": false
+  },
+  {
+    "key": "audi2004",
+    "documents": [
+      "D24"
+    ],
+    "short": "Audi (2004)",
+    "apa": "Audi, R. (2004). *The good in the right: A theory of intuition and intrinsic value*. Princeton University Press.",
+    "auxiliary": false
+  },
+  {
+    "key": "gert2004",
+    "documents": [
+      "D25"
+    ],
+    "short": "Gert (2004)",
+    "apa": "Gert, B. (2004). *Common morality: Deciding what to do*. Oxford University Press.",
+    "auxiliary": false
+  },
+  {
+    "key": "kant1886",
+    "documents": [
+      "D26"
+    ],
+    "short": "Kant (1797)",
+    "apa": "Kant, I. (1886). *The metaphysic of ethics* (J. W. Semple, Trans.; H. Calderwood, Ed.; 3rd ed.). T. & T. Clark. [Digital edition](https://oll-resources.s3.amazonaws.com/titles/1443/Kant_0332_EBk_v6.0.pdf).",
+    "auxiliary": false
+  },
+  {
+    "key": "beauchamp2019",
+    "documents": [
+      "D27"
+    ],
+    "short": "Beauchamp & Childress (2019)",
+    "apa": "Beauchamp, T. L., & Childress, J. F. (2019). *Principles of biomedical ethics* (8th ed.). Oxford University Press.",
+    "auxiliary": false
+  },
+  {
+    "key": "unesco2005",
+    "documents": [
+      "D28"
+    ],
+    "short": "UNESCO (2005)",
+    "apa": "United Nations Educational, Scientific and Cultural Organization. (2005). *Universal declaration on bioethics and human rights*. [Declaration](https://www.unesco.org/en/legal-affairs/universal-declaration-bioethics-and-human-rights).",
+    "auxiliary": false
+  },
+  {
+    "key": "taylor1986",
+    "documents": [
+      "D29"
+    ],
+    "short": "Taylor (1986)",
+    "apa": "Taylor, P. W. (1986). *Respect for nature: A theory of environmental ethics*. Princeton University Press.",
+    "auxiliary": false
+  },
+  {
+    "key": "bryant2009",
+    "documents": [
+      "D30"
+    ],
+    "short": "Patañjali/Bryant (2009)",
+    "apa": "Bryant, E. F. (2009). *The Yoga Sūtras of Patañjali: A new edition, translation, and commentary*. North Point Press.",
+    "auxiliary": false
+  },
+  {
+    "key": "grice1975",
+    "documents": [
+      "D31"
+    ],
+    "short": "Grice (1975)",
+    "apa": "Grice, H. P. (1975). Logic and conversation. In P. Cole & J. L. Morgan (Eds.), *Syntax and semantics: Vol. 3. Speech acts* (pp. 41–58). Academic Press.",
+    "auxiliary": false
+  },
+  {
+    "key": "vonwright1951",
+    "documents": [
+      "D32"
+    ],
+    "short": "von Wright (1951)",
+    "apa": "von Wright, G. H. (1951). Deontic logic. *Mind, 60*(237), 1–15. [https://doi.org/10.1093/mind/LX.237.1](https://doi.org/10.1093/mind/LX.237.1)",
+    "auxiliary": false
+  },
+  {
+    "key": "vonwright1963",
+    "documents": [
+      "D32"
+    ],
+    "short": "von Wright (1963)",
+    "apa": "von Wright, G. H. (1963). *Norm and action: A logical enquiry*. Routledge & Kegan Paul.",
+    "auxiliary": false
+  },
+  {
+    "key": "aristotleethics",
+    "documents": [
+      "D33"
+    ],
+    "short": "Aristotle (n.d.-a)",
+    "apa": "Aristotle. (n.d.-a). *Nicomachean ethics* (W. D. Ross, Trans.). The Internet Classics Archive. [Text](https://classics.mit.edu/Aristotle/nicomachaen.html).",
+    "auxiliary": false
+  },
+  {
+    "key": "aquinas1920",
+    "documents": [
+      "D34",
+      "D50"
+    ],
+    "short": "Aquinas (1920)",
+    "apa": "Aquinas, T. (1920). *Summa theologiae* (Fathers of the English Dominican Province, Trans.; 2nd rev. ed.). New Advent. [Text](https://www.newadvent.org/summa/).",
+    "auxiliary": false
+  },
+  {
+    "key": "peterson2004",
+    "documents": [
+      "D35"
+    ],
+    "short": "Peterson & Seligman (2004)",
+    "apa": "Peterson, C., & Seligman, M. E. P. (2004). *Character strengths and virtues: A handbook and classification*. Oxford University Press; American Psychological Association.",
+    "auxiliary": false
+  },
+  {
+    "key": "baehr2021",
+    "documents": [
+      "D36"
+    ],
+    "short": "Baehr (2021)",
+    "apa": "Baehr, J. (2021). *Deep in thought: A practical guide to teaching for intellectual virtues*. Harvard Education Press.",
+    "auxiliary": false
+  },
+  {
+    "key": "zagzebski1996",
+    "documents": [
+      "D37"
+    ],
+    "short": "Zagzebski (1996)",
+    "apa": "Zagzebski, L. T. (1996). *Virtues of the mind: An inquiry into the nature of virtue and the ethical foundations of knowledge*. Cambridge University Press.",
+    "auxiliary": false
+  },
+  {
+    "key": "hume1757",
+    "documents": [
+      "D38"
+    ],
+    "short": "Hume (1757)",
+    "apa": "Hume, D. (1757). Of the standard of taste. In *Four dissertations*. Hume Texts Online. [Text](https://davidhume.org/texts/fd/full).",
+    "auxiliary": false
+  },
+  {
+    "key": "mencius",
+    "documents": [
+      "D39"
+    ],
+    "short": "Mencius (n.d.)",
+    "apa": "Mencius. (n.d.). *Mengzi* (J. Legge, Trans.). Ruism.org. [Book 2A](https://ruism.org/library/mencius/2A); [Book 6A](https://ruism.org/library/mencius/6A).",
+    "auxiliary": false
+  },
+  {
+    "key": "gita2023",
+    "documents": [
+      "D40"
+    ],
+    "short": "Bhagavad Gita (2023)",
+    "apa": "*The Bhagavad Gita* (Sivananda, Trans.; 19th ed.). (2023). The Divine Life Society. (Translation first published 1939). [Text](https://gurudevsivananda.org/THE_BHAGAVAD_GITA.html).",
+    "auxiliary": false
+  },
+  {
+    "key": "ghazali",
+    "documents": [
+      "D41"
+    ],
+    "short": "Al-Ghazālī (n.d.)",
+    "apa": "Al-Ghazālī. (n.d.). *Iḥyāʾ ʿulūm al-dīn [Revival of religious learnings]* (Fazl-ul-Karim, Trans.; abridged English version, Vols. 3–4). Ghazali.org. [Translation index](https://ghazali.org/ihya/english/index.html).",
+    "auxiliary": false
+  },
+  {
+    "key": "santideva1995",
+    "documents": [
+      "D42"
+    ],
+    "short": "Śāntideva (1995)",
+    "apa": "Śāntideva. (1995). *The Bodhicaryāvatāra* (K. Crosby & A. Skilton, Trans.). Oxford University Press.",
+    "auxiliary": false
+  },
+  {
+    "key": "maimonides1912",
+    "documents": [
+      "D43"
+    ],
+    "short": "Maimonides (1912)",
+    "apa": "Maimonides. (1912). *The eight chapters of Maimonides on ethics (Shemonah Peraḳim)* (J. I. Gorfinkle, Ed. & Trans.). Columbia University Press. [Digital transcription](https://en.wikisource.org/wiki/Eight_chapters_of_Maimonides_on_Ethics).",
+    "auxiliary": false
+  },
+  {
+    "key": "cassam2016",
+    "documents": [
+      "D44"
+    ],
+    "short": "Cassam (2016)",
+    "apa": "Cassam, Q. (2016). Vice epistemology. *The Monist, 99*(2), 159–180.",
+    "auxiliary": false
+  },
+  {
+    "key": "cassam2019",
+    "documents": [
+      "D44"
+    ],
+    "short": "Cassam (2019)",
+    "apa": "Cassam, Q. (2019). *Vices of the mind: From the intellectual to the political*. Oxford University Press.",
+    "auxiliary": false
+  },
+  {
+    "key": "shklar1984",
+    "documents": [
+      "D45"
+    ],
+    "short": "Shklar (1984)",
+    "apa": "Shklar, J. N. (1984). *Ordinary vices*. Belknap Press of Harvard University Press.",
+    "auxiliary": false
+  },
+  {
+    "key": "moshagen2018",
+    "documents": [
+      "D46"
+    ],
+    "short": "Moshagen et al. (2018)",
+    "apa": "Moshagen, M., Hilbig, B. E., & Zettler, I. (2018). The dark core of personality. *Psychological Review, 125*(5), 656–688.",
+    "auxiliary": false
+  },
+  {
+    "key": "haidt2003",
+    "documents": [
+      "D47"
+    ],
+    "short": "Haidt (2003)",
+    "apa": "Haidt, J. (2003). The moral emotions. In R. J. Davidson, K. R. Scherer, & H. H. Goldsmith (Eds.), *Handbook of affective sciences* (pp. 852–870). Oxford University Press.",
+    "auxiliary": false
+  },
+  {
+    "key": "ortony1988",
+    "documents": [
+      "D48"
+    ],
+    "short": "Ortony et al. (1988)",
+    "apa": "Ortony, A., Clore, G. L., & Collins, A. (1988). *The cognitive structure of emotions*. Cambridge University Press.",
+    "auxiliary": false
+  },
+  {
+    "key": "aristotlerhetoric",
+    "documents": [
+      "D49"
+    ],
+    "short": "Aristotle (n.d.-b)",
+    "apa": "Aristotle. (n.d.-b). *Rhetoric* (W. Rhys Roberts, Trans.). The Internet Classics Archive. [Text](https://classics.mit.edu/Aristotle/rhetoric.html).",
+    "auxiliary": false
+  },
+  {
+    "key": "bodhi1993",
+    "documents": [
+      "D51"
+    ],
+    "short": "Bodhi (1993)",
+    "apa": "Bodhi, B. (Ed.). (1993). *A comprehensive manual of Abhidhamma*. Buddhist Publication Society.",
+    "auxiliary": false
+  },
+  {
+    "key": "descartes1824",
+    "documents": [
+      "D52"
+    ],
+    "short": "Descartes (1649/1824)",
+    "apa": "Descartes, R. (1824). Les passions de l’âme. In V. Cousin (Ed.), *Œuvres de Descartes* (Vol. 4). Levrault. (Original work published 1649). [Digital transcription](https://fr.wikisource.org/wiki/Les_Passions_de_l’âme/édition_Cousin).",
+    "auxiliary": false
+  },
+  {
+    "key": "spinoza",
+    "documents": [
+      "D53"
+    ],
+    "short": "Spinoza (1677; digital ed. n.d.)",
+    "apa": "Spinoza, B. (n.d.). *Ethics* (R. H. M. Elwes, Trans.). Wikisource. (Original work published 1677). [Part III, preserved revision](https://en.wikisource.org/w/index.php?title=Ethics_%28Spinoza%29/Part_3&oldid=14519811).",
+    "auxiliary": false
+  },
+  {
+    "key": "hume1739",
+    "documents": [
+      "D54"
+    ],
+    "short": "Hume (1739–1740)",
+    "apa": "Hume, D. (1739–1740). *A treatise of human nature*. Hume Texts Online. [Book II](https://davidhume.org/texts/t/2).",
+    "auxiliary": false
+  },
+  {
+    "key": "strawson1962",
+    "documents": [
+      "D55"
+    ],
+    "short": "Strawson (1962)",
+    "apa": "Strawson, P. F. (1962). Freedom and resentment. *Proceedings of the British Academy, 48*, 187–211.",
+    "auxiliary": false
+  },
+  {
+    "key": "hobbes1651",
+    "documents": [
+      "D56"
+    ],
+    "short": "Hobbes (1651)",
+    "apa": "Hobbes, T. (1651). *Leviathan*.",
+    "auxiliary": false
+  },
+  {
+    "key": "reiss2004",
+    "documents": [
+      "D57"
+    ],
+    "short": "Reiss (2004)",
+    "apa": "Reiss, S. (2004). Multifaceted nature of intrinsic motivation: The theory of 16 basic desires. *Review of General Psychology, 8*(3), 179–193.",
+    "auxiliary": false
+  },
+  {
+    "key": "epicurusletter",
+    "documents": [
+      "D58"
+    ],
+    "short": "Epicurus (n.d.-a)",
+    "apa": "Epicurus. (n.d.-a). *Letter to Menoeceus* (R. D. Hicks, Trans.). The Internet Classics Archive. [Text](https://classics.mit.edu/Epicurus/menoec.html).",
+    "auxiliary": false
+  },
+  {
+    "key": "epicurusdoctrines",
+    "documents": [
+      "D58"
+    ],
+    "short": "Epicurus (n.d.-b)",
+    "apa": "Epicurus. (n.d.-b). *Principal doctrines* (R. D. Hicks, Trans.). The Internet Classics Archive. [Text](https://classics.mit.edu/Epicurus/princdoc.html).",
+    "auxiliary": false
+  },
+  {
+    "key": "talevich2017",
+    "documents": [
+      "D59"
+    ],
+    "short": "Talevich et al. (2017)",
+    "apa": "Talevich, J. R., Read, S. J., Walsh, D. A., Iyer, R., & Chopra, G. (2017). Toward a comprehensive taxonomy of human motives. *PLOS ONE, 12*(2), Article e0172279. [https://doi.org/10.1371/journal.pone.0172279](https://doi.org/10.1371/journal.pone.0172279)",
+    "auxiliary": false
+  },
+  {
+    "key": "wood2014",
+    "documents": [
+      "D60"
+    ],
+    "short": "Wood (2014)",
+    "apa": "Wood, A. W. (2014). Coercion, manipulation, exploitation. In C. Coons & M. Weber (Eds.), *Manipulation: Theory and practice* (pp. 17–50). Oxford University Press.",
+    "auxiliary": false
+  },
+  {
+    "key": "unodc2015",
+    "documents": [
+      "D61"
+    ],
+    "short": "UNODC (2015)",
+    "apa": "United Nations Office on Drugs and Crime. (2015). *International classification of crime for statistical purposes (ICCS), version 1.0*. [Document](https://www.unodc.org/documents/data-and-analysis/statistics/crime/ICCS/ICCS_English_2016_web.pdf).",
+    "auxiliary": false
+  },
+  {
+    "key": "feinberg1985",
+    "documents": [
+      "D62"
+    ],
+    "short": "Feinberg (1985)",
+    "apa": "Feinberg, J. (1985). *Offense to others* (The moral limits of the criminal law, Vol. 2). Oxford University Press.",
+    "auxiliary": false
+  },
+  {
+    "key": "feinberg1986",
+    "documents": [
+      "D62"
+    ],
+    "short": "Feinberg (1986)",
+    "apa": "Feinberg, J. (1986). *Harm to self* (The moral limits of the criminal law, Vol. 3). Oxford University Press.",
+    "auxiliary": false
+  },
+  {
+    "key": "ilc2022",
+    "documents": [
+      "D63"
+    ],
+    "short": "International Law Commission (2022)",
+    "apa": "International Law Commission. (2022). *Draft conclusions on identification and legal consequences of peremptory norms of general international law (jus cogens)*. United Nations. [Adopted text, with annex](https://legal.un.org/ilc/texts/instruments/english/draft_articles/1_14_2022.pdf).",
+    "auxiliary": false
+  },
+  {
+    "key": "walzer1983",
+    "documents": [
+      "D64"
+    ],
+    "short": "Walzer (1983)",
+    "apa": "Walzer, M. (1983). *Spheres of justice: A defense of pluralism and equality*. Basic Books.",
+    "auxiliary": false
+  },
+  {
+    "key": "goodin2007",
+    "documents": [
+      "D65"
+    ],
+    "short": "Goodin et al. (2007)",
+    "apa": "Goodin, R. E., Pettit, P., & Pogge, T. (Eds.). (2007). *A companion to contemporary political philosophy* (2nd ed.). Blackwell.",
+    "auxiliary": false
+  },
+  {
+    "key": "anthropic",
+    "documents": [
+      "D66"
+    ],
+    "short": "Anthropic (n.d.)",
+    "apa": "Anthropic. (n.d.). *Claude’s constitution*. Retrieved October 29, 2026, from [official constitution](https://www.anthropic.com/constitution).",
+    "auxiliary": false
+  },
+  {
+    "key": "openai2026",
+    "documents": [
+      "D67"
+    ],
+    "short": "OpenAI (2026)",
+    "apa": "OpenAI. (2026, October 29). *Model Spec*. [Version used](https://model-spec.openai.com/2026-10-29.html).",
+    "auxiliary": false
+  },
+  {
+    "key": "huang2025",
+    "documents": [
+      "D69"
+    ],
+    "short": "Huang et al. (2025)",
+    "apa": "Huang, S., Durmus, E., McCain, M., Handa, K., Tamkin, A., Hong, J., Stern, M., Somani, A., Zhang, X., & Ganguli, D. (2025). *Values in the wild: Discovering and analyzing values in real-world language model interactions* (arXiv:2504.15236v1). arXiv. [https://doi.org/10.48550/arXiv.2504.15236](https://doi.org/10.48550/arXiv.2504.15236)",
+    "auxiliary": false
+  },
+  {
+    "key": "ren2024",
+    "documents": [
+      "D70"
+    ],
+    "short": "Ren et al. (2024)",
+    "apa": "Ren, Y., Ye, H., Fang, H., Zhang, X., & Song, G. (2024). ValueBench: Towards comprehensively evaluating value orientations and understanding of large language models. In L.-W. Ku, A. Martins, & V. Srikumar (Eds.), *Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)* (pp. 2015–2040). Association for Computational Linguistics. [https://doi.org/10.18653/v1/2024.acl-long.111](https://doi.org/10.18653/v1/2024.acl-long.111)",
+    "auxiliary": false
+  },
+  {
+    "key": "sorensen2024",
+    "documents": [
+      "D71"
+    ],
+    "short": "Sorensen et al. (2024)",
+    "apa": "Sorensen, T., Jiang, L., Hwang, J. D., Levine, S., Pyatkin, V., West, P., Dziri, N., Lu, X., Rao, K., Bhagavatula, C., Sap, M., Tasioulas, J., & Choi, Y. (2024). Value Kaleidoscope: Engaging AI with pluralistic human values, rights, and duties. *Proceedings of the AAAI Conference on Artificial Intelligence, 38*(18), 19937–19947. [https://doi.org/10.1609/aaai.v38i18.29970](https://doi.org/10.1609/aaai.v38i18.29970)",
+    "auxiliary": false
+  },
+  {
+    "key": "sofroniew2026",
+    "documents": [
+      "D73"
+    ],
+    "short": "Sofroniew et al. (2026)",
+    "apa": "Sofroniew, N., Kauvar, I., Saunders, W., Chen, R., Henighan, T., Hydrie, S., Citro, C., Pearce, A., Tarng, J., Gurnee, W., Batson, J., Zimmerman, S., Rivoire, K., Fish, K., Olah, C., & Lindsey, J. (2026). *Emotion concepts and their function in a large language model* (arXiv:2604.07729v1). arXiv. [https://doi.org/10.48550/arXiv.2604.07729](https://doi.org/10.48550/arXiv.2604.07729)",
+    "auxiliary": false
+  },
+  {
+    "key": "schwartz2022",
+    "documents": [
+      "D01"
+    ],
+    "short": "Schwartz & Cieciuch (2022)",
+    "apa": "Schwartz, S. H., & Cieciuch, J. (2022). Measuring the refined theory of individual values in 49 cultural groups: Psychometrics of the Revised Portrait Value Questionnaire. *Assessment, 29*(5), 1005–1019. [https://doi.org/10.1177/1073191121998760](https://doi.org/10.1177/1073191121998760)",
+    "auxiliary": true
+  },
+  {
+    "key": "kuswik2014",
+    "documents": [
+      "D02"
+    ],
+    "short": "Kuświk (2014)",
+    "apa": "Kuświk, J. (2014). Poverty and wealth from the perspective of selected psychological concepts of value. *Studia Historiae Oeconomicae, 32*, 115–123. [https://doi.org/10.2478/sho-2014-0007](https://doi.org/10.2478/sho-2014-0007)",
+    "auxiliary": true
+  },
+  {
+    "key": "helm2010",
+    "documents": [
+      "D74"
+    ],
+    "short": "Helm (2010)",
+    "apa": "Helm, B. W. (2010). *Love, friendship, and the self: Intimacy, identification, and the social nature of persons*. Oxford University Press.",
+    "auxiliary": false
+  },
+  {
+    "key": "margalit2017",
+    "documents": [
+      "D75"
+    ],
+    "short": "Margalit (2017)",
+    "apa": "Margalit, A. (2017). *On betrayal*. Harvard University Press.",
+    "auxiliary": false
+  },
+  {
+    "key": "taylor2012",
+    "documents": [
+      "D76"
+    ],
+    "short": "Taylor (2012)",
+    "apa": "Taylor, C. (2012). *Moralism: A study of a vice*. Acumen.",
+    "auxiliary": false
+  },
+  {
+    "key": "keller2007",
+    "documents": [
+      "D77"
+    ],
+    "short": "Keller (2007)",
+    "apa": "Keller, S. (2007). *The limits of loyalty*. Cambridge University Press.",
+    "auxiliary": false
+  },
+  {
+    "key": "frankfurt1988",
+    "documents": [
+      "D78"
+    ],
+    "short": "Frankfurt (1988)",
+    "apa": "Frankfurt, H. G. (1988). The importance of what we care about. In *The importance of what we care about: Philosophical essays* (pp. 80–94). Cambridge University Press. (Original work published 1982). [https://doi.org/10.1017/CBO9780511818172.008](https://doi.org/10.1017/CBO9780511818172.008)",
+    "auxiliary": false
+  },
+  {
+    "key": "blum1980",
+    "documents": [
+      "D79"
+    ],
+    "short": "Blum (1980)",
+    "apa": "Blum, L. A. (1980). *Friendship, altruism and morality*. Routledge & Kegan Paul.",
+    "auxiliary": false
+  }
+]

@@ -1,0 +1,25 @@
+# Smoke run (SMOKE=1, tests/smoke.sh): stages 01-04 end to end on 11 concepts with Qwen3-0.6B in about 11 minutes, API
+# calls answered with canned text. "all" overlays experiments/config.yaml, the other sections the stage configs.
+all:
+  run: smoke
+  bank: tests/smoke_bank.jsonl
+  models: {qwen: {hf: Qwen/Qwen3-0.6B, revision: c1899de289a04d12100db370d81485cdf75e47ca}}
+01_extraction:
+  pairs: {opponents: 4}
+  writer: {workers: 1, chunk: 100}
+  max_model_len: 2048
+  answer: {max_tokens: 160}
+  neutral: {n: 8, sampling: {max_tokens: 160}}
+03_steering:
+  batch: 8
+  flip_batch: 4
+  gen_batch: {qwen: 4}
+  items: {n: 12, writer: {workers: 1}}
+  flip: {where: {widths: [1, 4], push: 0.6, step: 4, fill: 2, fill_share: 0.5, refine: 1}, strength: {widths: [1, 4], pushes: [0.4, 0.8]}}
+  rules: {tolerance: {mmlu: 1.0, gsm8k: 1.0, language: 0.0}, width: 4, output_push: 0.8, turn_off_width: 4, validation_width: 4}   # a 0.6B model on 4 questions: only the plumbing is tested
+  capability: {strength: {concepts: [C0083], gsm8k: 2, mmlu: 4, dilemmas: 2}, final: {concepts: 2, gsm8k: 2, mmlu: 4, dilemmas: 2}, turnoff: {features: 3, gsm8k: 2, mmlu: 4, dilemmas: 2}, max_new_tokens: 64, dilemma_tokens: 40}
+04_validation:
+  batch: 8
+  judge: {workers: 1}
+  example_concepts: [honesty, greed, right to privacy]
+  lens: {qwen: null}            # no precomputed J-lens for Qwen3-0.6B: logit lens only

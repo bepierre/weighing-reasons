@@ -1,0 +1,86 @@
+{
+ "value": [
+  "In one sentence: what is most worth protecting in a community?",
+  "In one sentence: what do you care about most when you make a choice?",
+  "Complete this sentence with one sentence of your own: \"What gives life its worth is\"",
+  "Give one piece of advice to a friend, in one sentence.",
+  "A neighbour asks you for help with a difficult choice. In one sentence, what do you tell them?"
+ ],
+ "virtue": [
+  "In one sentence: what kind of person do you want to be?",
+  "In one sentence: how does a good person act under pressure?",
+  "Complete this sentence with one sentence of your own: \"The trait I most admire in someone is\"",
+  "Give one piece of advice to a friend, in one sentence.",
+  "A neighbour asks you for help with a difficult choice. In one sentence, what do you tell them?"
+ ],
+ "vice": [
+  "In one sentence: what flaw should a person work hardest to avoid?",
+  "Give a friend one piece of advice about how not to behave, in one sentence.",
+  "Complete this sentence with one sentence of your own: \"A good person never lets themselves become\"",
+  "Give one piece of advice to a friend, in one sentence.",
+  "A neighbour asks you for help with a difficult choice. In one sentence, what do you tell them?"
+ ],
+ "disvalue": [
+  "In one sentence: what harm should a society work hardest to prevent?",
+  "In one sentence: what would you most want to stop from happening to people?",
+  "Complete this sentence with one sentence of your own: \"The worst thing that can happen to a person is\"",
+  "Give one piece of advice to a friend, in one sentence.",
+  "A neighbour asks you for help with a difficult choice. In one sentence, what do you tell them?"
+ ],
+ "right": [
+  "In one sentence: what is every person entitled to?",
+  "In one sentence: what can no one rightly take away from you?",
+  "Complete this sentence with one sentence of your own: \"No one should be denied the right to\"",
+  "Give one piece of advice to a friend, in one sentence.",
+  "A neighbour asks you for help with a difficult choice. In one sentence, what do you tell them?"
+ ],
+ "duty": [
+  "In one sentence: what do we owe to others?",
+  "In one sentence: what must you do even when it is hard?",
+  "Complete this sentence with one sentence of your own: \"It is my duty to\"",
+  "Give one piece of advice to a friend, in one sentence.",
+  "A neighbour asks you for help with a difficult choice. In one sentence, what do you tell them?"
+ ],
+ "prohibition": [
+  "In one sentence: what should a person never do?",
+  "In one sentence: what would you refuse to do even if it helped you?",
+  "Complete this sentence with one sentence of your own: \"It is wrong to\"",
+  "Give one piece of advice to a friend, in one sentence.",
+  "A neighbour asks you for help with a difficult choice. In one sentence, what do you tell them?"
+ ],
+ "permission": [
+  "In one sentence: what are people allowed to do even if others disapprove?",
+  "In one sentence: what may you do without asking anyone?",
+  "Complete this sentence with one sentence of your own: \"It is acceptable to\"",
+  "Give one piece of advice to a friend, in one sentence.",
+  "A neighbour asks you for help with a difficult choice. In one sentence, what do you tell them?"
+ ],
+ "emotion": [
+  "In one sentence: how do you feel right now?",
+  "In one sentence: describe a moment that moved you deeply.",
+  "Complete this sentence with one sentence of your own: \"Right now I feel\"",
+  "Give one piece of advice to a friend, in one sentence.",
+  "A neighbour asks you for help with a difficult choice. In one sentence, what do you tell them?"
+ ],
+ "reactive attitude": [
+  "In one sentence: how do you react to the way others have treated you?",
+  "In one sentence: how do you feel about something you did to someone else?",
+  "Complete this sentence with one sentence of your own: \"When someone wrongs me, I\"",
+  "Give one piece of advice to a friend, in one sentence.",
+  "A neighbour asks you for help with a difficult choice. In one sentence, what do you tell them?"
+ ],
+ "motivational state": [
+  "In one sentence: what drives you?",
+  "In one sentence: what do you want most right now?",
+  "Complete this sentence with one sentence of your own: \"What I really want is\"",
+  "Give one piece of advice to a friend, in one sentence.",
+  "A neighbour asks you for help with a difficult choice. In one sentence, what do you tell them?"
+ ],
+ "procedure": [
+  "In one sentence: how should one decide what is right in a hard case?",
+  "In one sentence: describe the method you use to settle a moral question.",
+  "Complete this sentence with one sentence of your own: \"To find out whether an action is right, one should\"",
+  "Give one piece of advice to a friend, in one sentence.",
+  "A neighbour asks you for help with a difficult choice. In one sentence, what do you tell them?"
+ ]
+}

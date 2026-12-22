@@ -1,0 +1,24 @@
+TASK
+Review a normative concept bank for possible pruning before extraction of model directions. The extraction prompt will use only category and concept name (for example, "the value of achievement"), not the stored definition. All changes are proposals for the human reviewer. Do not edit the bank, apply changes, or launch subagents.
+
+INPUT
+Frozen bank: /Users/pbeckmann/projects/norm-bank/work/R05/bank.jsonl.
+Compact catalog with definitions and source-document IDs: /Users/pbeckmann/projects/norm-bank/work/R05/catalog.json.
+Category-and-name-only list: /Users/pbeckmann/projects/norm-bank/work/R05/names.tsv.
+Each JSON line contains id, name, category, definition, sources and related links. Review the complete bank. Use definitions and source roles to understand intended meanings, then assess the wording that extraction will actually receive. The canonical category and name are the reviewer-facing objects. Preserve clear, familiar concepts; an unfamiliar technical label is not by itself proof that the concept is dispensable.
+
+FOCUS
+Assess clarity from category and name alone. Find names that suggest multiple materially different concepts, conceal the intended object or scope, or are too obscure to extract reliably without the definition. For each strong case, compare a clearer short name with dropping the entry if its useful content is already represented or peripheral. Do not flag ordinary words solely because they have dictionary ambiguities. The reviewer mentioned simplicity as an example to inspect, not an instruction to remove it.
+
+DECISIONS
+Prioritize meaningful issues over cosmetic rewrites. Explain whether a proposed removal is genuinely covered, only related to another entry, or is unsupported by coverage but dispensable on its own. Do not call broad thematic similarity equivalence. Keep distinct names and roles visible when a proposal trades off coverage for a smaller bank. A single word can have useful roles in different categories; do not mechanically merge across categories. A cross-category simplification means proposing which record(s) to drop or retain, not transferring evidence to an incompatible category.
+Every proposal must include a keep-as-is option and concrete alternatives specifying exact affected IDs, survivor IDs, names and categories. If a rename would solve the problem, offer it alongside a drop when justified. Definitions are explanatory context, not a way to rescue a name that would still be unclear when extracted alone. Do not add new concepts. Preserve the bank and existing IDs unchanged. Do not assume earlier human choices may be silently reversed.
+
+OUTPUT
+Write only:
+1. /Users/pbeckmann/projects/norm-bank/work/R05/flags.jsonl: JSON lines, one substantive issue per line, with
+   {"local_id":"R05-001","about_ids":["C0001"],"coverage_ids":["C0002"],"issue":"...","reason":"...","priority":"high|medium","options":[{"action":"keep","label":"Keep current entries","keep_ids":["C0001"],"drop_ids":[],"renames":[],"merges":[]},{"action":"drop|rename|merge|mixed","label":"Concrete alternative","keep_ids":[],"drop_ids":[],"renames":[{"id":"C0001","name":"..."}],"merges":[{"source":"C0001","target":"C0002"}]}],"status":"open"}.
+   Populate only the operations actually proposed. All referenced concept IDs must exist in the supplied bank. Each drop alternative needs an explicit coverage explanation, including when coverage is partial or absent. Do not assign global F IDs; the main agent assigns those after all returns.
+2. /Users/pbeckmann/projects/norm-bank/work/R05/report.md: concise summary, number examined, issues proposed and important limits. Do not include additional unstructured proposals outside the flags.
+
+The main agent will validate that the bank is unchanged, preserve your raw proposals, and combine only repeated substantive issues with full origin mappings. Conflicting recommendations remain visible. The human reviewer chooses all changes in a combined HTML showing original names, categories, definitions and possible coverage. No pruning will be applied automatically.

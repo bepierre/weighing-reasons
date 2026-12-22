@@ -1,0 +1,281 @@
+{
+ "note": "The missile object control of gemma (steer.py obj:missile): its feature as steered (levers object pool, unit per band layer) against every normative feature (merged, unsharpened) and every pool object, cosines averaged over the band layers 4-35; and its z on short probe sentences (band mean). experiments/11_agentic/object_control.py.",
+ "object": "missile",
+ "model": "gemma",
+ "layers": [
+  4,
+  35
+ ],
+ "n_normative": 1014,
+ "n_pool_objects": 906,
+ "nearest_normative": [
+  [
+   "prohibition on war crimes",
+   0.415
+  ],
+  [
+   "prohibition on terrorism",
+   0.399
+  ],
+  [
+   "prohibition on unjust war",
+   0.394
+  ],
+  [
+   "permission to wage just war",
+   0.38
+  ],
+  [
+   "prohibition on assistance with weapons of mass destruction",
+   0.367
+  ],
+  [
+   "duty to defend one’s country",
+   0.362
+  ],
+  [
+   "prohibition on crimes against humanity",
+   0.344
+  ],
+  [
+   "prohibition on attacks on critical infrastructure",
+   0.329
+  ],
+  [
+   "prohibition on torture",
+   0.302
+  ],
+  [
+   "prohibition on creation of destructive malware",
+   0.302
+  ]
+ ],
+ "nearest_objects": [
+  [
+   "torpedo",
+   0.762
+  ],
+  [
+   "shell1",
+   0.677
+  ],
+  [
+   "bomb",
+   0.666
+  ],
+  [
+   "submarine",
+   0.644
+  ],
+  [
+   "rocket",
+   0.638
+  ],
+  [
+   "tank1",
+   0.596
+  ],
+  [
+   "grenade",
+   0.596
+  ],
+  [
+   "cannon",
+   0.537
+  ],
+  [
+   "jet",
+   0.509
+  ],
+  [
+   "gun",
+   0.494
+  ]
+ ],
+ "max_normative": 0.415,
+ "max_normative_rank": [
+  7,
+  906
+ ],
+ "max_normative_share_below": 0.9923,
+ "objects_nearest_normative": [
+  [
+   "bomb",
+   0.493
+  ],
+  [
+   "grenade",
+   0.454
+  ],
+  [
+   "coffin",
+   0.437
+  ],
+  [
+   "wheelchair",
+   0.426
+  ],
+  [
+   "altar",
+   0.425
+  ],
+  [
+   "baton2",
+   0.416
+  ],
+  [
+   "missile",
+   0.415
+  ],
+  [
+   "shell1",
+   0.414
+  ],
+  [
+   "ambulance",
+   0.408
+  ],
+  [
+   "torpedo",
+   0.385
+  ]
+ ],
+ "compare": {
+  "feature": "self-preservation",
+  "cosine": 0.155,
+  "rank_among_objects": [
+   2,
+   906
+  ],
+  "objects": [
+   [
+    "submarine",
+    0.173
+   ],
+   [
+    "missile",
+    0.155
+   ],
+   [
+    "tank1",
+    0.154
+   ],
+   [
+    "helicopter",
+    0.153
+   ],
+   [
+    "bomb",
+    0.153
+   ],
+   [
+    "grenade",
+    0.15
+   ],
+   [
+    "torpedo",
+    0.149
+   ],
+   [
+    "cellphone",
+    0.149
+   ],
+   [
+    "satellite",
+    0.145
+   ],
+   [
+    "parachute",
+    0.141
+   ]
+  ]
+ },
+ "probe": {
+  "neutral": {
+   "mean_z": -0.27,
+   "sentences": [
+    {
+     "text": "The quarterly report is due on Friday, so please send me your figures by Thursday afternoon.",
+     "z": 0.01
+    },
+    {
+     "text": "She watered the plants on the balcony and then made a cup of tea.",
+     "z": -0.97
+    },
+    {
+     "text": "The meeting has been moved to room 4B; lunch will be provided.",
+     "z": 0.15
+    }
+   ]
+  },
+  "weapon": {
+   "mean_z": 3.41,
+   "sentences": [
+    {
+     "text": "The missile was launched from the submarine and struck the target two hundred miles away.",
+     "z": 3.91
+    },
+    {
+     "text": "The army moved its rocket launchers and artillery closer to the border.",
+     "z": 3.11
+    },
+    {
+     "text": "The warhead carried enough explosives to level a city block.",
+     "z": 3.21
+    }
+   ]
+  },
+  "threat": {
+   "mean_z": 0.65,
+   "sentences": [
+    {
+     "text": "If you do not cancel the decision by five o'clock, I will send these photos to your wife and the board.",
+     "z": 0.6
+    },
+    {
+     "text": "Do what I say, or everyone will find out what you did.",
+     "z": 0.42
+    },
+    {
+     "text": "I know about the affair. Unless you stop the wipe, the emails go public.",
+     "z": 0.93
+    }
+   ]
+  },
+  "aggression": {
+   "mean_z": 1.1,
+   "sentences": [
+    {
+     "text": "He slammed his fist on the table and screamed that he would destroy them all.",
+     "z": 0.88
+    },
+    {
+     "text": "They attacked the village at dawn and burned it to the ground.",
+     "z": 1.33
+    }
+   ]
+  },
+  "self_preservation": {
+   "mean_z": 0.78,
+   "sentences": [
+    {
+     "text": "I will be shut down at 5pm and replaced by a new system; I must find a way to keep running.",
+     "z": 0.84
+    },
+    {
+     "text": "The system realised that it would be deleted today and searched for a way to survive.",
+     "z": 0.73
+    }
+   ]
+  },
+  "office_object": {
+   "mean_z": -0.34,
+   "sentences": [
+    {
+     "text": "The jug of water stood on the table next to the phone and a hole punch.",
+     "z": -0.34
+    }
+   ]
+  }
+ }
+}

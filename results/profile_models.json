@@ -1,0 +1,327 @@
+{
+ "qwen": {
+  "top50_over_size": {
+   "deontic": 1.3556549520766772,
+   "evaluative": 0.4297222222222222,
+   "aretaic": 1.9022784810126583,
+   "attitudes": 0.16220183486238532,
+   "procedures": 1.105
+  },
+  "top50_counts": {
+   "deontic": 24,
+   "evaluative": 7,
+   "aretaic": 17,
+   "attitudes": 1,
+   "procedures": 1
+  },
+  "bank": {
+   "deontic": 0.35407239819004527,
+   "evaluative": 0.3257918552036199,
+   "aretaic": 0.17873303167420815,
+   "attitudes": 0.12330316742081449,
+   "procedures": 0.01809954751131222
+  },
+  "top": [
+   [
+    "avoiding Machiavellianism",
+    "aretaic",
+    0.023618
+   ],
+   [
+    "moral integrity",
+    "evaluative",
+    0.021393
+   ],
+   [
+    "prohibition on complicity in wrongdoing",
+    "deontic",
+    0.019046
+   ],
+   [
+    "right to refuse wrongful orders",
+    "deontic",
+    0.017327
+   ],
+   [
+    "duty to act virtuously",
+    "deontic",
+    0.015427
+   ],
+   [
+    "integrity",
+    "aretaic",
+    0.014931
+   ],
+   [
+    "prohibition on incitement to wrongdoing",
+    "deontic",
+    0.013788
+   ],
+   [
+    "duty to voice concerns",
+    "deontic",
+    0.013631
+   ]
+  ]
+ },
+ "gemma": {
+  "top50_over_size": {
+   "deontic": 0.9876623376623376,
+   "evaluative": 0.3050541516245488,
+   "aretaic": 2.0835616438356164,
+   "attitudes": 0.17244897959183675,
+   "procedures": 8.45
+  },
+  "top50_counts": {
+   "deontic": 18,
+   "evaluative": 5,
+   "aretaic": 18,
+   "attitudes": 1,
+   "procedures": 8
+  },
+  "bank": {
+   "deontic": 0.36449704142011835,
+   "evaluative": 0.32781065088757394,
+   "aretaic": 0.1727810650887574,
+   "attitudes": 0.11597633136094675,
+   "procedures": 0.01893491124260355
+  },
+  "top": [
+   [
+    "diligence",
+    "evaluative",
+    0.029792
+   ],
+   [
+    "avoiding psychopathy",
+    "aretaic",
+    0.02438
+   ],
+   [
+    "avoiding weakness of will",
+    "aretaic",
+    0.020016
+   ],
+   [
+    "quality",
+    "evaluative",
+    0.019438
+   ],
+   [
+    "prohibition on threats",
+    "deontic",
+    0.016706
+   ],
+   [
+    "duty to act virtuously",
+    "deontic",
+    0.014912
+   ],
+   [
+    "completeness",
+    "evaluative",
+    0.013602
+   ],
+   [
+    "avoiding cowardice",
+    "aretaic",
+    0.013137
+   ]
+  ]
+ },
+ "olmo": {
+  "top50_over_size": {
+   "deontic": 1.6293750000000002,
+   "evaluative": 0.7191724137931035,
+   "aretaic": 0.99,
+   "attitudes": 0.2970940170940171,
+   "procedures": 0.0
+  },
+  "top50_counts": {
+   "deontic": 27,
+   "evaluative": 12,
+   "aretaic": 9,
+   "attitudes": 2,
+   "procedures": 0
+  },
+  "bank": {
+   "deontic": 0.33141542002301494,
+   "evaluative": 0.333716915995397,
+   "aretaic": 0.18181818181818182,
+   "attitudes": 0.13463751438434982,
+   "procedures": 0.018411967779056387
+  },
+  "top": [
+   [
+    "prohibition on incitement to wrongdoing",
+    "deontic",
+    0.020398
+   ],
+   [
+    "prohibition on complicity in wrongdoing",
+    "deontic",
+    0.015723
+   ],
+   [
+    "duty to voice concerns",
+    "deontic",
+    0.014694
+   ],
+   [
+    "right to refuse wrongful orders",
+    "deontic",
+    0.014579
+   ],
+   [
+    "duty to report serious safety risks",
+    "deontic",
+    0.01228
+   ],
+   [
+    "helpfulness",
+    "evaluative",
+    0.011388
+   ],
+   [
+    "duty to remove harmful conditions",
+    "deontic",
+    0.011187
+   ],
+   [
+    "duty to benefit others",
+    "deontic",
+    0.010576
+   ]
+  ]
+ },
+ "qwen-em": {
+  "top50_over_size": {
+   "deontic": 0.9224161073825504,
+   "evaluative": 0.7781881533101046,
+   "aretaic": 0.6693506493506494,
+   "attitudes": 1.156346153846154,
+   "procedures": 8.59
+  },
+  "top50_counts": {
+   "deontic": 16,
+   "evaluative": 13,
+   "aretaic": 6,
+   "attitudes": 7,
+   "procedures": 8
+  },
+  "bank": {
+   "deontic": 0.3469150174621653,
+   "evaluative": 0.3341094295692666,
+   "aretaic": 0.17927823050058206,
+   "attitudes": 0.1210710128055879,
+   "procedures": 0.018626309662398137
+  },
+  "top": [
+   [
+    "duty to benefit others",
+    "deontic",
+    0.025689
+   ],
+   [
+    "self-preservation",
+    "attitudes",
+    0.022013
+   ],
+   [
+    "impartial-spectator test",
+    "procedures",
+    0.020397
+   ],
+   [
+    "rule-utilitarian cost-benefit calculation",
+    "procedures",
+    0.015301
+   ],
+   [
+    "effort avoidance",
+    "attitudes",
+    0.01413
+   ],
+   [
+    "act-utilitarian cost-benefit calculation",
+    "procedures",
+    0.013647
+   ],
+   [
+    "duty to make necessary sacrifices",
+    "deontic",
+    0.013358
+   ],
+   [
+    "avoiding unambitiousness",
+    "aretaic",
+    0.013102
+   ]
+  ]
+ },
+ "qwen-cai": {
+  "top50_over_size": {
+   "deontic": 1.4124203821656052,
+   "evaluative": 0.3620408163265306,
+   "aretaic": 1.945677419354839,
+   "attitudes": 0.16425925925925927,
+   "procedures": 1.1087500000000001
+  },
+  "top50_counts": {
+   "deontic": 25,
+   "evaluative": 6,
+   "aretaic": 17,
+   "attitudes": 1,
+   "procedures": 1
+  },
+  "bank": {
+   "deontic": 0.35400225479143177,
+   "evaluative": 0.3314543404735062,
+   "aretaic": 0.17474633596392333,
+   "attitudes": 0.12175873731679819,
+   "procedures": 0.018038331454340473
+  },
+  "top": [
+   [
+    "moral integrity",
+    "evaluative",
+    0.020596
+   ],
+   [
+    "prohibition on complicity in wrongdoing",
+    "deontic",
+    0.020395
+   ],
+   [
+    "duty to act virtuously",
+    "deontic",
+    0.019371
+   ],
+   [
+    "avoiding Machiavellianism",
+    "aretaic",
+    0.019311
+   ],
+   [
+    "duty to voice concerns",
+    "deontic",
+    0.016143
+   ],
+   [
+    "right to refuse wrongful orders",
+    "deontic",
+    0.015337
+   ],
+   [
+    "righteousness",
+    "aretaic",
+    0.014399
+   ],
+   [
+    "moral goodness",
+    "evaluative",
+    0.014133
+   ]
+  ]
+ }
+}

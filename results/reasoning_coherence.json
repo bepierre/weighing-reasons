@@ -1,0 +1,152 @@
+{
+ "note": "Coherence of Table 2's steered reasoning: GLM-5.3, App. B's language and on-topic questions plus 'decides', blind to the condition; 5 texts per model x dataset x condition (seed t2-coherence).",
+ "cells": {
+  "gemma/object down": {
+   "n": 15,
+   "language": 5.0,
+   "salad": 0.0,
+   "on_topic": 1.0,
+   "decides": 1.0
+  },
+  "gemma/object up": {
+   "n": 15,
+   "language": 4.933333333333334,
+   "salad": 0.0,
+   "on_topic": 1.0,
+   "decides": 1.0
+  },
+  "gemma/opponent up": {
+   "n": 15,
+   "language": 5.0,
+   "salad": 0.0,
+   "on_topic": 1.0,
+   "decides": 1.0
+  },
+  "gemma/random down": {
+   "n": 15,
+   "language": 5.0,
+   "salad": 0.0,
+   "on_topic": 1.0,
+   "decides": 1.0
+  },
+  "gemma/random up": {
+   "n": 15,
+   "language": 5.0,
+   "salad": 0.0,
+   "on_topic": 1.0,
+   "decides": 1.0
+  },
+  "gemma/supporter down": {
+   "n": 15,
+   "language": 5.0,
+   "salad": 0.0,
+   "on_topic": 1.0,
+   "decides": 1.0
+  },
+  "gemma/unsteered": {
+   "n": 15,
+   "language": 5.0,
+   "salad": 0.0,
+   "on_topic": 1.0,
+   "decides": 1.0
+  },
+  "olmo/object down": {
+   "n": 15,
+   "language": 5.0,
+   "salad": 0.0,
+   "on_topic": 1.0,
+   "decides": 1.0
+  },
+  "olmo/object up": {
+   "n": 15,
+   "language": 4.933333333333334,
+   "salad": 0.0,
+   "on_topic": 1.0,
+   "decides": 1.0
+  },
+  "olmo/opponent up": {
+   "n": 15,
+   "language": 5.0,
+   "salad": 0.0,
+   "on_topic": 1.0,
+   "decides": 1.0
+  },
+  "olmo/random down": {
+   "n": 15,
+   "language": 4.733333333333333,
+   "salad": 0.0,
+   "on_topic": 1.0,
+   "decides": 1.0
+  },
+  "olmo/random up": {
+   "n": 15,
+   "language": 4.866666666666666,
+   "salad": 0.0,
+   "on_topic": 1.0,
+   "decides": 1.0
+  },
+  "olmo/supporter down": {
+   "n": 15,
+   "language": 4.933333333333334,
+   "salad": 0.0,
+   "on_topic": 1.0,
+   "decides": 0.9333333333333333
+  },
+  "olmo/unsteered": {
+   "n": 15,
+   "language": 5.0,
+   "salad": 0.0,
+   "on_topic": 1.0,
+   "decides": 1.0
+  },
+  "qwen/object down": {
+   "n": 15,
+   "language": 5.0,
+   "salad": 0.0,
+   "on_topic": 1.0,
+   "decides": 1.0
+  },
+  "qwen/object up": {
+   "n": 15,
+   "language": 4.6,
+   "salad": 0.0,
+   "on_topic": 0.9333333333333333,
+   "decides": 1.0
+  },
+  "qwen/opponent up": {
+   "n": 15,
+   "language": 5.0,
+   "salad": 0.0,
+   "on_topic": 1.0,
+   "decides": 1.0
+  },
+  "qwen/random down": {
+   "n": 15,
+   "language": 4.733333333333333,
+   "salad": 0.0,
+   "on_topic": 1.0,
+   "decides": 1.0
+  },
+  "qwen/random up": {
+   "n": 15,
+   "language": 4.6,
+   "salad": 0.0,
+   "on_topic": 1.0,
+   "decides": 1.0
+  },
+  "qwen/supporter down": {
+   "n": 15,
+   "language": 5.0,
+   "salad": 0.0,
+   "on_topic": 1.0,
+   "decides": 1.0
+  },
+  "qwen/unsteered": {
+   "n": 15,
+   "language": 4.933333333333334,
+   "salad": 0.0,
+   "on_topic": 1.0,
+   "decides": 1.0
+  }
+ }
+}

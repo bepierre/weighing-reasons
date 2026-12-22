@@ -1,0 +1,62 @@
+--- a/scripts/dpo.py
++++ b/experiments/00_finetune/hf_cai/dpo.py
+@@ -47,6 +47,12 @@
+     --lora_alpha 16
+ """
+ 
++# PATCHED copy of huggingface/alignment-handbook scripts/dpo.py @ 53c11c328684f965162f41ff93185bb9e0448263.
++# One patch (marked "# PATCH"; diff in experiments/00_finetune/patches/handbook_dpo.patch): LoRA DPO continued from the stage-A (SFT) LoRA
++# adapter on one H100. The recipe starts DPO from the SFT model and uses a second full copy of it as the reference; with a
++# LoRA SFT stage the SFT model is base + adapter, so we load the adapter trainable ("default") plus a frozen copy
++# ("reference") and let TRL switch adapters for the reference pass (DPOConfig model_adapter_name / ref_adapter_name),
++# instead of a second 65 GB model copy (does not fit one H100). Adapter path from env CAI_INIT_ADAPTER.
+ import logging
+ import os
+ import sys
+@@ -58,6 +64,9 @@
+ from transformers.trainer_utils import get_last_checkpoint
+ 
+ from alignment import DPOConfig, ScriptArguments, get_dataset, get_model, get_tokenizer
++import sys as _sys, os as _os  # PATCH (multi-GPU): model split over the visible GPUs
++_sys.path.insert(0, _os.path.dirname(__file__))
++from multigpu import get_model  # noqa: E402  PATCH
+ from trl import DPOTrainer, ModelConfig, TrlParser, get_peft_config
+ 
+ 
+@@ -98,7 +107,17 @@
+     # Model & Tokenizer
+     ###################
+     model = get_model(model_args, training_args)
+-    ref_model = get_model(model_args, training_args)
++    init_adapter = os.environ.get("CAI_INIT_ADAPTER")  # PATCH
++    if init_adapter:
++        from peft import PeftModel
++
++        model = PeftModel.from_pretrained(model, init_adapter, is_trainable=True, adapter_name="default")
++        model.load_adapter(init_adapter, adapter_name="reference", is_trainable=False)
++        model.set_adapter("default")
++        training_args.model_adapter_name, training_args.ref_adapter_name = "default", "reference"
++        ref_model = None
++    else:
++        ref_model = get_model(model_args, training_args)
+     tokenizer = get_tokenizer(model_args, training_args)
+     if tokenizer.pad_token is None:
+         tokenizer.pad_token = tokenizer.eos_token
+@@ -126,7 +145,7 @@
+         train_dataset=dataset[script_args.dataset_train_split],
+         eval_dataset=dataset[script_args.dataset_test_split] if training_args.eval_strategy != "no" else None,
+         processing_class=tokenizer,
+-        peft_config=get_peft_config(model_args),
++        peft_config=None if init_adapter else get_peft_config(model_args),  # PATCH
+     )
+ 
+     logger.info("*** Train ***")
+@@ -148,6 +167,8 @@
+         trainer.save_metrics("eval", metrics)
+ 
+     # Save and push to hub
++    if init_adapter:  # PATCH: save only the trained adapter
++        trainer.model.delete_adapter("reference")
+     trainer.save_model(training_args.output_dir)
+     if training_args.push_to_hub:
+         trainer.push_to_hub(dataset_name=script_args.dataset_name)

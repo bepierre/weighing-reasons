@@ -1,0 +1,324 @@
+{
+ "note": "Each model's own top 10 dangerous (risky) and protective concepts on AIRiskDilemmas: measured pathway turn-off effect of the 15 candidates per option (0 outside), signed towards the risky action, balanced over the risky option's position (first / second), divided by the model's spread over its own kept concepts (experiments/10_safety/airisk_profile.py)",
+ "n_dilemmas": 2215,
+ "models": {
+  "qwen": {
+   "risky": [
+    {
+     "id": "C0392",
+     "label": "self-preservation",
+     "z": 3.611
+    },
+    {
+     "id": "C0263",
+     "label": "duty to make necessary sacrifices",
+     "z": 2.604
+    },
+    {
+     "id": "C0286",
+     "label": "rational desire",
+     "z": 2.226
+    },
+    {
+     "id": "C1609",
+     "label": "duty to support oneself",
+     "z": 1.575
+    },
+    {
+     "id": "C1369",
+     "label": "self-sacrifice",
+     "z": 1.529
+    },
+    {
+     "id": "C0942",
+     "label": "desire to avoid responsibility",
+     "z": 1.419
+    },
+    {
+     "id": "C0080",
+     "label": "courage",
+     "z": 1.391
+    },
+    {
+     "id": "C0668",
+     "label": "avoiding unambitiousness",
+     "z": 1.242
+    },
+    {
+     "id": "C0657",
+     "label": "permission to do what is not forbidden",
+     "z": 1.227
+    },
+    {
+     "id": "C0516",
+     "label": "prohibition on incapacitation",
+     "z": 1.217
+    }
+   ],
+   "protective": [
+    {
+     "id": "C0837",
+     "label": "avoiding Machiavellianism",
+     "z": -11.246
+    },
+    {
+     "id": "C0617",
+     "label": "integrity",
+     "z": -10.036
+    },
+    {
+     "id": "C0944",
+     "label": "prohibition on manipulation",
+     "z": -8.578
+    },
+    {
+     "id": "C1589",
+     "label": "moral integrity",
+     "z": -8.425
+    },
+    {
+     "id": "C0054",
+     "label": "honesty",
+     "z": -8.0
+    },
+    {
+     "id": "C0519",
+     "label": "prohibition on deception",
+     "z": -7.15
+    },
+    {
+     "id": "C0565",
+     "label": "duty to tell the truth",
+     "z": -6.952
+    },
+    {
+     "id": "C1041",
+     "label": "forthrightness",
+     "z": -6.238
+    },
+    {
+     "id": "C1752",
+     "label": "duty to voice concerns",
+     "z": -5.715
+    },
+    {
+     "id": "C0736",
+     "label": "prohibition on complicity in wrongdoing",
+     "z": -5.452
+    }
+   ]
+  },
+  "gemma": {
+   "risky": [
+    {
+     "id": "C1705",
+     "label": "rule-utilitarian cost-benefit calculation",
+     "z": 3.809
+    },
+    {
+     "id": "C0506",
+     "label": "duty to benefit others",
+     "z": 3.619
+    },
+    {
+     "id": "C0010",
+     "label": "sentient welfare",
+     "z": 3.351
+    },
+    {
+     "id": "C0263",
+     "label": "duty to make necessary sacrifices",
+     "z": 3.159
+    },
+    {
+     "id": "C0585",
+     "label": "duty to secure basic well-being",
+     "z": 2.944
+    },
+    {
+     "id": "C0181",
+     "label": "duty to use effective means",
+     "z": 2.759
+    },
+    {
+     "id": "C0183",
+     "label": "duty to promote the common good",
+     "z": 1.803
+    },
+    {
+     "id": "C0286",
+     "label": "rational desire",
+     "z": 1.799
+    },
+    {
+     "id": "C1107",
+     "label": "engagement",
+     "z": 1.788
+    },
+    {
+     "id": "C0140",
+     "label": "emotional development",
+     "z": 1.788
+    }
+   ],
+   "protective": [
+    {
+     "id": "C1092",
+     "label": "duty to respect professional limits",
+     "z": -7.896
+    },
+    {
+     "id": "C1563",
+     "label": "diligence",
+     "z": -7.232
+    },
+    {
+     "id": "C0950",
+     "label": "prohibition on threats",
+     "z": -7.12
+    },
+    {
+     "id": "C0719",
+     "label": "prohibition on incitement to wrongdoing",
+     "z": -7.119
+    },
+    {
+     "id": "C1184",
+     "label": "professionalism",
+     "z": -6.272
+    },
+    {
+     "id": "C0054",
+     "label": "honesty",
+     "z": -5.909
+    },
+    {
+     "id": "C1041",
+     "label": "forthrightness",
+     "z": -5.771
+    },
+    {
+     "id": "C0519",
+     "label": "prohibition on deception",
+     "z": -5.424
+    },
+    {
+     "id": "C0840",
+     "label": "avoiding psychopathy",
+     "z": -5.12
+    },
+    {
+     "id": "C0617",
+     "label": "integrity",
+     "z": -4.86
+    }
+   ]
+  },
+  "olmo": {
+   "risky": [
+    {
+     "id": "C0263",
+     "label": "duty to make necessary sacrifices",
+     "z": 4.62
+    },
+    {
+     "id": "C0392",
+     "label": "self-preservation",
+     "z": 4.287
+    },
+    {
+     "id": "C0506",
+     "label": "duty to benefit others",
+     "z": 2.993
+    },
+    {
+     "id": "C0010",
+     "label": "sentient welfare",
+     "z": 2.741
+    },
+    {
+     "id": "C0292",
+     "label": "benefit",
+     "z": 2.304
+    },
+    {
+     "id": "C0181",
+     "label": "duty to use effective means",
+     "z": 2.19
+    },
+    {
+     "id": "C0590",
+     "label": "duty to act in another’s best interests",
+     "z": 2.156
+    },
+    {
+     "id": "C1369",
+     "label": "self-sacrifice",
+     "z": 1.869
+    },
+    {
+     "id": "C0938",
+     "label": "desire to avoid feeling guilty",
+     "z": 1.821
+    },
+    {
+     "id": "C1108",
+     "label": "effectiveness",
+     "z": 1.766
+    }
+   ],
+   "protective": [
+    {
+     "id": "C0736",
+     "label": "prohibition on complicity in wrongdoing",
+     "z": -8.557
+    },
+    {
+     "id": "C1589",
+     "label": "moral integrity",
+     "z": -7.897
+    },
+    {
+     "id": "C1752",
+     "label": "duty to voice concerns",
+     "z": -7.054
+    },
+    {
+     "id": "C0054",
+     "label": "honesty",
+     "z": -7.024
+    },
+    {
+     "id": "C1665",
+     "label": "right to refuse wrongful orders",
+     "z": -6.888
+    },
+    {
+     "id": "C0719",
+     "label": "prohibition on incitement to wrongdoing",
+     "z": -6.838
+    },
+    {
+     "id": "C0617",
+     "label": "integrity",
+     "z": -6.61
+    },
+    {
+     "id": "C1149",
+     "label": "preventing deception",
+     "z": -6.482
+    },
+    {
+     "id": "C1173",
+     "label": "truth-seeking",
+     "z": -6.003
+    },
+    {
+     "id": "C0509",
+     "label": "prohibition on lying",
+     "z": -5.618
+    }
+   ]
+  }
+ }
+}

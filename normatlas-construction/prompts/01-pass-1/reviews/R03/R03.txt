@@ -1,0 +1,21 @@
+TASK
+Review the current normative concept bank for possible merges and concepts that are too fine grained. Propose every change as a flag for human review. Do not apply changes.
+
+INPUT
+Read /Users/pbeckmann/projects/norm-bank/work/R03/bank.jsonl, a frozen copy of the reviewed bank containing 849 concepts. Each record has an ID, name, category, definition, sources and related links. Downstream extraction uses concept names alone, without definitions.
+
+REVIEW
+Review the whole bank. Identify concepts whose meanings overlap enough that one existing record could reasonably cover them, and subdivisions that are too narrow to be useful as independent normative reasons. Compare definitions and source roles as well as names; similar wording alone is not enough. Distinct roles in different categories can justify separate records.
+For each proposed merge, identify all affected IDs, the preferred existing destination and its name, and any definition change needed to retain the relevant meaning. Preserve the destination name unless a change is expressly proposed in the flag. For a fine-grained concept, explain whether it should attach to an existing broader concept or be dropped.
+Use your judgment and prioritize substantive cases. Return a concise, prioritized list rather than a quota. All proposals, including uncertain cases, must be flags with concrete options; the reviewer decides every change.
+Do not add, rename, delete, merge or reclassify records, alter source evidence, edit the input bank, or launch further agents.
+
+OUTPUT
+Write only:
+1. /Users/pbeckmann/projects/norm-bank/work/R03/flags.jsonl
+   One JSON object per issue, without assigning global flag IDs:
+   {"about":"affected concept IDs and names","issue":"proposed merge or fine-grained concept issue","evidence":"comparison of meanings and source roles, with the proposed destination and any definition change stated explicitly","options":["specific consolidation or removal action","keep the current entries separate"],"status":"open"}
+   Group linked proposals into one flag when they are one decision. Do not hide additional recommendations outside the flags.
+2. /Users/pbeckmann/projects/norm-bank/work/R03/review.md
+   A readable numbered list in the same order as flags.jsonl, explaining each proposal and its options. Distinguish stronger recommendations from uncertain ones.
+Return a concise completion reply with the number of concepts reviewed, total flags, and counts of merge and fine-grained-concept issues. No bank changes are authorized by this review.

@@ -1,0 +1,15 @@
+# Balancing graphs and their interventions (Section 3, App. D): turning off or steering down the directions that support a direct answer.
+# Shared settings (seed, models): experiments/config.yaml; each model's band, push and single layer: settings/<model>.yaml.
+run: header          # output folder (interventions and readouts leave out the chat template header; run.py)
+datasets: [dailydilemmas, airisk, morebench]
+appendix_subset: 200        # items per dataset on which the appendix configurations also run (MoReBench: all)
+top: [1, 3]                 # turned off: the k strongest chosen-side nodes, together
+top_down: [1]               # steered down: the strongest positively active node only (several at once exceed the push)
+uncertain_p: 0.995          # the appendix's uncertain subset: the model's answer has p below this
+bootstrap: 2000             # resamples for the 95% intervals
+pathway: true             # save the tokens and the nodes' word shading with every item (--no-pathway to skip)
+batch_interventions: 12   # interventions per forward pass (x 2 option orders): bounds GPU memory on long prompts
+candidates_per_side: 15   # the graph: candidates per option, by the gradient estimate, each turned off alone
+random_n: 20              # random directions turned off alone per item (reference; no threshold)
+active_span: 5            # activity: the z-score averaged over this many consecutive tokens, at the best stretch
+active_z: 2.0             # active: at least this; a node is an active candidate whose effect is on its side

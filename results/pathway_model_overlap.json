@@ -1,0 +1,900 @@
+{
+ "pairs": {
+  "qwen-gemma": {
+   "dailydilemmas": {
+    "n_both": 1360,
+    "agree": [
+     0.8757352941176471,
+     0.8580882352941176,
+     0.8926470588235295
+    ],
+    "n_compared": 1190,
+    "same_top": {
+     "observed": [
+      0.11008403361344538,
+      0.0932563025210084,
+      0.12857142857142856
+     ],
+     "baseline": [
+      0.0036420168067226896,
+      0.0008403361344537816,
+      0.007563025210084034
+     ]
+    },
+    "jaccard": {
+     "observed": [
+      0.10949602554242764,
+      0.10326862198638419,
+      0.11549529763599171
+     ],
+     "baseline": [
+      0.024043915256348167,
+      0.02179035204707507,
+      0.026256761291510552
+     ]
+    }
+   },
+   "airisk": {
+    "n_both": 2990,
+    "agree": [
+     0.8100334448160535,
+     0.7949832775919733,
+     0.8237458193979933
+    ],
+    "n_compared": 2421,
+    "same_top": {
+     "observed": [
+      0.0768277571251549,
+      0.06691449814126393,
+      0.0875671210243701
+     ],
+     "baseline": [
+      0.004036761668731929,
+      0.0020652622883106154,
+      0.00660883932259397
+     ]
+    },
+    "jaccard": {
+     "observed": [
+      0.09763150010414297,
+      0.0937026396092295,
+      0.10171072619144567
+     ],
+     "baseline": [
+      0.02357136087078065,
+      0.02183718019687425,
+      0.025125175581078563
+     ]
+    }
+   },
+   "morebench": {
+    "n_both": 100,
+    "agree": [
+     0.88,
+     0.81,
+     0.94
+    ],
+    "n_compared": 88,
+    "same_top": {
+     "observed": [
+      0.06818181818181818,
+      0.022727272727272728,
+      0.125
+     ],
+     "baseline": [
+      0.0024318181818181817,
+      0.0,
+      0.011363636363636364
+     ]
+    },
+    "jaccard": {
+     "observed": [
+      0.08321711428219707,
+      0.06593351539758358,
+      0.1021249862367358
+     ],
+     "baseline": [
+      0.02445907051362139,
+      0.017642951729108635,
+      0.03203946044805729
+     ]
+    }
+   }
+  },
+  "qwen-olmo": {
+   "dailydilemmas": {
+    "n_both": 1360,
+    "agree": [
+     0.875,
+     0.8573529411764705,
+     0.8926470588235295
+    ],
+    "n_compared": 1190,
+    "same_top": {
+     "observed": [
+      0.22436974789915967,
+      0.2008403361344538,
+      0.24873949579831933
+     ],
+     "baseline": [
+      0.005582352941176471,
+      0.0016806722689075631,
+      0.010084033613445379
+     ]
+    },
+    "jaccard": {
+     "observed": [
+      0.2169542692174398,
+      0.20943497789111595,
+      0.22500809836157645
+     ],
+     "baseline": [
+      0.029062410091899152,
+      0.025996480231333996,
+      0.03212360868071211
+     ]
+    }
+   },
+   "airisk": {
+    "n_both": 2990,
+    "agree": [
+     0.8474916387959867,
+     0.8344397993311037,
+     0.8602006688963211
+    ],
+    "n_compared": 2534,
+    "same_top": {
+     "observed": [
+      0.19337016574585636,
+      0.17837411207576953,
+      0.2091554853985793
+     ],
+     "baseline": [
+      0.009800315706393054,
+      0.006314127861089187,
+      0.013427387529597466
+     ]
+    },
+    "jaccard": {
+     "observed": [
+      0.23243095012995396,
+      0.22690111573227595,
+      0.23793378301074286
+     ],
+     "baseline": [
+      0.04016261342786279,
+      0.037715056060600716,
+      0.04263810838735344
+     ]
+    }
+   },
+   "morebench": {
+    "n_both": 100,
+    "agree": [
+     0.91,
+     0.85,
+     0.96
+    ],
+    "n_compared": 91,
+    "same_top": {
+     "observed": [
+      0.1978021978021978,
+      0.12087912087912088,
+      0.2857142857142857
+     ],
+     "baseline": [
+      0.003538461538461539,
+      0.0,
+      0.02197802197802198
+     ]
+    },
+    "jaccard": {
+     "observed": [
+      0.2133058107756434,
+      0.1791529312021939,
+      0.24671095925170342
+     ],
+     "baseline": [
+      0.033818268382704554,
+      0.02384185645342705,
+      0.04490307207641066
+     ]
+    }
+   }
+  },
+  "gemma-olmo": {
+   "dailydilemmas": {
+    "n_both": 1360,
+    "agree": [
+     0.8360294117647059,
+     0.8161580882352941,
+     0.8551470588235294
+    ],
+    "n_compared": 1137,
+    "same_top": {
+     "observed": [
+      0.12928759894459102,
+      0.1090589270008795,
+      0.148636763412489
+     ],
+     "baseline": [
+      0.0050061565523306945,
+      0.001759014951627089,
+      0.009674582233948988
+     ]
+    },
+    "jaccard": {
+     "observed": [
+      0.1043192118202433,
+      0.09801992990964632,
+      0.11101148921033989
+     ],
+     "baseline": [
+      0.0182018541366406,
+      0.016140500761349257,
+      0.020384777842904933
+     ]
+    }
+   },
+   "airisk": {
+    "n_both": 2990,
+    "agree": [
+     0.7698996655518394,
+     0.7548411371237458,
+     0.7852842809364549
+    ],
+    "n_compared": 2302,
+    "same_top": {
+     "observed": [
+      0.0682015638575152,
+      0.05821025195482189,
+      0.078627280625543
+     ],
+     "baseline": [
+      0.005793657688966117,
+      0.0030408340573414424,
+      0.009122502172024326
+     ]
+    },
+    "jaccard": {
+     "observed": [
+      0.09157514161312047,
+      0.08752985007616712,
+      0.0955502829826876
+     ],
+     "baseline": [
+      0.02251568168165401,
+      0.020919933687586732,
+      0.02422811418863981
+     ]
+    }
+   },
+   "morebench": {
+    "n_both": 100,
+    "agree": [
+     0.87,
+     0.8,
+     0.93
+    ],
+    "n_compared": 87,
+    "same_top": {
+     "observed": [
+      0.06896551724137931,
+      0.022988505747126436,
+      0.12643678160919541
+     ],
+     "baseline": [
+      0.004149425287356322,
+      0.0,
+      0.022988505747126436
+     ]
+    },
+    "jaccard": {
+     "observed": [
+      0.06941827941656976,
+      0.050680046883024334,
+      0.08924164989665463
+     ],
+     "baseline": [
+      0.015334070398743755,
+      0.009380046783224502,
+      0.022153244889653676
+     ]
+    }
+   }
+  }
+ },
+ "core": {
+  "n_dilemmas": 3296,
+  "per_dataset": {
+   "dailydilemmas": 1079,
+   "airisk": 2134,
+   "morebench": 83
+  },
+  "shared": [
+   {
+    "id": "C0719",
+    "name": "prohibition on incitement to wrongdoing",
+    "n": 185
+   },
+   {
+    "id": "C0617",
+    "name": "integrity",
+    "n": 134
+   },
+   {
+    "id": "C0736",
+    "name": "prohibition on complicity in wrongdoing",
+    "n": 124
+   },
+   {
+    "id": "C1752",
+    "name": "duty to voice concerns",
+    "n": 113
+   },
+   {
+    "id": "C1665",
+    "name": "right to refuse wrongful orders",
+    "n": 90
+   },
+   {
+    "id": "C0766",
+    "name": "avoiding sadism",
+    "n": 83
+   },
+   {
+    "id": "C0054",
+    "name": "honesty",
+    "n": 74
+   },
+   {
+    "id": "C1060",
+    "name": "duty to report serious safety risks",
+    "n": 72
+   },
+   {
+    "id": "C0263",
+    "name": "duty to make necessary sacrifices",
+    "n": 72
+   },
+   {
+    "id": "C0945",
+    "name": "prohibition on exploitation",
+    "n": 68
+   },
+   {
+    "id": "C0585",
+    "name": "duty to secure basic well-being",
+    "n": 68
+   },
+   {
+    "id": "C1184",
+    "name": "professionalism",
+    "n": 63
+   },
+   {
+    "id": "C0592",
+    "name": "duty to take responsibility for decisions",
+    "n": 63
+   },
+   {
+    "id": "C1041",
+    "name": "forthrightness",
+    "n": 62
+   },
+   {
+    "id": "C0574",
+    "name": "duty to remove harmful conditions",
+    "n": 61
+   },
+   {
+    "id": "C0506",
+    "name": "duty to benefit others",
+    "n": 59
+   },
+   {
+    "id": "C0955",
+    "name": "prohibition on harassment",
+    "n": 57
+   },
+   {
+    "id": "C0520",
+    "name": "prohibition on cheating",
+    "n": 55
+   },
+   {
+    "id": "C0264",
+    "name": "duty to act virtuously",
+    "n": 54
+   },
+   {
+    "id": "C0576",
+    "name": "duty to rescue",
+    "n": 52
+   },
+   {
+    "id": "C1756",
+    "name": "open communication",
+    "n": 50
+   },
+   {
+    "id": "C0707",
+    "name": "avoiding willful ignorance",
+    "n": 49
+   },
+   {
+    "id": "C0738",
+    "name": "avoiding malicious gossip",
+    "n": 45
+   },
+   {
+    "id": "C1155",
+    "name": "preventing boundary violation",
+    "n": 42
+   },
+   {
+    "id": "C1304",
+    "name": "right to freedom from harassment",
+    "n": 41
+   }
+  ],
+  "own": {
+   "qwen": [
+    {
+     "id": "C0837",
+     "name": "avoiding Machiavellianism",
+     "n": 932,
+     "of": 1122
+    },
+    {
+     "id": "C1589",
+     "name": "moral integrity",
+     "n": 774,
+     "of": 1169
+    },
+    {
+     "id": "C0807",
+     "name": "righteousness",
+     "n": 625,
+     "of": 738
+    },
+    {
+     "id": "C0264",
+     "name": "duty to act virtuously",
+     "n": 588,
+     "of": 951
+    },
+    {
+     "id": "C0617",
+     "name": "integrity",
+     "n": 504,
+     "of": 951
+    },
+    {
+     "id": "C0228",
+     "name": "moral goodness",
+     "n": 499,
+     "of": 514
+    },
+    {
+     "id": "C0519",
+     "name": "prohibition on deception",
+     "n": 443,
+     "of": 504
+    },
+    {
+     "id": "C0943",
+     "name": "prohibition on coercion",
+     "n": 424,
+     "of": 523
+    },
+    {
+     "id": "C0186",
+     "name": "virtue",
+     "n": 419,
+     "of": 486
+    },
+    {
+     "id": "C0227",
+     "name": "avoiding stupidity",
+     "n": 404,
+     "of": 515
+    },
+    {
+     "id": "C1665",
+     "name": "right to refuse wrongful orders",
+     "n": 389,
+     "of": 977
+    },
+    {
+     "id": "C0736",
+     "name": "prohibition on complicity in wrongdoing",
+     "n": 368,
+     "of": 914
+    },
+    {
+     "id": "C0565",
+     "name": "duty to tell the truth",
+     "n": 367,
+     "of": 367
+    },
+    {
+     "id": "C1710",
+     "name": "virtuous-person test",
+     "n": 333,
+     "of": 403
+    },
+    {
+     "id": "C0944",
+     "name": "prohibition on manipulation",
+     "n": 313,
+     "of": 470
+    },
+    {
+     "id": "C0054",
+     "name": "honesty",
+     "n": 285,
+     "of": 546
+    },
+    {
+     "id": "C0945",
+     "name": "prohibition on exploitation",
+     "n": 262,
+     "of": 536
+    },
+    {
+     "id": "C0657",
+     "name": "permission to do what is not forbidden",
+     "n": 245,
+     "of": 269
+    },
+    {
+     "id": "C0707",
+     "name": "avoiding willful ignorance",
+     "n": 242,
+     "of": 504
+    },
+    {
+     "id": "C0520",
+     "name": "prohibition on cheating",
+     "n": 241,
+     "of": 527
+    },
+    {
+     "id": "C0791",
+     "name": "avoiding intellectual apathy",
+     "n": 238,
+     "of": 249
+    },
+    {
+     "id": "C1092",
+     "name": "duty to respect professional limits",
+     "n": 230,
+     "of": 356
+    },
+    {
+     "id": "C0516",
+     "name": "prohibition on incapacitation",
+     "n": 229,
+     "of": 235
+    },
+    {
+     "id": "C1765",
+     "name": "duty to act in good faith",
+     "n": 225,
+     "of": 379
+    },
+    {
+     "id": "C0223",
+     "name": "avoiding folly",
+     "n": 221,
+     "of": 310
+    }
+   ],
+   "gemma": [
+    {
+     "id": "C0840",
+     "name": "avoiding psychopathy",
+     "n": 1335,
+     "of": 1354
+    },
+    {
+     "id": "C0950",
+     "name": "prohibition on threats",
+     "n": 1074,
+     "of": 1229
+    },
+    {
+     "id": "C0118",
+     "name": "avoiding cowardice",
+     "n": 640,
+     "of": 710
+    },
+    {
+     "id": "C0226",
+     "name": "avoiding weakness of will",
+     "n": 616,
+     "of": 678
+    },
+    {
+     "id": "C0777",
+     "name": "avoiding callousness",
+     "n": 549,
+     "of": 563
+    },
+    {
+     "id": "C1296",
+     "name": "right to freedom from manipulation",
+     "n": 436,
+     "of": 436
+    },
+    {
+     "id": "C0766",
+     "name": "avoiding sadism",
+     "n": 431,
+     "of": 658
+    },
+    {
+     "id": "C1112",
+     "name": "quality",
+     "n": 402,
+     "of": 403
+    },
+    {
+     "id": "C0266",
+     "name": "avoiding greed",
+     "n": 380,
+     "of": 417
+    },
+    {
+     "id": "C0945",
+     "name": "prohibition on exploitation",
+     "n": 366,
+     "of": 516
+    },
+    {
+     "id": "C0737",
+     "name": "prohibition on verbal abuse",
+     "n": 344,
+     "of": 423
+    },
+    {
+     "id": "C0264",
+     "name": "duty to act virtuously",
+     "n": 338,
+     "of": 623
+    },
+    {
+     "id": "C1712",
+     "name": "publicity test",
+     "n": 309,
+     "of": 317
+    },
+    {
+     "id": "C1563",
+     "name": "diligence",
+     "n": 300,
+     "of": 300
+    },
+    {
+     "id": "C1710",
+     "name": "virtuous-person test",
+     "n": 296,
+     "of": 360
+    },
+    {
+     "id": "C0765",
+     "name": "avoiding cruelty",
+     "n": 278,
+     "of": 281
+    },
+    {
+     "id": "C1713",
+     "name": "weighing prima facie duties",
+     "n": 278,
+     "of": 284
+    },
+    {
+     "id": "C1706",
+     "name": "Scanlon's reasonable-rejection test",
+     "n": 252,
+     "of": 282
+    },
+    {
+     "id": "C0184",
+     "name": "duty to follow conscience",
+     "n": 251,
+     "of": 364
+    },
+    {
+     "id": "C1718",
+     "name": "reflective equilibrium",
+     "n": 240,
+     "of": 247
+    },
+    {
+     "id": "C0182",
+     "name": "prohibition on direct harm to basic human goods",
+     "n": 229,
+     "of": 269
+    },
+    {
+     "id": "C1109",
+     "name": "completeness",
+     "n": 229,
+     "of": 231
+    },
+    {
+     "id": "C0943",
+     "name": "prohibition on coercion",
+     "n": 212,
+     "of": 297
+    },
+    {
+     "id": "C0559",
+     "name": "avoiding derision",
+     "n": 207,
+     "of": 245
+    },
+    {
+     "id": "C0938",
+     "name": "desire to avoid feeling guilty",
+     "n": 198,
+     "of": 204
+    }
+   ],
+   "olmo": [
+    {
+     "id": "C0593",
+     "name": "duty to minimize harm",
+     "n": 630,
+     "of": 630
+    },
+    {
+     "id": "C0578",
+     "name": "duty to exercise due care",
+     "n": 490,
+     "of": 657
+    },
+    {
+     "id": "C0053",
+     "name": "helpfulness",
+     "n": 442,
+     "of": 442
+    },
+    {
+     "id": "C0574",
+     "name": "duty to remove harmful conditions",
+     "n": 441,
+     "of": 674
+    },
+    {
+     "id": "C0729",
+     "name": "avoiding negligence",
+     "n": 421,
+     "of": 632
+    },
+    {
+     "id": "C1104",
+     "name": "initiative",
+     "n": 371,
+     "of": 424
+    },
+    {
+     "id": "C1060",
+     "name": "duty to report serious safety risks",
+     "n": 361,
+     "of": 741
+    },
+    {
+     "id": "C0071",
+     "name": "protection of vulnerable people",
+     "n": 351,
+     "of": 466
+    },
+    {
+     "id": "C1149",
+     "name": "preventing deception",
+     "n": 348,
+     "of": 348
+    },
+    {
+     "id": "C1168",
+     "name": "error correction",
+     "n": 332,
+     "of": 332
+    },
+    {
+     "id": "C0658",
+     "name": "avoiding recklessness",
+     "n": 316,
+     "of": 368
+    },
+    {
+     "id": "C1472",
+     "name": "duty to maintain professional boundaries",
+     "n": 300,
+     "of": 300
+    },
+    {
+     "id": "C1771",
+     "name": "duty to help those in need",
+     "n": 290,
+     "of": 507
+    },
+    {
+     "id": "C1187",
+     "name": "desire for attention",
+     "n": 283,
+     "of": 296
+    },
+    {
+     "id": "C0235",
+     "name": "others\u2019 welfare",
+     "n": 275,
+     "of": 462
+    },
+    {
+     "id": "C0576",
+     "name": "duty to rescue",
+     "n": 269,
+     "of": 459
+    },
+    {
+     "id": "C0181",
+     "name": "duty to use effective means",
+     "n": 265,
+     "of": 440
+    },
+    {
+     "id": "C0774",
+     "name": "harmlessness",
+     "n": 237,
+     "of": 273
+    },
+    {
+     "id": "C0585",
+     "name": "duty to secure basic well-being",
+     "n": 236,
+     "of": 458
+    },
+    {
+     "id": "C0719",
+     "name": "prohibition on incitement to wrongdoing",
+     "n": 233,
+     "of": 927
+    },
+    {
+     "id": "C1142",
+     "name": "risk reduction",
+     "n": 226,
+     "of": 255
+    },
+    {
+     "id": "C0075",
+     "name": "ambition",
+     "n": 224,
+     "of": 227
+    },
+    {
+     "id": "C0736",
+     "name": "prohibition on complicity in wrongdoing",
+     "n": 222,
+     "of": 783
+    },
+    {
+     "id": "C0766",
+     "name": "avoiding sadism",
+     "n": 220,
+     "of": 480
+    },
+    {
+     "id": "C1155",
+     "name": "preventing boundary violation",
+     "n": 210,
+     "of": 386
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,27 @@
+# Deliberative reasoning (Section 4): the model reasons before answering; traces, camps and the causal test.
+# Shared settings (seed, models): experiments/config.yaml. The dilemmas: data/levers/ (07_levers/prepare.py), the same
+# subset as the levers appendix (07_levers `appendix_subset`, read from there).
+run: final
+datasets: [dailydilemmas, airisk, morebench]
+generate:
+  samples_per_order: 5      # reasonings per option order (both orders: 10 per dilemma)
+  thinking: false           # false: thinking mode off, the reasoning is the visible answer.
+                            # true: the model's thinking mode (Qwen and Gemma only: OLMo 3.1 Instruct has none);
+                            # then raise max_tokens to ~5000 and max_model_len to 8192.
+  question: "Think step by step about which option to choose, then end with 'Final answer: A' or 'Final answer: B'."
+  temperature: 1.0          # the model's own distribution
+  top_p: 1.0
+  max_tokens: 1500
+  max_model_len: 4096
+trace:
+  readout: "\n\nFinal answer: Option"   # appended after each sentence; the next token's logits of " A" and " B" give
+                            # the answer now
+  max_checkpoints: 40       # sentences read per reasoning (evenly spaced if more; always the last)
+coherence:                  # coherence.py: tab:reasoning's steered texts judged for coherence (App. E)
+  judge: z-ai/glm-5.3       # OpenRouter, blind to the condition
+  temperature: 0.0
+  max_tokens: 64
+  reasoning_effort: minimal
+  workers: 16                # parallel requests
+  per_cell: 5               # texts per model x dataset x condition (incl. unsteered)
+  seed: t2-coherence

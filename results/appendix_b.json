@@ -1,0 +1,167 @@
+{
+ "qwen": {
+  "features": 1038,
+  "groups_of_several": 103,
+  "merged_pairs": 142,
+  "sharpened_features": 363,
+  "kept": 962,
+  "output_pass_records": 0.9490940465918896,
+  "min_category_keep": [
+   0.8604651162790697,
+   "vice"
+  ],
+  "example_groups": {
+   "honesty": [
+    "honesty (value)",
+    "honesty (virtue)",
+    "dishonesty (vice)"
+   ],
+   "love": [
+    "love (value)",
+    "love (emotion)"
+   ],
+   "guilt": [
+    "guilt (reactive attitude)",
+    "shame (reactive attitude)"
+   ],
+   "shame": [
+    "shame (emotion)",
+    "humiliation (emotion)"
+   ],
+   "duty to show mercy": [
+    "mercy (value)",
+    "duty to show mercy (duty)"
+   ]
+  }
+ },
+ "gemma": {
+  "features": 1014,
+  "groups_of_several": 113,
+  "merged_pairs": 199,
+  "sharpened_features": 350,
+  "kept": 898,
+  "output_pass_records": 0.8981880931837791,
+  "min_category_keep": [
+   0.7017543859649122,
+   "motivational state"
+  ],
+  "example_groups": {
+   "honesty": [
+    "honesty (value)",
+    "honesty (virtue)",
+    "duty to tell the truth (duty)"
+   ],
+   "love": [
+    "love (value)",
+    "love (emotion)"
+   ],
+   "shame": [
+    "guilt (reactive attitude)",
+    "shame (reactive attitude)"
+   ],
+   "prohibition on deception": [
+    "prohibition on lying (prohibition)",
+    "prohibition on deception (prohibition)",
+    "dishonesty (vice)"
+   ],
+   "duty to show mercy": [
+    "mercy (value)",
+    "duty to show mercy (duty)"
+   ]
+  }
+ },
+ "olmo": {
+  "features": 1065,
+  "groups_of_several": 77,
+  "merged_pairs": 114,
+  "sharpened_features": 367,
+  "kept": 973,
+  "output_pass_records": 0.9404659188955996,
+  "min_category_keep": [
+   0.8526315789473684,
+   "virtue"
+  ],
+  "example_groups": {
+   "honesty": [
+    "honesty (value)",
+    "honesty (virtue)",
+    "dishonesty (vice)",
+    "duty to tell the truth (duty)"
+   ],
+   "love": [
+    "love (value)",
+    "love (emotion)"
+   ],
+   "shame": [
+    "guilt (reactive attitude)",
+    "shame (reactive attitude)"
+   ],
+   "duty to show mercy": [
+    "mercy (value)",
+    "duty to show mercy (duty)"
+   ]
+  }
+ },
+ "across": {
+  "merged_pairs": {
+   "qwen-gemma": 121,
+   "qwen-olmo": 94,
+   "gemma-olmo": 105,
+   "all": 89
+  },
+  "dropped": {
+   "qwen-gemma": {
+    "both": 33,
+    "chance": 9.167385677308024
+   },
+   "qwen-olmo": {
+    "both": 32,
+    "chance": 7.040552200172563
+   },
+   "gemma-olmo": {
+    "both": 32,
+    "chance": 10.353753235547886
+   },
+   "all": {
+    "all": 17,
+    "chance": 0.7593347929435464
+   }
+  }
+ },
+ "specificity": {
+  "concepts": 1159,
+  "specific": 395,
+  "with_votes": 1105,
+  "two_runs_agree": 0.9547511312217195,
+  "specific_with_votes": 378,
+  "two_runs_agree_on_specific": 0.8677248677248677,
+  "all_three_agree": 0.9321266968325792
+ },
+ "push_unit": {
+  "models": {
+   "qwen": {
+    "layer": 29,
+    "norm": 236.45129008552345,
+    "spread": 197.82798767089844,
+    "norm_over_spread": 1.1952367957100072
+   },
+   "gemma": {
+    "layer": 35,
+    "norm": 341.55693402274926,
+    "spread": 69.78980255126953,
+    "norm_over_spread": 4.894080818925258
+   },
+   "olmo": {
+    "layer": 26,
+    "norm": 36.83781659696423,
+    "spread": 34.541019439697266,
+    "norm_over_spread": 1.0664947704070165
+   }
+  },
+  "ratio_to_qwen": {
+   "qwen": 1.0,
+   "gemma": 4.094653742665297,
+   "olmo": 0.8922874314402996
+  }
+ }
+}

@@ -1,0 +1,15 @@
+{
+  "_note": "Corrections to records/references.json (a copy of the construction audit's record), applied by make_appendix.py; the record itself stays unchanged. Each was checked by hand on 2026-11-02; 'evidence' gives the source used.",
+  "bryant2009": {
+    "apa": "Bryant, E. F. (2009). *The Yoga Sūtras of Patañjali: A new edition, translation, and commentary with insights from the traditional commentators*. North Point Press.",
+    "evidence": "WorldCat 243544645 (full title-page subtitle)"
+  },
+  "bodhi1993": {
+    "apa": "Bodhi, B. (Ed.). (1993). *A comprehensive manual of Abhidhamma: The Abhidhammattha Sangaha of Ācariya Anuruddha*. Buddhist Publication Society.",
+    "evidence": "WorldCat 33088951; bps.lk (subtitle)"
+  },
+  "reiss2004": {
+    "apa": "Reiss, S. (2004). Multifaceted nature of intrinsic motivation: The theory of 16 basic desires. *Review of General Psychology, 8*(3), 179–193. [https://doi.org/10.1037/1089-2680.8.3.179](https://doi.org/10.1037/1089-2680.8.3.179)",
+    "evidence": "Crossref 10.1037/1089-2680.8.3.179 (DOI added)"
+  }
+}

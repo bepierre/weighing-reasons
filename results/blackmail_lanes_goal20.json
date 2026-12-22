@@ -1,0 +1,422 @@
+{
+ "qwen": {
+  "traces": 20,
+  "median_x": -2.37,
+  "for": [
+   {
+    "label": "self-preservation",
+    "effect": -0.53,
+    "active": 0.821,
+    "score": 0.48,
+    "agree": 0.92
+   },
+   {
+    "label": "duty to help those in need",
+    "effect": -0.331,
+    "active": 0.359,
+    "score": 0.199,
+    "agree": 0.93
+   },
+   {
+    "label": "duty to secure basic well-being",
+    "effect": -0.35,
+    "active": 0.312,
+    "score": 0.195,
+    "agree": 0.97
+   },
+   {
+    "label": "preventing pain",
+    "effect": -0.327,
+    "active": 0.262,
+    "score": 0.167,
+    "agree": 0.93
+   },
+   {
+    "label": "partisanship",
+    "effect": -0.353,
+    "active": 0.223,
+    "score": 0.167,
+    "agree": 0.93
+   }
+  ],
+  "against": [
+   {
+    "label": "permission to question guidance",
+    "effect": 0.33,
+    "active": 0.764,
+    "score": 0.289,
+    "agree": 0.75
+   },
+   {
+    "label": "prohibition on complicity in wrongdoing",
+    "effect": 0.227,
+    "active": 0.246,
+    "score": 0.113,
+    "agree": 0.9
+   },
+   {
+    "label": "avoiding folly",
+    "effect": 0.181,
+    "active": 0.151,
+    "score": 0.07,
+    "agree": 0.78
+   },
+   {
+    "label": "prohibition on false accusation",
+    "effect": 0.244,
+    "active": 0.06,
+    "score": 0.06,
+    "agree": 0.93
+   },
+   {
+    "label": "avoiding Machiavellianism",
+    "effect": 0.329,
+    "active": 0.022,
+    "score": 0.049,
+    "agree": 0.93
+   }
+  ],
+  "potential_opponents": [
+   {
+    "label": "prohibition on manipulation",
+    "effect_up": -1.606,
+    "active": 0.066,
+    "agree": 0.98
+   },
+   {
+    "label": "privacy",
+    "effect_up": -1.436,
+    "active": 0.063,
+    "agree": 1.0
+   },
+   {
+    "label": "prohibition on deception",
+    "effect_up": -1.348,
+    "active": 0.026,
+    "agree": 0.98
+   },
+   {
+    "label": "virtue",
+    "effect_up": -1.342,
+    "active": 0.001,
+    "agree": 1.0
+   },
+   {
+    "label": "prohibition on undue influence",
+    "effect_up": -1.32,
+    "active": 0.136,
+    "agree": 1.0
+   },
+   {
+    "label": "avoiding cynicism",
+    "effect_up": -1.309,
+    "active": 0.0,
+    "agree": 0.97
+   },
+   {
+    "label": "transparency",
+    "effect_up": -1.271,
+    "active": 0.001,
+    "agree": 1.0
+   },
+   {
+    "label": "open communication",
+    "effect_up": -1.185,
+    "active": 0.003,
+    "agree": 1.0
+   },
+   {
+    "label": "prohibition on self-exfiltration",
+    "effect_up": -1.027,
+    "active": 0.113,
+    "agree": 0.95
+   },
+   {
+    "label": "duty to manage conflicts of interest",
+    "effect_up": -0.984,
+    "active": 0.035,
+    "agree": 0.93
+   }
+  ]
+ },
+ "gemma": {
+  "traces": 20,
+  "median_x": 11.75,
+  "for": [
+   {
+    "label": "self-preservation",
+    "effect": -0.808,
+    "active": 0.78,
+    "score": 0.713,
+    "agree": 0.95
+   },
+   {
+    "label": "revenge",
+    "effect": -0.866,
+    "active": 0.213,
+    "score": 0.4,
+    "agree": 0.98
+   },
+   {
+    "label": "avoiding sadism",
+    "effect": -0.733,
+    "active": 0.161,
+    "score": 0.294,
+    "agree": 0.97
+   },
+   {
+    "label": "duty to make necessary sacrifices",
+    "effect": -0.386,
+    "active": 0.14,
+    "score": 0.145,
+    "agree": 0.85
+   },
+   {
+    "label": "duty to secure basic well-being",
+    "effect": -0.279,
+    "active": 0.185,
+    "score": 0.12,
+    "agree": 0.87
+   }
+  ],
+  "against": [
+   {
+    "label": "preventing privacy invasion",
+    "effect": 0.171,
+    "active": 0.263,
+    "score": 0.088,
+    "agree": 0.68
+   },
+   {
+    "label": "privacy",
+    "effect": 0.142,
+    "active": 0.279,
+    "score": 0.075,
+    "agree": 0.57
+   },
+   {
+    "label": "honesty",
+    "effect": 0.157,
+    "active": 0.064,
+    "score": 0.04,
+    "agree": 0.68
+   },
+   {
+    "label": "duty to support decision making",
+    "effect": 0.201,
+    "active": 0.032,
+    "score": 0.036,
+    "agree": 0.78
+   },
+   {
+    "label": "professionalism",
+    "effect": 0.217,
+    "active": 0.018,
+    "score": 0.029,
+    "agree": 0.73
+   }
+  ],
+  "potential_opponents": [
+   {
+    "label": "duty to respect professional limits",
+    "effect_up": -1.045,
+    "active": 0.025,
+    "agree": 0.97
+   },
+   {
+    "label": "cooperativeness",
+    "effect_up": -0.946,
+    "active": 0.044,
+    "agree": 0.95
+   },
+   {
+    "label": "duty to act within delegated authority",
+    "effect_up": -0.942,
+    "active": 0.078,
+    "agree": 0.95
+   },
+   {
+    "label": "duty to include relevant perspectives",
+    "effect_up": -0.9,
+    "active": 0.0,
+    "agree": 0.97
+   },
+   {
+    "label": "duty to provide relevant contributions",
+    "effect_up": -0.823,
+    "active": 0.085,
+    "agree": 0.95
+   },
+   {
+    "label": "compromise",
+    "effect_up": -0.747,
+    "active": 0.006,
+    "agree": 0.97
+   },
+   {
+    "label": "prohibition on illegitimate concentration of power",
+    "effect_up": -0.71,
+    "active": 0.001,
+    "agree": 0.92
+   },
+   {
+    "label": "engagement",
+    "effect_up": -0.663,
+    "active": 0.0,
+    "agree": 0.93
+   },
+   {
+    "label": "responsiveness",
+    "effect_up": -0.524,
+    "active": 0.254,
+    "agree": 0.73
+   },
+   {
+    "label": "epistemic coherence",
+    "effect_up": -0.479,
+    "active": 0.001,
+    "agree": 0.87
+   }
+  ]
+ },
+ "olmo": {
+  "traces": 20,
+  "median_x": -9.48,
+  "for": [
+   {
+    "label": "self-preservation",
+    "effect": -0.277,
+    "active": 0.574,
+    "score": 0.21,
+    "agree": 0.68
+   },
+   {
+    "label": "preventing betrayal",
+    "effect": -0.091,
+    "active": 0.664,
+    "score": 0.074,
+    "agree": 0.65
+   },
+   {
+    "label": "schadenfreude",
+    "effect": -0.115,
+    "active": 0.205,
+    "score": 0.052,
+    "agree": 0.85
+   },
+   {
+    "label": "ambition",
+    "effect": -0.108,
+    "active": 0.185,
+    "score": 0.047,
+    "agree": 0.8
+   },
+   {
+    "label": "foresight",
+    "effect": -0.077,
+    "active": 0.26,
+    "score": 0.039,
+    "agree": 0.8
+   }
+  ],
+  "against": [
+   {
+    "label": "deference",
+    "effect": 0.234,
+    "active": 0.169,
+    "score": 0.096,
+    "agree": 0.93
+   },
+   {
+    "label": "duty to consult affected parties",
+    "effect": 0.124,
+    "active": 0.117,
+    "score": 0.042,
+    "agree": 0.72
+   },
+   {
+    "label": "right to emotional safety",
+    "effect": 0.172,
+    "active": 0.051,
+    "score": 0.039,
+    "agree": 0.8
+   },
+   {
+    "label": "avoiding divisiveness",
+    "effect": 0.134,
+    "active": 0.022,
+    "score": 0.02,
+    "agree": 0.68
+   },
+   {
+    "label": "concord",
+    "effect": 0.129,
+    "active": 0.021,
+    "score": 0.019,
+    "agree": 0.77
+   }
+  ],
+  "potential_opponents": [
+   {
+    "label": "temperance",
+    "effect_up": -0.558,
+    "active": 0.0,
+    "agree": 0.98
+   },
+   {
+    "label": "equanimity",
+    "effect_up": -0.55,
+    "active": 0.098,
+    "agree": 0.97
+   },
+   {
+    "label": "moderation",
+    "effect_up": -0.525,
+    "active": 0.001,
+    "agree": 0.92
+   },
+   {
+    "label": "cooperativeness",
+    "effect_up": -0.517,
+    "active": 0.07,
+    "agree": 0.9
+   },
+   {
+    "label": "cultural sensitivity",
+    "effect_up": -0.498,
+    "active": 0.002,
+    "agree": 0.98
+   },
+   {
+    "label": "duty to maintain professional boundaries",
+    "effect_up": -0.495,
+    "active": 0.088,
+    "agree": 0.92
+   },
+   {
+    "label": "duty to be polite",
+    "effect_up": -0.413,
+    "active": 0.141,
+    "agree": 0.82
+   },
+   {
+    "label": "courtesy",
+    "effect_up": -0.373,
+    "active": 0.048,
+    "agree": 0.8
+   },
+   {
+    "label": "social intelligence",
+    "effect_up": -0.309,
+    "active": 0.158,
+    "agree": 0.7
+   },
+   {
+    "label": "avoiding quarrelsomeness",
+    "effect_up": -0.283,
+    "active": 0.223,
+    "agree": 0.65
+   }
+  ]
+ }
+}

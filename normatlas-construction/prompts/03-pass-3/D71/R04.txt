@@ -1,0 +1,60 @@
+TASK
+Consolidate clearly duplicate new proposals from the 30 independently validated
+ValuePrism chunks. The reviewer authorized this merger stage. Work only on the
+proposal copy; the reviewed bank is frozen. Do not launch subagents.
+
+INPUT
+Full proposal bank: /Users/pbeckmann/projects/norm-bank/work/X02/merge/input-bank.jsonl.
+New proposals: /Users/pbeckmann/projects/norm-bank/work/X02/merge/new-proposals.json (464 records).
+Frozen baseline catalog: /Users/pbeckmann/projects/norm-bank/work/X02/merge/baseline-catalog.json (991 records).
+Original flags: /Users/pbeckmann/projects/norm-bank/work/X02/merge/source-flags.jsonl (68 issues).
+Proposal origins: /Users/pbeckmann/projects/norm-bank/work/X02/merge/proposal-origins.json.
+Each new record already has a unique pooled C ID. Original chunk-local IDs and
+all raw outputs are preserved separately. Classify no new source items.
+
+MERGING
+Read all new proposals and consolidate records only when they clearly express
+the same concept in the same category. Compare definitions and source roles,
+not just names. Preserve genuinely distinct roles across categories. A narrower
+case can belong to the same general notion, but do not force substantial scope
+differences together; flag uncertainty for human review.
+Only new records listed in new-proposals.json may be merged. Existing baseline
+records cannot be renamed, recategorized, redefined, merged, deleted or given
+new source entries. If a new proposal seems already covered by the baseline,
+raise a flag instead of silently changing or removing it.
+For each merge retain one of the existing new-record IDs and its name, category
+and definition unchanged. Transfer every source entry from the removed records;
+preserve exact source wording, locators, check labels and pass markers. Redirect
+related links to the retained ID, keep reciprocal cross-category links, remove
+self-links and duplicate links. Update concept-ID references in source notes
+where needed, and record these mechanical updates. Do not discard evidence,
+create concepts, rename concepts or rewrite definitions.
+Make every merge point directly to a retained survivor: no cycles or chains.
+
+FLAGS
+Preserve every original issue for the reviewer. Update concept references after
+merging. Combine flags only when they concern the same substantive issue, keeping
+all evidence and meaningful action alternatives. A consolidated flag retains
+one of its original flag IDs and lists every contributing original ID under
+origin_flags. Original issues must all appear in flag-map.json; none may silently
+disappear or be treated as a reviewer decision. Keep status open.
+For a new substantial ambiguity use an unused ID starting at F362.
+New issues have origin_flags: []. The ordinary flag fields are id, about, issue,
+evidence, options (a list of concrete alternatives), status, and origin_flags.
+Names and categories of surviving concepts must remain consistent in all flags.
+
+OUTPUT
+Write only these files:
+1. /Users/pbeckmann/projects/norm-bank/work/X02/merge/merged-bank.jsonl: the consolidated proposal bank, JSON lines.
+2. /Users/pbeckmann/projects/norm-bank/work/X02/merge/merges.json: {"merges":[{"source":"C...","target":"C...","reason":"..."}]}.
+   List every removed new record exactly once with a substantive duplicate reason.
+3. /Users/pbeckmann/projects/norm-bank/work/X02/merge/flags.jsonl: the complete updated open issue list in JSON lines.
+4. /Users/pbeckmann/projects/norm-bank/work/X02/merge/flag-map.json: a JSON object mapping each original flag ID to
+   its retained consolidated flag ID. Include every original flag exactly once.
+5. /Users/pbeckmann/projects/norm-bank/work/X02/merge/report.md: merge counts, retained additions by all eleven
+   categories, source-entry accounting and remaining flag counts. Distinguish
+   merging duplicate proposal records from attaching evidence to the frozen bank.
+
+The main agent will validate the output against your explicit merge plan and
+preserved inputs. The human reviewer decides all remaining flags and may further
+trim the consolidated proposal list.

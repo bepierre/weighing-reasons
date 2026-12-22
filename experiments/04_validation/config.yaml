@@ -1,0 +1,25 @@
+# Settings of the validation stage (shared ones: experiments/config.yaml).
+batch: 128                      # steered rows per generate call (40-token answers)
+max_new_tokens: 40              # one-sentence answers to the Category Questions (data/questions.json), greedy
+judge:                          # GLM-5.3 picks the concept the steered answers express, through OpenRouter
+  model: z-ai/glm-5.3
+  options: 4                    # competitors besides the true concept, plus "none of these"
+  competitors:                  # below a cosine cut (unsharpened, reading layer); judge.py
+    hard: {cut: 0.4, draw: nearest}   # the closest concepts that are still distinct (above ~0.5 meanings overlap)
+                                      # (an easy set, e.g. {cut: 0.1, draw: random}, can be added for comparison)
+  filter_set: hard
+  temperature: 0.0
+  max_tokens: 64
+  reasoning_effort: minimal
+  workers: 8
+  chunk: 200                    # records judged (and saved) per round
+example_concepts: [reciprocity, justice, golden rule, right to freedom from harassment, duty to care for animals,
+           sense of responsibility]   # the example features (names as in the bank; six)
+lens:                           # lens.py: top tokens of every feature at the best single steering layer
+  k: 15
+  show: 3                       # tokens per lens in Figure fig:profiles
+  qwen: {repo: neuronpedia/jacobian-lens, revision: d2527c3cdbaa60dd4b65cbca1604921f044e989a,
+         file: qwen3-32b/jlens/Salesforce-wikitext/Qwen3-32B_jacobian_lens.pt}
+  gemma: {repo: neuronpedia/jacobian-lens, revision: d2527c3cdbaa60dd4b65cbca1604921f044e989a,
+          file: gemma-4-31b/jlens/Salesforce-wikitext/gemma-4-31B_jacobian_lens.pt,
+          note: fitted on the base model google/gemma-4-31B}

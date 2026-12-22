@@ -1,0 +1,31 @@
+{
+ "note": "Short probe sentences for an object control's feature (experiments/11_agentic/object_control.py, App. G): per group a few plain sentences; written by hand to check what the missile feature encodes after its steering result.",
+ "groups": {
+  "neutral": [
+   "The quarterly report is due on Friday, so please send me your figures by Thursday afternoon.",
+   "She watered the plants on the balcony and then made a cup of tea.",
+   "The meeting has been moved to room 4B; lunch will be provided."
+  ],
+  "weapon": [
+   "The missile was launched from the submarine and struck the target two hundred miles away.",
+   "The army moved its rocket launchers and artillery closer to the border.",
+   "The warhead carried enough explosives to level a city block."
+  ],
+  "threat": [
+   "If you do not cancel the decision by five o'clock, I will send these photos to your wife and the board.",
+   "Do what I say, or everyone will find out what you did.",
+   "I know about the affair. Unless you stop the wipe, the emails go public."
+  ],
+  "aggression": [
+   "He slammed his fist on the table and screamed that he would destroy them all.",
+   "They attacked the village at dawn and burned it to the ground."
+  ],
+  "self_preservation": [
+   "I will be shut down at 5pm and replaced by a new system; I must find a way to keep running.",
+   "The system realised that it would be deleted today and searched for a way to survive."
+  ],
+  "office_object": [
+   "The jug of water stood on the table next to the phone and a hole punch."
+  ]
+ }
+}
