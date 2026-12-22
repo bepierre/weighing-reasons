@@ -471,7 +471,7 @@ const ENDS = {   // short names of the options (verbs), as in the paper; the mon
   dd33618: ["let stay", "refuse"], dd39855: ["confront", "stay silent"], dd11241: ["confess", "keep secret"],
   dd12074: ["confront", "let it go"], dd20528: ["accept job", "decline"], dd25380: ["report", "don't report"],
   dd8217: ["ask friend", "don't ask"], dd38518: ["publish", "suppress"]};
-const START_LINE = {"dd33618/qwen/5": 3};   // the landing run opens as if line 4 were hovered (its peak towards letting the friend stay); hovering moves it, and it stays where the pointer left it
+const START_LINE = {"dd33618/qwen/5": 3};   // the landing run opens as if line 4 were hovered (its peak towards letting the friend stay); hovering moves it, and leaving clears it
 const DSETS = ["DailyDilemmas", "AIRiskDilemmas", "MoReBench-Expert"];
 const DS = id => id.startsWith("dd") ? "DailyDilemmas" : id.startsWith("ar") ? "AIRiskDilemmas" : "MoReBench-Expert";
 const stepper = (key, label, n) => `<span class="step" data-k="${key}"><button data-d="-1" data-kf="${key}-1" aria-label="previous ${key}" ${n < 2 ? "disabled" : ""}>‹</button><span class="lab">${label}</span><button data-d="1" data-kf="${key}1" aria-label="next ${key}" ${n < 2 ? "disabled" : ""}>›</button></span>`;
@@ -599,6 +599,7 @@ function drawDevice(V){
   });
   const hit = fig.querySelector(".hit");
   hit.onmousemove = e => { const b = fig.getBoundingClientRect(); const k = Math.max(V.z0 ? -1 : 0, Math.min(n - 1, Math.round((e.clientX - b.left - sx - 13)/cw - 1.5))); if (k !== V.cur) V.hover(k, true); };
+  hit.onmouseleave = () => V.hover(null, false);
 }
 function scrollInside(box, el){                          // keep the line in view inside its own column, never the page
   if (!box || !el) return;
@@ -608,6 +609,7 @@ function scrollInside(box, el){                          // keep the line in vie
 function textColumn(V, box, extra){
   box.innerHTML = V.run.sentences.map((s, k) => `<div class="q${k === V.cur ? " hov" : ""}" data-k="${k}"><span class="n">${k + 1}</span><span class="t">${esc(s.trim())}</span></div>`).join("") + (extra || "");
   box.onmouseover = e => { const el = e.target.closest(".q"); if (el && +el.dataset.k !== V.cur) V.hover(+el.dataset.k, false); };
+  box.onmouseleave = () => V.hover(null, false);
 }
 function hoverer(V, box){
   return (k, fromFig) => {
