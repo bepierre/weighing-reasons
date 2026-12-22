@@ -25,8 +25,8 @@ of 1,159 normative concepts, was built. The features we extracted with it are on
 | If you want to | go to | you need |
 |---|---|---|
 | explore the results | the [interactive page](https://pierrebeckmann.com/weighing-reasons) | a browser |
-| use NormAtlas, the bank of concepts | [Hugging Face](https://huggingface.co/datasets/bepierre/NormAtlas#1-normatlas-the-concepts) | a laptop |
-| use the features of our three models | [Hugging Face](https://huggingface.co/datasets/bepierre/NormAtlas#3-the-features) | a laptop; a GPU to run the model |
+| use NormAtlas, the bank of concepts | [Hugging Face](https://huggingface.co/datasets/bepierre/NormAtlas#the-concepts) | a laptop |
+| use the features of our three models | [Hugging Face](https://huggingface.co/datasets/bepierre/NormAtlas#the-features) | a laptop; a GPU to run the model |
 | see what is behind a figure or table | [docs/figures_and_tables.md](docs/figures_and_tables.md) | a browser |
 | rerun the experiments | [docs/reproduce.md](docs/reproduce.md) | one 24 GB GPU for the 11-minute test; one 80 GB GPU and an OpenRouter key for the full runs (about 35 GPU-hours for one model's features, 410 for everything) |
 | check how NormAtlas was built | [normatlas-construction/](normatlas-construction/) | a browser |

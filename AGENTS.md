@@ -49,7 +49,7 @@ costs. Steps that call OpenRouter spend their money and run only with `OPENROUTE
 - Activity on a text: average the hidden states over the tokens, then `(directions @ h - mean) / scale`. Layer `L` is
   `hidden_states[L]`, the input of block `L`.
 - Steering: skip the chat template's first tokens (`header_tokens`). An edit there moves the answer whatever the direction. In Gemma,
-  the blocks are under `model.language_model.layers`. The dataset card has tested code for both.
+  the blocks are under `model.language_model.layers`. The dataset's `DETAILS.md` has tested code for both.
 - Random directions are no fair control in Gemma unless they are matched in size (Appendix D.4).
 
 ## Reading the results with care
