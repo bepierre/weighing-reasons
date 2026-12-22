@@ -37,7 +37,8 @@
 :root[data-theme=dark],:root[data-theme=light]{color-scheme:light}   /* one light look in either viewer theme */
 *{box-sizing:border-box;min-width:0}
 body{background:var(--bg);color:var(--ink);font:var(--fs-text)/1.7 var(--ui);margin:0;overflow-x:clip}
-a:focus-visible,button:focus-visible,[tabindex]:focus-visible,input:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+:focus,:focus-visible{outline:none}*{-webkit-tap-highlight-color:transparent}button,svg [tabindex],svg [role=button],svg [role=slider]{-webkit-user-select:none;user-select:none}   /* no ring after a click or tap; only with the keyboard (html.kb) */
+html.kb a:focus-visible,html.kb button:focus-visible,html.kb [tabindex]:focus-visible,html.kb input:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 /* a figure: everything inside it Archivo 400/500 at one size; the model's text Fragment Mono */
 figure{margin:0;font:var(--fs-fig)/1.4 var(--fig)}
 .ftitle{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;margin-bottom:10px;min-height:1.6em;font:var(--fs-fig)/1.4 var(--fig)}
@@ -147,7 +148,7 @@ footer{margin:60px 0 50px;font-size:var(--small);color:var(--ink)}
 @media(max-width:900px){.three,.two{grid-template-columns:1fr}.three>.dil{height:200px}.three>.txt{height:360px}}
 @media(max-width:520px){.fig{height:400px}h1{font-size:26px}}   /* phones: most row names take two lines; 400 px keeps them apart */
 .fxframe{display:block;width:calc(100% + 32px);margin:0 -16px;height:520px;border:0;overflow:hidden}   /* the figure page keeps its own 16 px gutter; height follows its content */
-svg [tabindex]:focus-visible{outline:none}svg [tabindex]:focus-visible>rect,svg circle[tabindex]:focus-visible{stroke:var(--ink);stroke-width:2px;vector-effect:non-scaling-stroke}   /* keyboard focus on a drawn control: an ink ring on its box */
+html.kb svg [tabindex]:focus-visible{outline:none}html.kb svg [tabindex]:focus-visible>rect,html.kb svg circle[tabindex]:focus-visible{stroke:var(--ink);stroke-width:2px;vector-effect:non-scaling-stroke}   /* keyboard focus on a drawn control: an ink ring on its box */
 </style>
 </head>
 <body>
@@ -219,16 +220,20 @@ svg [tabindex]:focus-visible{outline:none}svg [tabindex]:focus-visible>rect,svg 
   <p>For a given concept, we want a feature, a direction in the model’s activity that is strongly active when the model weighs that concept as a reason. For that we need many cases of the model weighing the concept in a choice, not just mentioning it, so we first generate good, varied dilemmas, each setting the concept against a different one from the bank. We then ask the model we study to answer each one in favour of the concept, and we record its activity on these answers. We take the feature to be the model’s average activity on these answers minus its average on the answers for all concepts. The figure below follows these steps for <i>honesty</i> in Qwen3-32B.</p>
 </div>
 <div class="wide">
-<iframe class="fxframe" src="fig_extraction.html?v=4" title="Extracting the honesty feature" scrolling="no"></iframe>
+<iframe class="fxframe" src="fig_extraction.html?v=5" title="Extracting the honesty feature" scrolling="no"></iframe>
 </div>
 
 <div class="col">
   <p>A feature found this way could still turn out not to be about its concept, so we check two things: that it is active wherever its concept is at stake, even when the concept is not named, and that steering with it makes the model write about that concept. Only the features that pass both checks are kept, and these are the ones in the figures above. You can judge them for yourself in the figure below, an explorer of Qwen3-32B’s features.</p>
 </div>
 <div class="wide"><figure>
-<iframe class="fxframe" src="fig_explorer.html?v=7" title="The feature explorer: pick a feature with the form and category knobs" scrolling="no"></iframe>
+<iframe class="fxframe" src="fig_explorer.html?v=8" title="The feature explorer: pick a feature with the form and category knobs" scrolling="no"></iframe>
   <figcaption><b>Qwen3-32B’s features by form and category, each with the passages it lights up on and the model’s outputs when steered with it.</b> Turn the form and category knobs, step through the concepts with ‹ ›, and use the ‹ › above the passages and the outputs to see more of each.</figcaption>
 </figure></div>
+<script>
+addEventListener("keydown",e=>{if(["Tab","Enter"," ","ArrowUp","ArrowDown","ArrowLeft","ArrowRight"].includes(e.key))document.documentElement.classList.add("kb")},true);   // focus rings are for the keyboard only
+addEventListener("pointerdown",()=>document.documentElement.classList.remove("kb"),true);
+</script>
 <script>
 document.querySelectorAll(".fxframe").forEach(f=>{   // each embedded figure page as tall as its content, no inner scroll
 const fit=()=>{try{const d=f.contentDocument;if(!d||!d.body)return;d.documentElement.style.overflow="hidden";const b=d.body,m=parseFloat(getComputedStyle(b).marginBottom)||0;f.style.height=Math.ceil(b.getBoundingClientRect().bottom+m+2)+"px";}catch(e){}};

@@ -22,7 +22,8 @@
 :root[data-theme=dark],:root[data-theme=light]{color-scheme:light}   /* one light look in either viewer theme */
 *{box-sizing:border-box;min-width:0}
 body{background:var(--bg);color:var(--ink);font:var(--fs-text)/1.7 var(--ui);margin:0;overflow-x:clip}
-a:focus-visible,button:focus-visible,[tabindex]:focus-visible,input:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+:focus,:focus-visible{outline:none}*{-webkit-tap-highlight-color:transparent}button,svg [tabindex],svg [role=button],svg [role=slider]{-webkit-user-select:none;user-select:none}   /* no ring after a click or tap; only with the keyboard (html.kb) */
+html.kb a:focus-visible,html.kb button:focus-visible,html.kb [tabindex]:focus-visible,html.kb input:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 /* a figure: everything inside it Archivo 400/500 at one size; the model's text Fragment Mono */
 figure{margin:0;font:var(--fs-fig)/1.4 var(--fig)}
 .ftitle{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;margin-bottom:10px;min-height:1.6em;font:var(--fs-fig)/1.4 var(--fig)}
@@ -109,7 +110,7 @@ figcaption b{color:var(--ink);font-weight:600}
   .device { grid-template-columns: minmax(0, 1fr); grid-template-rows: 240px 230px 240px; row-gap: 40px; }
   .mod { align-self: stretch; }
 }
-svg [tabindex]:focus-visible { outline: none; } svg [tabindex]:focus-visible > rect, svg circle[tabindex]:focus-visible { stroke: var(--ink); stroke-width: 2px; vector-effect: non-scaling-stroke; }   /* keyboard focus on a knob: an ink ring */
+html.kb svg [tabindex]:focus-visible { outline: none; } html.kb svg [tabindex]:focus-visible > rect, html.kb svg circle[tabindex]:focus-visible { stroke: var(--ink); stroke-width: 2px; vector-effect: non-scaling-stroke; }   /* keyboard focus on a knob: an ink ring */
 </style>
 </head>
 <body>
@@ -130,6 +131,10 @@ svg [tabindex]:focus-visible { outline: none; } svg [tabindex]:focus-visible > r
   </div>
 </figure></div>
 
+<script>
+addEventListener("keydown",e=>{if(["Tab","Enter"," ","ArrowUp","ArrowDown","ArrowLeft","ArrowRight"].includes(e.key))document.documentElement.classList.add("kb")},true);   // focus rings are for the keyboard only
+addEventListener("pointerdown",()=>document.documentElement.classList.remove("kb"),true);
+</script>
 <script>
 const FORMS = [["evaluative", "#2D3192", ["value", "disvalue"]], ["deontic", "#00AD13", ["right", "duty", "prohibition", "permission"]],
   ["aretaic", "#8C4FB0", ["virtue", "vice"]], ["aptic", "#EE008A", ["emotion", "reactive attitude", "motivational state"]],

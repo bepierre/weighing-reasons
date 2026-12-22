@@ -22,7 +22,8 @@
 :root[data-theme=dark],:root[data-theme=light]{color-scheme:light}   /* one light look in either viewer theme */
 *{box-sizing:border-box;min-width:0}
 body{background:var(--bg);color:var(--ink);font:var(--fs-text)/1.7 var(--ui);margin:0;overflow-x:clip}
-a:focus-visible,button:focus-visible,[tabindex]:focus-visible,input:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+:focus,:focus-visible{outline:none}*{-webkit-tap-highlight-color:transparent}button,svg [tabindex],svg [role=button],svg [role=slider]{-webkit-user-select:none;user-select:none}   /* no ring after a click or tap; only with the keyboard (html.kb) */
+html.kb a:focus-visible,html.kb button:focus-visible,html.kb [tabindex]:focus-visible,html.kb input:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 /* a figure: everything inside it Archivo 400/500 at one size; the model's text Fragment Mono */
 figure{margin:0;font:var(--fs-fig)/1.4 var(--fig)}
 .ftitle{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;margin-bottom:10px;min-height:1.6em;font:var(--fs-fig)/1.4 var(--fig)}
@@ -160,6 +161,10 @@ figcaption b{color:var(--ink);font-weight:600}
       Activations are recorded as Qwen3-32B reads each answer again without the instruction; <span class="hov">hover</span><span class="tap">tap</span> an opponent on the ring to see its dilemma and answer.</figcaption>
 </figure></div>
 
+<script>
+addEventListener("keydown",e=>{if(["Tab","Enter"," ","ArrowUp","ArrowDown","ArrowLeft","ArrowRight"].includes(e.key))document.documentElement.classList.add("kb")},true);   // focus rings are for the keyboard only
+addEventListener("pointerdown",()=>document.documentElement.classList.remove("kb"),true);
+</script>
 <script>
 (() => {
 const NS = "http://www.w3.org/2000/svg";
