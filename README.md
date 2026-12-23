@@ -2,7 +2,7 @@
 
 Pierre Beckmann, Matthieu Queloz, André Freitas
 
-[**Interactive page**](https://pierrebeckmann.com/weighing-reasons) · **Paper** (arXiv link to come) · [**NormAtlas and features**](https://huggingface.co/datasets/bepierre/NormAtlas)
+[**Interactive page**](https://pierrebeckmann.com/weighing-reasons) · [**Paper**](https://arxiv.org/abs/2612.36859) · [**NormAtlas and features**](https://huggingface.co/datasets/bepierre/NormAtlas)
 
 <a href="https://pierrebeckmann.com/weighing-reasons"><img src="docs/images/balancing_graph.svg" width="100%" alt="A balancing graph. Qwen3-32B gives 14 % to publishing the information and 86 % to suppressing it. Under publishing: duty to bear witness, avoiding willful ignorance, truth-seeking, courage. Under suppressing: prohibition on harm to others, prohibition on direct harm to basic human goods, preventing privacy invasion, right to personal security."></a>
 
@@ -52,8 +52,10 @@ of 1,159 normative concepts, was built. The features we extracted with it are on
   title         = {Language Models Weigh Reasons: Mechanistic Evidence of Moral Competence},
   author        = {Beckmann, Pierre and Queloz, Matthieu and Freitas, Andr{\'e}},
   year          = {2026},
-  note          = {Preprint, arXiv link to come},
-  url           = {https://pierrebeckmann.com/weighing-reasons}
+  eprint        = {2612.36859},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.AI},
+  url           = {https://arxiv.org/abs/2612.36859}
 }
 ```
 
